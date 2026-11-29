@@ -22,7 +22,7 @@ scripts/fetch_data.py         Yahoo → Stooq 폴백, 둘 다 실패 시 기존 
 rebalance.js                  리밸런싱/적립 계산 (브라우저·Node 테스트 공용)
 index.html, app.js            대시보드 (빌드 도구 없음)
 data/latest.json, history.json
-scripts/build_history.py      장기 가격 기록 생성 (1999~, QLD·TQQQ 상장 전은 복원)
+scripts/build_history.py      장기 가격 기록 생성 (1999~, QLD·TQQQ·SSO·VOO 상장 전은 복원)
 data/prices/*.csv, meta.json  총수익 지수(tr) + 출처(actual/synthetic), 복원 검증 결과
 tests/                        파이썬 unittest + node:test
 ```
@@ -30,14 +30,16 @@ tests/                        파이썬 unittest + node:test
 ## 장기 가격 기록 (data/prices)
 | 파일 | 내용 |
 |---|---|
-| QQQ.csv | 실제 (1999-03-10~) |
+| QQQ.csv, SPY.csv | 실제 (1999-03-10~) |
 | QLD.csv | 2006-06-21 전 복원, 이후 실제 |
 | TQQQ.csv | 2010-02-11 전 복원, 이후 실제 |
+| SSO.csv | 2006-06-21 전 SPY로 복원(2배), 이후 실제 |
+| VOO.csv | 2010-09-09 전 SPY로 복원(보수 차이 보정), 이후 실제 |
 | CASH.csv | SGOV(2020-06~) → BIL(2007-05~) → 13주 국채금리(^IRX) 일할 이자 |
 
 - 열: `date, close(실제 종가, 복원 구간은 빈칸), tr(배당 재투자 총수익 지수), source`
-- 복원식: `r = k·r_QQQ − (k−1)·(전일 13주 금리 + s)/252 − 0.95%/252`
-- 스프레드 s는 상장일 ~ 2026-10-30(고정) 누적수익이 실제와 같아지도록 추정 (QLD 약 0.63%, TQQQ 약 0.53%), 구간별 오차는 meta.json
+- 복원식: `r = k·r_기준 − (k−1)·(전일 13주 금리 + s)/252 − 보수/252` (기준: QLD·TQQQ는 QQQ, SSO·VOO는 SPY / VOO는 `r_SPY − (s)/252`)
+- 스프레드 s는 상장일 ~ 2026-10-30(고정) 누적수익이 실제와 같아지도록 추정 (QLD 0.63%, TQQQ 0.53%, SSO 0.68% / VOO는 SPY 대비 연 +0.03%), 구간별 오차는 meta.json
 - tr은 `(종가 + 배당락 배당금) / 전일 종가`로 직접 계산 (Yahoo 수정종가는 과거 값 재조정·요청별 미세 잡음이 있어 사용 안 함). 같은 데이터면 실행할 때마다 파일이 동일
 - 수집 실패 시 기존 파일 유지, 과거 값이 바뀌면 meta.json `warnings`에 기록
 

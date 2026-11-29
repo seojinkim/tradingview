@@ -49,6 +49,17 @@ class TestSynthetic(unittest.TestCase):
         syn3 = bh.synth_returns(q, rates, k=3, fee=0.0095, s=0.005)
         self.assertAlmostEqual(syn3[d], 3 * q[d] - 2 * (0.04 + 0.005) / 252 - 0.0095 / 252)
 
+    def test_formula_unlevered(self):
+        """k=1(VOO): 금리 항 없이 기준 수익률 − (보수+차이)/252."""
+        q = bh.daily_returns(self.qqq)
+        rates = {d: 0.05 for d in q}
+        syn = bh.synth_returns(q, rates, k=1, fee=0.0, s=-0.0003)
+        d = self.ds[7]
+        self.assertAlmostEqual(syn[d], q[d] + 0.0003 / 252)
+        actual = bh.synth_returns(q, rates, 1, 0.0, -0.0005)
+        s = bh.calibrate(q, rates, actual, 1, 0.0, self.ds[0], self.ds[-1])
+        self.assertAlmostEqual(s, -0.0005, places=7)
+
     def test_calibrate_recovers_spread(self):
         q = bh.daily_returns(self.qqq)
         rates = {d: 0.03 for d in q}

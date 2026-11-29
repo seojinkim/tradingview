@@ -1,12 +1,14 @@
 """장기 가격 기록(총수익 지수) 생성: data/prices/*.csv
 
-- QQQ  : 실제 (1999-03-10 ~)
+- QQQ, SPY : 실제 (1999-03-10 ~)
 - QLD  : 상장(2006-06-21) 전은 QQQ로 복원, 이후 실제
 - TQQQ : 상장(2010-02-11) 전은 QQQ로 복원, 이후 실제
+- SSO  : 상장(2006-06-21) 전은 SPY로 복원, 이후 실제
+- VOO  : 상장(2010-09-09) 전은 SPY로 복원(보수 차이 보정), 이후 실제
 - CASH : SGOV(2020-06~) → BIL(2007-05~) → 13주 국채금리(^IRX) 일할 이자
 
 복원식 (k배 레버리지, 일간):
-    r_L = k·r_QQQ − (k−1)·(i_{t−1} + s)/252 − fee/252
+    r_L = k·r_기준 − (k−1)·(i_{t−1} + s)/252 − fee/252   (k=1이면 r = r_기준 − (fee+s)/252)
     i: 전일 13주 국채금리, s: 보정 스프레드(실제 ETF와 겹치는 구간에서 추정), fee: 운용보수
 
 총수익 지수(tr)는 (종가 + 배당금) / 전일 종가로 직접 이어 붙여 만든다.
@@ -31,14 +33,19 @@ ET = ZoneInfo("America/New_York")
 UA = "Mozilla/5.0"
 PERIOD1 = 915148800  # 1999-01-01
 
-LEVERAGED = {
-    # 기호: (배수, 운용보수, 검증용 구간 분할일)
-    # 스프레드 s는 실제 ETF 전체 기간으로 추정하고, 앞/뒤 구간별 오차를 함께 기록한다.
-    # (TQQQ는 구간별 최적 s가 0.24%~0.80%로 달라 한 구간만 쓰면 다른 구간 오차가 커짐)
-    "QLD": (2, 0.0095, date(2016, 1, 1)),
-    "TQQQ": (3, 0.0095, date(2018, 1, 1)),
+# 기준 지수: 1999년부터 실제 기록이 있는 ETF
+BASES = ["QQQ", "SPY"]
+DERIVED = {
+    # 기호: (기준, 배수, 운용보수, 검증용 구간 분할일)
+    # 배수>1: 스프레드 s를 실제 ETF 전체 기간으로 추정하고, 앞/뒤 구간별 오차를 함께 기록한다.
+    #   (TQQQ는 구간별 최적 s가 0.24%~0.80%로 달라 한 구간만 쓰면 다른 구간 오차가 커짐)
+    # 배수=1(VOO): 금리 항이 없으므로 기준 대비 연간 차이(보수 차이+추적오차)를 추정한다.
+    "QLD": ("QQQ", 2, 0.0095, date(2016, 1, 1)),
+    "TQQQ": ("QQQ", 3, 0.0095, date(2018, 1, 1)),
+    "SSO": ("SPY", 2, 0.0089, date(2016, 1, 1)),
+    "VOO": ("SPY", 1, 0.0, date(2018, 1, 1)),
 }
-FETCH = ["QQQ", "QLD", "TQQQ", "SGOV", "BIL", "^IRX"]
+FETCH = BASES + list(DERIVED) + ["SGOV", "BIL", "^IRX"]
 # 스프레드 추정 구간의 끝을 고정한다. 새 데이터가 쌓일 때마다 s가 바뀌어
 # 복원 구간 전체가 매일 미세하게 달라지는 것을 막기 위함 (재추정이 필요하면 이 날짜만 옮김)
 FIT_END = date(2026, 10, 30)
@@ -114,8 +121,11 @@ def rate_lookup(irx_rows, dates: list[date]) -> dict[date, float]:
     return out
 
 
-def synth_returns(qqq_ret: dict, rates: dict, k: int, fee: float, s: float) -> dict[date, float]:
-    return {d: k * r - (k - 1) * (rates.get(d, 0.0) + s) / 252 - fee / 252 for d, r in qqq_ret.items()}
+def synth_returns(base_ret: dict, rates: dict, k: int, fee: float, s: float) -> dict[date, float]:
+    """k>1: s는 차입 스프레드. k=1: 금리 항이 0이므로 s를 기준 대비 연간 차이(−면 기준보다 높음)로 쓴다."""
+    if k == 1:
+        return {d: r - (fee + s) / 252 for d, r in base_ret.items()}
+    return {d: k * r - (k - 1) * (rates.get(d, 0.0) + s) / 252 - fee / 252 for d, r in base_ret.items()}
 
 
 def cum(rets: dict, d0: date, d1: date) -> float:
@@ -126,13 +136,13 @@ def cum(rets: dict, d0: date, d1: date) -> float:
     return v
 
 
-def calibrate(qqq_ret, rates, actual_ret, k, fee, d0, d1) -> float:
+def calibrate(base_ret, rates, actual_ret, k, fee, d0, d1) -> float:
     """보정 구간 누적수익이 실제와 같아지는 스프레드 s (이분법)."""
     target = math.log(cum(actual_ret, d0, d1))
     lo, hi = -0.05, 0.10
     for _ in range(60):
         mid = (lo + hi) / 2
-        if math.log(cum(synth_returns(qqq_ret, rates, k, fee, mid), d0, d1)) > target:
+        if math.log(cum(synth_returns(base_ret, rates, k, fee, mid), d0, d1)) > target:
             lo = mid
         else:
             hi = mid
@@ -265,28 +275,37 @@ def build() -> int:
     except Exception as e:  # noqa: BLE001
         print(f"수집 실패 — 기존 가격 기록 유지: {e}", file=sys.stderr)
         return 0
-    qqq = data["QQQ"]
-    dates = [d for d, _, _ in qqq]
-    qqq_ret = daily_returns(qqq)
+    dates = [d for d, _, _ in data["QQQ"]]  # 기준 거래일: QQQ 첫 거래일(1999-03-10)부터
+    dset = set(dates)
     rates = rate_lookup(data["^IRX"], dates)
 
-    out = {"QQQ": [{"date": d, "close": c, "tr": 0.0, "source": "actual"} for d, c, _ in qqq]}
-    tr = 1.0
-    for i, r in enumerate(out["QQQ"]):
-        if i:
-            tr *= 1 + qqq_ret[r["date"]]
-        r["tr"] = tr
+    out, base_ret, dotcom = {}, {}, {}
+    for b in BASES:
+        rows = [r for r in data[b] if r[0] in dset]
+        base_ret[b] = daily_returns(rows)
+        missing = [d for d in dates if d not in {r[0] for r in rows}]
+        if missing:
+            print(f"경고: {b} 결측 {len(missing)}일 (수익률 0으로 처리)", file=sys.stderr)
+        series, tr = [], 1.0
+        closes = {d: c for d, c, _ in rows}
+        for i, d in enumerate(dates):
+            if i:
+                tr *= 1 + base_ret[b].get(d, 0.0)
+            series.append({"date": d, "close": closes.get(d), "tr": tr, "source": "actual"})
+        out[b] = series
+        dotcom[b] = window_mdd({r["date"]: r["tr"] for r in series}, date(2000, 3, 1), date(2002, 12, 31))
 
     meta = {"generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "rate_source": "Yahoo ^IRX (13주 국채 할인율, 전일값)",
-            "formula": "r_L = k*r_QQQ - (k-1)*(i_prev + s)/252 - fee/252", "leveraged": {}}
-    qqq_tr = {r["date"]: r["tr"] for r in out["QQQ"]}
-    for sym, (k, fee, split) in LEVERAGED.items():
+            "formula": {"k>1": "r = k*r_base - (k-1)*(i_prev + s)/252 - fee/252",
+                        "k=1": "r = r_base - (fee + s)/252"},
+            "bases": BASES, "leveraged": {}}
+    for sym, (base, k, fee, split) in DERIVED.items():
         act_rows = data[sym]
         act_ret = daily_returns(act_rows)
         fit_end = FIT_END
-        s = calibrate(qqq_ret, rates, act_ret, k, fee, act_rows[0][0], fit_end)
-        syn = synth_returns(qqq_ret, rates, k, fee, s)
+        s = calibrate(base_ret[base], rates, act_ret, k, fee, act_rows[0][0], fit_end)
+        syn = synth_returns(base_ret[base], rates, k, fee, s)
         series = splice(dates, syn, act_rows)
         v = 1.0  # 검증용: 복원식만으로 만든 지수
         for i, r in enumerate(series):
@@ -305,13 +324,14 @@ def build() -> int:
             if d0 >= act_rows[0][0]:
                 checks[label] = {"mdd_actual": window_mdd(act_tr, d0, d1),
                                  "mdd_synthetic": window_mdd(syn_tr, d0, d1)}
-        meta["leveraged"][sym] = {"k": k, "fee": fee, "spread_s": round(s, 6),
+        meta["leveraged"][sym] = {"base": base, "k": k, "fee": fee,
+                                  ("spread_s" if k > 1 else "annual_gap_vs_base"): round(s, 6),
                                   "fit": f"{act_rows[0][0]} ~ {fit_end}", "inception": act_rows[0][0].isoformat(),
                                   "validation": val, "drawdown_check": checks,
                                   "dotcom_mdd_2000_2002": window_mdd(
                                       {r["date"]: r["tr"] for r in series}, date(2000, 3, 1), date(2002, 12, 31))}
         out[sym] = series
-    meta["QQQ_dotcom_mdd_2000_2002"] = window_mdd(qqq_tr, date(2000, 3, 1), date(2002, 12, 31))
+    meta["base_dotcom_mdd_2000_2002"] = dotcom
     out["CASH"] = cash_series(dates, data["SGOV"], data["BIL"], rates)
 
     os.makedirs(OUT_DIR, exist_ok=True)
