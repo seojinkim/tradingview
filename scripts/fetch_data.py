@@ -197,7 +197,8 @@ def build(now_utc: datetime | None = None) -> int:
         "signal": signal and {**signal, "leverage": round(signal["w"] * 2, 6)},
         "params": {
             "hv_window": strategy.HV_WINDOW,
-            "target_vol": strategy.TARGET_VOL,
+            "target_tv": strategy.TARGET_TV,
+            "target_vol": round(strategy.TARGET_VOL, 6),
             "band": strategy.REBALANCE_BAND,
             "sma_window": strategy.SMA_WINDOW,
         },

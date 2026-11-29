@@ -27,8 +27,11 @@
   }
 
   // ---------- 상단 신호 카드 ----------
+  function targetTv() { return (latest.params && latest.params.target_tv) || 18; }
   function renderSignal() {
     const s = latest.signal, t = latest.today;
+    const k = targetTv();
+    $("formula").textContent = `(${k} ÷ HV)`; $("formulaFoot").textContent = k; $("refLabel").textContent = k;
     if (s) {
       const notFri = s.weekday !== 4;
       $("signalTitle").textContent = `이번 주 확정 신호 · ${dLabel(s.date)} 종가` + (notFri ? " (금요일 휴장 → 마지막 거래일 기준)" : "");
@@ -157,7 +160,7 @@
   function renderCharts() {
     const d = history.daily.slice(-range);
     lineChart($("chartHv"), d.map((r) => ({ date: r.date, y: r.tv_hv })),
-      { title: "TradingView HV(20) 추이", yMin: 0, ref: 15, tick: (v) => v.toFixed(0), fmt: (v) => "HV " + v.toFixed(1) });
+      { title: "TradingView HV(20) 추이", yMin: 0, ref: targetTv(), tick: (v) => v.toFixed(0), fmt: (v) => "HV " + v.toFixed(1) });
     lineChart($("chartW"), d.map((r) => ({ date: r.date, y: r.w * 100 })),
       { title: "목표 QLD 비중 추이", yMin: 0, yMax: 100, tick: (v) => v.toFixed(0) + "%", fmt: (v) => "목표 " + v.toFixed(1) + "%" });
   }

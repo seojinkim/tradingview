@@ -96,7 +96,7 @@ footer{font-size:12px;color:var(--muted);text-align:center;margin-top:20px;line-
         <div class="big" id="sHv">–</div>
       </div>
       <div>
-        <div class="label">목표 QLD 비중</div>
+        <div class="label">목표 QLD 비중 <span id="formula">(18 ÷ HV)</span></div>
         <div class="big" id="sW">–</div>
       </div>
     </div>
@@ -148,7 +148,7 @@ footer{font-size:12px;color:var(--muted);text-align:center;margin-top:20px;line-
         <button type="button" data-range="504" aria-pressed="false">2년</button>
       </div>
     </div>
-    <div class="label" style="margin-top:12px">TradingView HV(20) · 점선 15 = 목표 비중 100% 경계</div>
+    <div class="label" style="margin-top:12px">TradingView HV(20) · 점선 <span id="refLabel">18</span> = 목표 비중 100% 경계</div>
     <div class="chart" id="chartHv"></div>
     <div class="label" style="margin-top:14px">목표 QLD 비중 (%) · 일별 "오늘 기준" 값</div>
     <div class="chart" id="chartW"></div>
@@ -167,7 +167,7 @@ footer{font-size:12px;color:var(--muted);text-align:center;margin-top:20px;line-
 
   <footer>
     <div id="meta"></div>
-    <div>신호: 매주 마지막 거래일(보통 금요일) 종가 확정 → 다음 거래일 매매 · 조정 기준 ±10%p</div>
+    <div>목표 QLD 비중 = <span id="formulaFoot">18</span> ÷ TradingView HV(20) (최대 100%) · 신호: 매주 마지막 거래일(보통 금요일) 종가 확정 → 다음 거래일 매매 · 조정 기준 ±10%p</div>
     <div>참고용 계산이며 투자 판단은 본인 책임입니다.</div>
   </footer>
 </main>

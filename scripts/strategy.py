@@ -3,7 +3,8 @@
 - r      = ln(오늘 QQQ 수정종가 / 어제 수정종가)   (로그 수익률, TradingView HV와 동일)
 - hv     = 최근 20개 r의 모집단 표준편차 × √252
 - tv_hv  = hv × √(365/252) × 100   (TradingView HV(20) 표시값)
-- w      = min(1, 0.125 / hv)      (= 15 / tv_hv)
+- w      = min(1, TARGET_TV / tv_hv)  — TradingView HV 기준 숫자 하나로 정의 (현재 18 ÷ HV)
+           (계산 기준 목표 변동성으로는 18 / √(365/252) ≈ 14.96%)
 - 신호   = 매주 마지막 거래일(보통 금요일) 종가 기준 확정
 """
 from __future__ import annotations
@@ -13,10 +14,11 @@ from datetime import date, datetime, time, timedelta
 
 HV_WINDOW = 20
 ANNUAL = 252
-TARGET_VOL = 0.125
+TARGET_TV = 18.0  # 목표 비중 = TARGET_TV ÷ TradingView HV(20)
 SMA_WINDOW = 250
 REBALANCE_BAND = 0.10
 TV_FACTOR = math.sqrt(365 / 252)
+TARGET_VOL = TARGET_TV / 100 / TV_FACTOR  # 참고용: √252 기준 목표 변동성(≈14.96%)
 MARKET_CLOSE_ET = time(16, 30)  # 종가 확정으로 보는 시각(여유 포함)
 
 
@@ -26,10 +28,11 @@ def pstdev(xs: list[float]) -> float:
     return math.sqrt(sum((x - m) ** 2 for x in xs) / n)
 
 
-def target_weight(hv: float) -> float:
-    if hv <= 0:
+def target_weight(tv_hv: float) -> float:
+    """tv_hv: TradingView HV(20) 표시값 (예: 47.48)."""
+    if tv_hv <= 0:
         return 1.0
-    return min(1.0, TARGET_VOL / hv)
+    return min(1.0, TARGET_TV / tv_hv)
 
 
 def compute_series(rows: list[tuple[date, float, float]]) -> list[dict]:
@@ -54,7 +57,7 @@ def compute_series(rows: list[tuple[date, float, float]]) -> list[dict]:
             hv = pstdev(rets[-HV_WINDOW:]) * math.sqrt(ANNUAL)
             row["hv"] = round(hv, 6)
             row["tv_hv"] = round(hv * TV_FACTOR * 100, 4)
-            row["w"] = round(target_weight(hv), 6)
+            row["w"] = round(target_weight(hv * TV_FACTOR * 100), 6)
         if len(closes) >= SMA_WINDOW:
             sma = sum(closes[-SMA_WINDOW:]) / SMA_WINDOW
             row["sma250"] = round(sma, 4)
