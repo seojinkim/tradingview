@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-29T03:24:07+00:00",
- "generated_at_kst": "2026-11-29 12:24",
- "last_success": "2026-11-29T03:24:07+00:00",
+ "generated_at": "2026-11-29T07:29:30+00:00",
+ "generated_at_kst": "2026-11-29 16:29",
+ "last_success": "2026-11-29T07:29:30+00:00",
  "data_date": "2026-11-27",
  "stale": false,
  "errors": [],
@@ -33,29 +33,30 @@
   "adjclose": 650.98999,
   "hv": 0.478691,
   "tv_hv": 57.6105,
-  "w": 0.261129,
+  "w": 0.312443,
   "sma250": 670.8085,
   "above_sma": false,
   "sma_gap_pct": -2.9544,
-  "leverage": 0.522258
+  "leverage": 0.624886
  },
  "signal": {
   "date": "2026-11-27",
   "weekday": 4,
   "hv": 0.478691,
   "tv_hv": 57.6105,
-  "w": 0.261129,
+  "w": 0.312443,
   "close": 650.99,
   "sma250": 670.8085,
   "above_sma": false,
   "sma_gap_pct": -2.9544,
-  "prev_w": 0.316844,
-  "delta_w": -0.055715,
-  "leverage": 0.522258
+  "prev_w": 0.379107,
+  "delta_w": -0.066664,
+  "leverage": 0.624886
  },
  "params": {
   "hv_window": 20,
-  "target_vol": 0.125,
+  "target_tv": 18.0,
+  "target_vol": 0.149564,
   "band": 0.1,
   "sma_window": 250
  }
