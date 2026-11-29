@@ -1,0 +1,102 @@
+{
+ "generated_at": "2026-11-29T02:28:56+00:00",
+ "rate_source": "Yahoo ^IRX (13주 국채 할인율, 전일값)",
+ "formula": "r_L = k*r_QQQ - (k-1)*(i_prev + s)/252 - fee/252",
+ "leveraged": {
+  "QLD": {
+   "k": 2,
+   "fee": 0.0095,
+   "spread_s": 0.006318,
+   "fit": "2006-06-21 ~ 2026-10-30",
+   "inception": "2006-06-21",
+   "validation": {
+    "전체": {
+     "from": "2006-06-21",
+     "to": "2026-11-27",
+     "cagr_actual": 0.23356,
+     "cagr_synthetic": 0.23362,
+     "cagr_diff_pp": 0.006,
+     "weekly_corr": 0.99918
+    },
+    "앞구간": {
+     "from": "2006-06-21",
+     "to": "2015-12-31",
+     "cagr_actual": 0.18142,
+     "cagr_synthetic": 0.18216,
+     "cagr_diff_pp": 0.075,
+     "weekly_corr": 0.99854
+    },
+    "뒷구간": {
+     "from": "2016-01-04",
+     "to": "2026-11-27",
+     "cagr_actual": 0.28633,
+     "cagr_synthetic": 0.2858,
+     "cagr_diff_pp": -0.053,
+     "weekly_corr": 0.99972
+    }
+   },
+   "drawdown_check": {
+    "2008": {
+     "mdd_actual": -0.8316,
+     "mdd_synthetic": -0.8256
+    },
+    "2020": {
+     "mdd_actual": -0.5172,
+     "mdd_synthetic": -0.519
+    },
+    "2022": {
+     "mdd_actual": -0.6368,
+     "mdd_synthetic": -0.6356
+    }
+   },
+   "dotcom_mdd_2000_2002": -0.9873
+  },
+  "TQQQ": {
+   "k": 3,
+   "fee": 0.0095,
+   "spread_s": 0.005312,
+   "fit": "2010-02-11 ~ 2026-10-30",
+   "inception": "2010-02-11",
+   "validation": {
+    "전체": {
+     "from": "2010-02-11",
+     "to": "2026-11-27",
+     "cagr_actual": 0.38538,
+     "cagr_synthetic": 0.38542,
+     "cagr_diff_pp": 0.004,
+     "weekly_corr": 0.9997
+    },
+    "앞구간": {
+     "from": "2010-02-11",
+     "to": "2017-12-29",
+     "cagr_actual": 0.51746,
+     "cagr_synthetic": 0.50866,
+     "cagr_diff_pp": -0.879,
+     "weekly_corr": 0.99955
+    },
+    "뒷구간": {
+     "from": "2018-01-02",
+     "to": "2026-11-27",
+     "cagr_actual": 0.27142,
+     "cagr_synthetic": 0.27791,
+     "cagr_diff_pp": 0.649,
+     "weekly_corr": 0.99977
+    }
+   },
+   "drawdown_check": {
+    "2020": {
+     "mdd_actual": -0.6992,
+     "mdd_synthetic": -0.6968
+    },
+    "2022": {
+     "mdd_actual": -0.8165,
+     "mdd_synthetic": -0.8147
+    }
+   },
+   "dotcom_mdd_2000_2002": -0.9995
+  }
+ },
+ "QQQ_dotcom_mdd_2000_2002": -0.8296,
+ "last_date": "2026-11-27",
+ "warnings": []
+}

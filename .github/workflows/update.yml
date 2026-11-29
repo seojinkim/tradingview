@@ -46,6 +46,9 @@ jobs:
       - name: 데이터 수집·계산
         run: python scripts/fetch_data.py
 
+      - name: 장기 가격 기록 갱신 (QQQ·QLD·TQQQ·현금, 1999~)
+        run: python scripts/build_history.py
+
       - name: 변경 사항 커밋
         run: |
           git config user.name "github-actions[bot]"
