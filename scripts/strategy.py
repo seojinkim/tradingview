@@ -3,7 +3,8 @@
 - r      = ln(오늘 QQQ 수정종가 / 어제 수정종가)   (로그 수익률, TradingView HV와 동일)
 - hv     = 최근 20개 r의 모집단 표준편차 × √252
 - tv_hv  = hv × √(365/252) × 100   (TradingView HV(20) 표시값)
-- w      = min(1, TARGET_TV / tv_hv)  — TradingView HV 기준 숫자 하나로 정의 (현재 18 ÷ HV)
+- w_base = min(1, TARGET_TV / tv_hv)  — TradingView HV 기준 숫자 하나로 정의 (현재 18 ÷ HV)
+- w      = w_base × ½  (QQQ 종가가 250일 단순이동평균 아래일 때), 위면 w_base 그대로
            (계산 기준 목표 변동성으로는 18 / √(365/252) ≈ 14.96%)
 - 신호   = 매주 마지막 거래일(보통 금요일) 종가 기준 확정
 """
@@ -14,7 +15,8 @@ from datetime import date, datetime, time, timedelta
 
 HV_WINDOW = 20
 ANNUAL = 252
-TARGET_TV = 18.0  # 목표 비중 = TARGET_TV ÷ TradingView HV(20)
+TARGET_TV = 18.0  # 기본 목표 비중 = TARGET_TV ÷ TradingView HV(20)
+SMA_BELOW_FACTOR = 0.5  # QQQ가 250일선 아래면 기본 목표 비중에 곱하는 값
 SMA_WINDOW = 250
 REBALANCE_BAND = 0.10
 TV_FACTOR = math.sqrt(365 / 252)
@@ -53,16 +55,21 @@ def compute_series(rows: list[tuple[date, float, float]]) -> list[dict]:
         prev_adj = adj
         closes.append(close)
         row = {"date": d.isoformat(), "close": round(close, 4), "adjclose": round(adj, 6)}
-        if len(rets) >= HV_WINDOW:
-            hv = pstdev(rets[-HV_WINDOW:]) * math.sqrt(ANNUAL)
-            row["hv"] = round(hv, 6)
-            row["tv_hv"] = round(hv * TV_FACTOR * 100, 4)
-            row["w"] = round(target_weight(hv * TV_FACTOR * 100), 6)
         if len(closes) >= SMA_WINDOW:
             sma = sum(closes[-SMA_WINDOW:]) / SMA_WINDOW
             row["sma250"] = round(sma, 4)
             row["above_sma"] = close > sma
             row["sma_gap_pct"] = round((close / sma - 1) * 100, 4)
+        if len(rets) >= HV_WINDOW:
+            hv = pstdev(rets[-HV_WINDOW:]) * math.sqrt(ANNUAL)
+            row["hv"] = round(hv, 6)
+            row["tv_hv"] = round(hv * TV_FACTOR * 100, 4)
+            w_base = target_weight(hv * TV_FACTOR * 100)
+            row["w_base"] = round(w_base, 6)
+            # 250일선 판정이 가능한데 아래면 절반 (자료 부족 시에는 적용하지 않음)
+            factor = SMA_BELOW_FACTOR if row.get("above_sma") is False else 1.0
+            row["sma_factor"] = factor
+            row["w"] = round(w_base * factor, 6)
         out.append(row)
     return out
 
@@ -111,6 +118,8 @@ def weekly_signals(series: list[dict], now_et: datetime) -> list[dict]:
             "hv": row["hv"],
             "tv_hv": row["tv_hv"],
             "w": row["w"],
+            "w_base": row["w_base"],
+            "sma_factor": row["sma_factor"],
             "close": row["close"],
         }
         for key in ("sma250", "above_sma", "sma_gap_pct"):

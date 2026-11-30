@@ -179,6 +179,59 @@ class TestYahooNullLastBar(unittest.TestCase):
         self.assertNotEqual(rows[-1][0], last_day)
 
 
+class TestSmaFilter(unittest.TestCase):
+    """250일선 아래면 기본 목표 비중(18 ÷ HV)의 절반."""
+
+    def series_with(self, last_jump):
+        # 260거래일: 앞 259일은 등락 반복, 마지막 날 last_jump 만큼 변동
+        rows = synthetic(date(2025, 1, 6), 259)
+        d_last = rows[-1][0] + timedelta(days=3 if rows[-1][0].weekday() == 4 else 1)
+        px = rows[-1][1] * (1 + last_jump)
+        rows.append((d_last, px, px))
+        return strategy.compute_series(rows)
+
+    def test_below_sma_halves(self):
+        r = self.series_with(-0.30)[-1]
+        self.assertFalse(r["above_sma"])
+        self.assertEqual(r["sma_factor"], 0.5)
+        self.assertAlmostEqual(r["w"], r["w_base"] * 0.5, places=5)
+        self.assertAlmostEqual(r["w_base"], min(1, 18 / r["tv_hv"]), places=5)
+
+    def test_above_sma_full(self):
+        r = self.series_with(+0.30)[-1]
+        self.assertTrue(r["above_sma"])
+        self.assertEqual(r["sma_factor"], 1.0)
+        self.assertAlmostEqual(r["w"], r["w_base"], places=6)
+
+    def test_not_enough_history_no_halving(self):
+        s = strategy.compute_series(synthetic(date(2026, 1, 5), 100))
+        r = s[-1]
+        self.assertNotIn("above_sma", r)
+        self.assertEqual(r["sma_factor"], 1.0)
+        self.assertEqual(r["w"], r["w_base"])
+
+    def test_weekly_signal_carries_base_and_factor(self):
+        s = self.series_with(-0.30)
+        now = datetime(2030, 1, 1, tzinfo=ET)
+        sig = strategy.weekly_signals(s, now)[-1]
+        self.assertIn("w_base", sig)
+        self.assertIn("sma_factor", sig)
+
+    def test_real_qqq_2026_11_20(self):
+        """실제 QQQ(1999~): 11/20 HV 47.48, 250일선 아래 → 37.9% × ½ ≈ 18.95%."""
+        path = os.path.join(os.path.dirname(HERE), "data", "prices", "QQQ.csv")
+        if not os.path.exists(path):
+            self.skipTest("data/prices/QQQ.csv 없음")
+        with open(path) as f:
+            rows = [(date.fromisoformat(r["date"]), float(r["close"]), float(r["tr"]))
+                    for r in csv.DictReader(f) if r["close"]]
+        r = by_date(strategy.compute_series(rows))["2026-11-20"]
+        self.assertAlmostEqual(r["tv_hv"], 47.48, delta=0.01)
+        self.assertFalse(r["above_sma"])
+        self.assertAlmostEqual(r["w_base"] * 100, 37.9, delta=0.1)
+        self.assertAlmostEqual(r["w"] * 100, 18.95, delta=0.1)
+
+
 class TestTargetWeight(unittest.TestCase):
     def test_formula_tv_units(self):
         self.assertEqual(strategy.TARGET_TV, 18.0)

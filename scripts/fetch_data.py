@@ -198,6 +198,7 @@ def build(now_utc: datetime | None = None) -> int:
         "params": {
             "hv_window": strategy.HV_WINDOW,
             "target_tv": strategy.TARGET_TV,
+            "sma_below_factor": strategy.SMA_BELOW_FACTOR,
             "target_vol": round(strategy.TARGET_VOL, 6),
             "band": strategy.REBALANCE_BAND,
             "sma_window": strategy.SMA_WINDOW,
@@ -208,7 +209,7 @@ def build(now_utc: datetime | None = None) -> int:
     for r in series[-HISTORY_DAYS:]:
         if "tv_hv" not in r:
             continue
-        row = {k: r[k] for k in ("date", "close", "tv_hv", "w", "sma250", "above_sma") if k in r}
+        row = {k: r[k] for k in ("date", "close", "tv_hv", "w", "w_base", "sma250", "above_sma") if k in r}
         if r["date"] in qld_close:
             row["qld"] = qld_close[r["date"]]
         daily.append(row)

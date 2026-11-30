@@ -36,7 +36,8 @@
       const notFri = s.weekday !== 4;
       $("signalTitle").textContent = `이번 주 확정 신호 · ${dLabel(s.date)} 종가` + (notFri ? " (금요일 휴장 → 마지막 거래일 기준)" : "");
       $("sHv").textContent = s.tv_hv.toFixed(1);
-      $("sW").innerHTML = pct(s.w) ;
+      $("sW").innerHTML = pct(s.w);
+      $("sWNote").innerHTML = weightNote(s);
       $("sLev").textContent = (s.w * 2).toFixed(2) + "배";
       if (s.delta_w != null) {
         const d = s.delta_w * 100, cls = d >= 0 ? "up" : "down";
@@ -47,8 +48,16 @@
     }
     $("tLabel").textContent = `오늘 기준이라면 · ${dLabel(t.date)} 종가`;
     $("tHv").textContent = t.tv_hv.toFixed(1);
-    $("tW").textContent = pct(t.w);
+    $("tW").textContent = pct(t.w) + (t.sma_factor === 0.5 || (t.w_base != null && t.w < t.w_base - 1e-9) ? " (½)" : "");
     $("tSma").innerHTML = smaText(t);
+  }
+  function weightNote(r) {
+    const k = targetTv();
+    if (r.w_base == null) return "";
+    if (r.w < r.w_base - 1e-9) {
+      return `${k} ÷ ${r.tv_hv.toFixed(1)} = ${pct(r.w_base)} → <b>250일선 아래라 ½</b>`;
+    }
+    return `${k} ÷ ${r.tv_hv.toFixed(1)} = ${pct(r.w_base)} · 250일선 위라 그대로`;
   }
   function smaText(r) {
     if (r.sma250 == null) return "<span class='sub'>데이터 부족</span>";
@@ -198,7 +207,7 @@
     $("weekly").innerHTML = w.slice(0, weeksShown).map((s) => {
       const dd = s.delta_w != null ? (s.delta_w >= 0 ? "+" : "") + (s.delta_w * 100).toFixed(1) + "%p" : "–";
       const sma = s.sma250 != null ? (s.sma_gap_pct >= 0 ? "▲+" : "▼") + s.sma_gap_pct.toFixed(1) + "%" : "–";
-      return `<tr><td>${s.date.slice(2).replace(/-/g, ".")}${s.weekday !== 4 ? "(" + wdOf(s.date) + ")" : ""}</td><td>${s.tv_hv.toFixed(1)}</td><td><b>${pct(s.w)}</b></td><td>${dd}</td><td>${sma}</td></tr>`;
+      return `<tr><td>${s.date.slice(2).replace(/-/g, ".")}${s.weekday !== 4 ? "(" + wdOf(s.date) + ")" : ""}</td><td>${s.tv_hv.toFixed(1)}</td><td><b>${pct(s.w)}</b>${s.w_base != null && s.w < s.w_base - 1e-9 ? '<span class="sub"> ½</span>' : ""}</td><td>${dd}</td><td>${sma}</td></tr>`;
     }).join("");
     $("moreWeeks").style.display = weeksShown >= w.length ? "none" : "";
   }
