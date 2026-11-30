@@ -134,11 +134,9 @@
     el.innerHTML = s;
 
     const svg = el.querySelector("svg"), tip = el.querySelector(".tip"), g = el.querySelector(".hover");
-    const move = (ev) => {
-      const rect = svg.getBoundingClientRect();
-      const cx = ((ev.touches ? ev.touches[0].clientX : ev.clientX) - rect.left) * (W / rect.width);
-      const i = Math.max(0, Math.min(data.length - 1, Math.round(((cx - m.l) / iw) * (data.length - 1))));
-      const d = data[i];
+    const byDate = new Map(data.map((d, i) => [d.date, i]));
+    const showIdx = (i) => {
+      const d = data[i], rect = svg.getBoundingClientRect();
       g.style.display = "";
       g.querySelector(".hx").setAttribute("x1", x(i)); g.querySelector(".hx").setAttribute("x2", x(i));
       const c = g.querySelector(".hc"); c.setAttribute("cx", x(i)); c.setAttribute("cy", y(d.y));
@@ -148,10 +146,22 @@
       tip.style.left = Math.min(Math.max(0, px - tip.offsetWidth / 2), rect.width - tip.offsetWidth) + "px";
       tip.style.top = Math.max(0, (y(d.y) / H) * rect.height - tip.offsetHeight - 12) + "px";
     };
-    const leave = () => { g.style.display = "none"; tip.style.display = "none"; };
+    const hide = () => { g.style.display = "none"; tip.style.display = "none"; };
+    const api = {
+      showDate(date) { const i = byDate.get(date); if (i == null) hide(); else showIdx(i); },
+      hide,
+    };
+    const move = (ev) => {
+      const rect = svg.getBoundingClientRect();
+      const cx = ((ev.touches ? ev.touches[0].clientX : ev.clientX) - rect.left) * (W / rect.width);
+      const i = Math.max(0, Math.min(data.length - 1, Math.round(((cx - m.l) / iw) * (data.length - 1))));
+      if (opt.sync) opt.sync(data[i].date); else showIdx(i);
+    };
+    const leave = () => { if (opt.syncHide) opt.syncHide(); else hide(); };
     svg.addEventListener("pointermove", move);
     svg.addEventListener("pointerdown", move);
     svg.addEventListener("pointerleave", leave);
+    return api;
   }
   function niceStep(raw) {
     const p = Math.pow(10, Math.floor(Math.log10(raw || 1))), f = raw / p;
@@ -159,11 +169,29 @@
   }
   function renderCharts() {
     const d = history.daily.slice(-range);
-    lineChart($("chartHv"), d.map((r) => ({ date: r.date, y: r.tv_hv })),
-      { title: "TradingView HV(20) 추이", yMin: 0, ref: targetTv(), tick: (v) => v.toFixed(0), fmt: (v) => "HV " + v.toFixed(1) });
-    lineChart($("chartW"), d.map((r) => ({ date: r.date, y: r.w * 100 })),
-      { title: "목표 QLD 비중 추이", yMin: 0, yMax: 100, tick: (v) => v.toFixed(0) + "%", fmt: (v) => "목표 " + v.toFixed(1) + "%" });
+    // 세 차트가 같은 날짜를 함께 가리키도록 연결
+    const charts = [];
+    const sync = (date) => charts.forEach((c) => c.showDate(date));
+    const syncHide = () => charts.forEach((c) => c.hide());
+    const q = d.filter((r) => r.qld != null).map((r) => ({ date: r.date, y: r.qld }));
+    const qBox = $("chartQld");
+    if (q.length > 1) {
+      const chg = q[q.length - 1].y / q[0].y - 1;
+      $("qldChg").textContent = `${range >= 504 ? "2년" : "1년"} ${chg >= 0 ? "+" : ""}${(chg * 100).toFixed(1)}% · 최근 $${q[q.length - 1].y.toFixed(2)}`;
+      charts.push(lineChart(qBox, q, { title: "QLD 종가 추이", sync, syncHide,
+        tick: (v) => "$" + v.toFixed(0), fmt: (v) => "QLD $" + v.toFixed(2) }));
+    } else {
+      qBox.innerHTML = '<div class="sub" style="padding:12px 0">QLD 가격 데이터는 다음 갱신부터 표시됩니다.</div>';
+      $("qldChg").textContent = "";
+    }
+    charts.push(lineChart($("chartHv"), d.map((r) => ({ date: r.date, y: r.tv_hv })),
+      { title: "TradingView HV(20) 추이", yMin: 0, ref: targetTv(), sync, syncHide,
+        tick: (v) => v.toFixed(0), fmt: (v) => "HV " + v.toFixed(1) }));
+    charts.push(lineChart($("chartW"), d.map((r) => ({ date: r.date, y: r.w * 100 })),
+      { title: "목표 QLD 비중 추이", yMin: 0, yMax: 100, sync, syncHide,
+        tick: (v) => v.toFixed(0) + "%", fmt: (v) => "목표 " + v.toFixed(1) + "%" }));
   }
+
 
   function renderWeekly() {
     const w = history.weekly.slice().reverse();

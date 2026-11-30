@@ -203,11 +203,15 @@ def build(now_utc: datetime | None = None) -> int:
             "sma_window": strategy.SMA_WINDOW,
         },
     }
-    daily = [
-        {k: r[k] for k in ("date", "close", "tv_hv", "w", "sma250", "above_sma") if k in r}
-        for r in series[-HISTORY_DAYS:]
-        if "tv_hv" in r
-    ]
+    qld_close = {d.isoformat(): round(c, 4) for d, c, _ in fetched.get("QLD", [])}
+    daily = []
+    for r in series[-HISTORY_DAYS:]:
+        if "tv_hv" not in r:
+            continue
+        row = {k: r[k] for k in ("date", "close", "tv_hv", "w", "sma250", "above_sma") if k in r}
+        if r["date"] in qld_close:
+            row["qld"] = qld_close[r["date"]]
+        daily.append(row)
     history = {"generated_at": generated, "daily": daily, "weekly": weekly[-110:]}
     write_json(latest_path, latest)
     write_json(history_path, history)

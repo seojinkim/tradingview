@@ -142,13 +142,15 @@ footer{font-size:12px;color:var(--muted);text-align:center;margin-top:20px;line-
   </section>
 
   <section class="card">
-    <div class="row"><h2 style="margin:0">추이</h2>
+    <div class="row"><h2 style="margin:0">추이 <span class="label" style="font-weight:400">· 차트를 짚으면 세 차트에 같은 날짜 표시</span></h2>
       <div class="seg" role="group" aria-label="기간">
         <button type="button" data-range="252" aria-pressed="true">1년</button>
         <button type="button" data-range="504" aria-pressed="false">2년</button>
       </div>
     </div>
-    <div class="label" style="margin-top:12px">TradingView HV(20) · 점선 <span id="refLabel">18</span> = 목표 비중 100% 경계</div>
+    <div class="label" style="margin-top:12px">QLD 종가 ($) · <span id="qldChg"></span></div>
+    <div class="chart" id="chartQld"></div>
+    <div class="label" style="margin-top:14px">TradingView HV(20) · 점선 <span id="refLabel">18</span> = 목표 비중 100% 경계</div>
     <div class="chart" id="chartHv"></div>
     <div class="label" style="margin-top:14px">목표 QLD 비중 (%) · 일별 "오늘 기준" 값</div>
     <div class="chart" id="chartW"></div>
