@@ -66,6 +66,10 @@ jobs:
           rm -rf _site && mkdir -p _site
           cp -r index.html app.js rebalance.js data _site/
           touch _site/.nojekyll
+          # 브라우저 캐시 때문에 옛 스크립트가 쓰이지 않도록 코드 내용 기준 버전을 주소에 붙임
+          VER=$(cat app.js rebalance.js | sha1sum | cut -c1-8)
+          sed -i "s|src=\"rebalance.js\"|src=\"rebalance.js?v=${VER}\"|; s|src=\"app.js\"|src=\"app.js?v=${VER}\"|" _site/index.html
+          grep -q "app.js?v=${VER}" _site/index.html
           cd _site
           git init -q -b gh-pages
           git add -A
