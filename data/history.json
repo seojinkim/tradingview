@@ -1,89 +1,102 @@
 {
- "generated_at": "2026-11-29T07:29:30+00:00",
+ "generated_at": "2026-11-30T05:31:30+00:00",
  "daily": [
   {
    "date": "2024-11-08",
    "close": 514.14,
-   "tv_hv": 21.5488,
-   "w": 0.835315
+   "tv_hv": 21.5487,
+   "w": 0.835317,
+   "qld": 55.3
   },
   {
    "date": "2024-11-11",
    "close": 513.84,
    "tv_hv": 21.3932,
-   "w": 0.841389
+   "w": 0.841391,
+   "qld": 55.23
   },
   {
    "date": "2024-11-12",
    "close": 512.91,
    "tv_hv": 20.4233,
-   "w": 0.881344
+   "w": 0.881346,
+   "qld": 55.035
   },
   {
    "date": "2024-11-13",
    "close": 512.25,
    "tv_hv": 20.4579,
-   "w": 0.879856
+   "w": 0.879857,
+   "qld": 54.88
   },
   {
    "date": "2024-11-14",
    "close": 508.69,
    "tv_hv": 20.8022,
-   "w": 0.865293
+   "w": 0.865295,
+   "qld": 54.09
   },
   {
    "date": "2024-11-15",
    "close": 496.57,
    "tv_hv": 23.281,
-   "w": 0.773162
+   "w": 0.773162,
+   "qld": 51.475
   },
   {
    "date": "2024-11-18",
    "close": 500.02,
    "tv_hv": 23.4407,
-   "w": 0.767895
+   "w": 0.767895,
+   "qld": 52.21
   },
   {
    "date": "2024-11-19",
    "close": 503.46,
    "tv_hv": 23.5914,
-   "w": 0.762991
+   "w": 0.762991,
+   "qld": 52.905
   },
   {
    "date": "2024-11-20",
    "close": 503.17,
    "tv_hv": 22.5167,
-   "w": 0.799406
+   "w": 0.799405,
+   "qld": 52.84
   },
   {
    "date": "2024-11-21",
    "close": 504.98,
    "tv_hv": 22.3543,
-   "w": 0.805215
+   "w": 0.805214,
+   "qld": 53.225
   },
   {
    "date": "2024-11-22",
    "close": 505.79,
    "tv_hv": 22.2562,
-   "w": 0.808764,
+   "w": 0.808763,
    "sma250": 453.2479,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 53.36
   },
   {
    "date": "2024-11-25",
    "close": 506.59,
-   "tv_hv": 22.2537,
-   "w": 0.808853,
+   "tv_hv": 22.2538,
+   "w": 0.808852,
    "sma250": 453.7135,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 53.525
   },
   {
    "date": "2024-11-26",
    "close": 509.31,
-   "tv_hv": 22.0301,
-   "w": 0.817063,
+   "tv_hv": 22.0302,
+   "w": 0.817062,
    "sma250": 454.1915,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 54.085
   },
   {
    "date": "2024-11-27",
@@ -91,39 +104,44 @@
    "tv_hv": 22.0529,
    "w": 0.816218,
    "sma250": 454.6574,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 53.225
   },
   {
    "date": "2024-11-29",
    "close": 509.74,
    "tv_hv": 18.9501,
-   "w": 0.949862,
+   "w": 0.949861,
    "sma250": 455.1366,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 54.105
   },
   {
    "date": "2024-12-02",
    "close": 515.29,
    "tv_hv": 19.1623,
-   "w": 0.939345,
+   "w": 0.939344,
    "sma250": 455.6524,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 55.285
   },
   {
    "date": "2024-12-03",
    "close": 516.87,
    "tv_hv": 18.9989,
-   "w": 0.947422,
+   "w": 0.947421,
    "sma250": 456.1708,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 55.635
   },
   {
    "date": "2024-12-04",
    "close": 523.26,
    "tv_hv": 18.9637,
-   "w": 0.949181,
+   "w": 0.94918,
    "sma250": 456.7236,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 56.99
   },
   {
    "date": "2024-12-05",
@@ -131,7 +149,8 @@
    "tv_hv": 15.968,
    "w": 1.0,
    "sma250": 457.2491,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 56.675
   },
   {
    "date": "2024-12-06",
@@ -139,23 +158,26 @@
    "tv_hv": 15.1125,
    "w": 1.0,
    "sma250": 457.7864,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 57.665
   },
   {
    "date": "2024-12-09",
    "close": 522.38,
-   "tv_hv": 15.5768,
+   "tv_hv": 15.5769,
    "w": 1.0,
    "sma250": 458.2938,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 56.74
   },
   {
    "date": "2024-12-10",
    "close": 520.6,
-   "tv_hv": 15.6668,
+   "tv_hv": 15.6669,
    "w": 1.0,
    "sma250": 458.7815,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 56.325
   },
   {
    "date": "2024-12-11",
@@ -163,7 +185,8 @@
    "tv_hv": 17.151,
    "w": 1.0,
    "sma250": 459.2862,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 58.355
   },
   {
    "date": "2024-12-12",
@@ -171,7 +194,8 @@
    "tv_hv": 17.4456,
    "w": 1.0,
    "sma250": 459.7787,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 57.59
   },
   {
    "date": "2024-12-13",
@@ -179,7 +203,8 @@
    "tv_hv": 17.2287,
    "w": 1.0,
    "sma250": 460.2794,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 58.44
   },
   {
    "date": "2024-12-16",
@@ -187,15 +212,17 @@
    "tv_hv": 13.6044,
    "w": 1.0,
    "sma250": 460.8038,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 60.125
   },
   {
    "date": "2024-12-17",
    "close": 535.8,
-   "tv_hv": 13.9771,
+   "tv_hv": 13.977,
    "w": 1.0,
    "sma250": 461.3104,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 59.59
   },
   {
    "date": "2024-12-18",
@@ -203,55 +230,62 @@
    "tv_hv": 21.6984,
    "w": 0.829553,
    "sma250": 461.7639,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 55.29
   },
   {
    "date": "2024-12-19",
    "close": 514.17,
    "tv_hv": 21.819,
-   "w": 0.824969,
+   "w": 0.82497,
    "sma250": 462.1895,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 54.755
   },
   {
    "date": "2024-12-20",
    "close": 518.66,
    "tv_hv": 22.0286,
-   "w": 0.817119,
+   "w": 0.81712,
    "sma250": 462.6306,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 55.725
   },
   {
    "date": "2024-12-23",
    "close": 522.87,
    "tv_hv": 22.3025,
-   "w": 0.807084,
+   "w": 0.807085,
    "sma250": 463.0786,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 56.74
   },
   {
    "date": "2024-12-24",
    "close": 529.96,
    "tv_hv": 22.83,
-   "w": 0.788437,
+   "w": 0.788438,
    "sma250": 463.5524,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 58.27
   },
   {
    "date": "2024-12-26",
    "close": 529.6,
    "tv_hv": 22.8226,
-   "w": 0.788692,
+   "w": 0.788693,
    "sma250": 464.0256,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 58.165
   },
   {
    "date": "2024-12-27",
    "close": 522.56,
    "tv_hv": 23.3654,
-   "w": 0.77037,
+   "w": 0.770369,
    "sma250": 464.4778,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 56.58
   },
   {
    "date": "2024-12-30",
@@ -259,7 +293,8 @@
    "tv_hv": 23.9675,
    "w": 0.751018,
    "sma250": 464.9299,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 55.065
   },
   {
    "date": "2024-12-31",
@@ -267,7 +302,8 @@
    "tv_hv": 23.8226,
    "w": 0.755586,
    "sma250": 465.3815,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 54.12
   },
   {
    "date": "2025-01-02",
@@ -275,7 +311,8 @@
    "tv_hv": 23.7844,
    "w": 0.756799,
    "sma250": 465.8373,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 53.88
   },
   {
    "date": "2025-01-03",
@@ -283,7 +320,8 @@
    "tv_hv": 24.2261,
    "w": 0.742999,
    "sma250": 466.3246,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 55.64
   },
   {
    "date": "2025-01-06",
@@ -291,247 +329,278 @@
    "tv_hv": 24.6861,
    "w": 0.729156,
    "sma250": 466.803,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 56.905
   },
   {
    "date": "2025-01-07",
    "close": 515.18,
-   "tv_hv": 25.5112,
-   "w": 0.705572,
+   "tv_hv": 25.5113,
+   "w": 0.705571,
    "sma250": 467.2407,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 54.855
   },
   {
    "date": "2025-01-08",
    "close": 515.27,
-   "tv_hv": 25.3381,
-   "w": 0.710392,
+   "tv_hv": 25.3382,
+   "w": 0.710391,
    "sma250": 467.6678,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 54.865
   },
   {
    "date": "2025-01-10",
    "close": 507.19,
    "tv_hv": 26.1027,
-   "w": 0.689585,
+   "w": 0.689584,
    "sma250": 468.0591,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 53.115
   },
   {
    "date": "2025-01-13",
    "close": 505.56,
    "tv_hv": 24.7468,
-   "w": 0.727368,
+   "w": 0.727366,
    "sma250": 468.4431,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 52.785
   },
   {
    "date": "2025-01-14",
    "close": 505.08,
    "tv_hv": 24.6824,
-   "w": 0.729265,
+   "w": 0.729263,
    "sma250": 468.8254,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 52.66
   },
   {
    "date": "2025-01-15",
    "close": 516.7,
-   "tv_hv": 26.4945,
-   "w": 0.679386,
+   "tv_hv": 26.4946,
+   "w": 0.679384,
    "sma250": 469.2633,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 55.04
   },
   {
    "date": "2025-01-16",
    "close": 513.08,
-   "tv_hv": 25.6878,
-   "w": 0.700721,
+   "tv_hv": 25.6879,
+   "w": 0.700719,
    "sma250": 469.6637,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 54.305
   },
   {
    "date": "2025-01-17",
    "close": 521.74,
    "tv_hv": 26.8545,
-   "w": 0.67028,
+   "w": 0.670279,
    "sma250": 470.0659,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 56.095
   },
   {
    "date": "2025-01-21",
    "close": 524.8,
    "tv_hv": 21.9971,
-   "w": 0.818289,
+   "w": 0.818288,
    "sma250": 470.4782,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 56.7
   },
   {
    "date": "2025-01-22",
    "close": 531.51,
-   "tv_hv": 22.3939,
-   "w": 0.803789,
+   "tv_hv": 22.394,
+   "w": 0.803788,
    "sma250": 470.9103,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 58.18
   },
   {
    "date": "2025-01-23",
    "close": 532.64,
-   "tv_hv": 22.1876,
-   "w": 0.811262,
+   "tv_hv": 22.1877,
+   "w": 0.811261,
    "sma250": 471.3376,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 58.435
   },
   {
    "date": "2025-01-24",
    "close": 529.63,
    "tv_hv": 22.0625,
-   "w": 0.815866,
+   "w": 0.815864,
    "sma250": 471.7507,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 57.745
   },
   {
    "date": "2025-01-27",
    "close": 514.21,
-   "tv_hv": 24.6205,
-   "w": 0.731097,
+   "tv_hv": 24.6206,
+   "w": 0.731095,
    "sma250": 472.1123,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 54.33
   },
   {
    "date": "2025-01-28",
    "close": 521.81,
-   "tv_hv": 25.5279,
-   "w": 0.705111,
+   "tv_hv": 25.528,
+   "w": 0.705109,
    "sma250": 472.4869,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 55.965
   },
   {
    "date": "2025-01-29",
    "close": 520.83,
-   "tv_hv": 24.9307,
-   "w": 0.722002,
+   "tv_hv": 24.9308,
+   "w": 0.722,
    "sma250": 472.869,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 55.74
   },
   {
    "date": "2025-01-30",
    "close": 523.05,
-   "tv_hv": 24.2971,
-   "w": 0.740828,
+   "tv_hv": 24.2972,
+   "w": 0.740825,
    "sma250": 473.2934,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 56.205
   },
   {
    "date": "2025-01-31",
    "close": 522.29,
-   "tv_hv": 23.9822,
-   "w": 0.750556,
+   "tv_hv": 23.9823,
+   "w": 0.750553,
    "sma250": 473.695,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 56.005
   },
   {
    "date": "2025-02-03",
    "close": 518.11,
-   "tv_hv": 24.2542,
-   "w": 0.742138,
+   "tv_hv": 24.2543,
+   "w": 0.742136,
    "sma250": 474.0514,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 55.115
   },
   {
    "date": "2025-02-04",
    "close": 524.47,
-   "tv_hv": 23.8396,
-   "w": 0.755047,
+   "tv_hv": 23.8397,
+   "w": 0.755044,
    "sma250": 474.4355,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 56.46
   },
   {
    "date": "2025-02-05",
    "close": 526.85,
-   "tv_hv": 23.4355,
-   "w": 0.768065,
+   "tv_hv": 23.4356,
+   "w": 0.768063,
    "sma250": 474.8325,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 56.955
   },
   {
    "date": "2025-02-06",
    "close": 529.6,
    "tv_hv": 22.0959,
-   "w": 0.814631,
+   "w": 0.814629,
    "sma250": 475.223,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 57.53
   },
   {
    "date": "2025-02-07",
    "close": 522.92,
    "tv_hv": 22.8605,
-   "w": 0.787386,
+   "w": 0.787384,
    "sma250": 475.5835,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 56.075
   },
   {
    "date": "2025-02-10",
    "close": 529.25,
    "tv_hv": 22.1105,
-   "w": 0.814094,
+   "w": 0.814092,
    "sma250": 475.9523,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 57.395
   },
   {
    "date": "2025-02-11",
    "close": 527.99,
-   "tv_hv": 22.0763,
-   "w": 0.815354,
+   "tv_hv": 22.0764,
+   "w": 0.815352,
    "sma250": 476.3229,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 57.125
   },
   {
    "date": "2025-02-12",
    "close": 528.3,
-   "tv_hv": 22.0459,
-   "w": 0.816478,
+   "tv_hv": 22.046,
+   "w": 0.816476,
    "sma250": 476.7219,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 57.19
   },
   {
    "date": "2025-02-13",
    "close": 535.9,
-   "tv_hv": 20.8596,
+   "tv_hv": 20.8597,
    "w": 0.86291,
    "sma250": 477.1326,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 58.82
   },
   {
    "date": "2025-02-14",
    "close": 538.15,
    "tv_hv": 20.5107,
-   "w": 0.877592,
+   "w": 0.877591,
    "sma250": 477.5472,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 59.27
   },
   {
    "date": "2025-02-18",
    "close": 539.37,
    "tv_hv": 19.524,
-   "w": 0.921944,
+   "w": 0.921941,
    "sma250": 477.9824,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 59.53
   },
   {
    "date": "2025-02-19",
    "close": 539.52,
    "tv_hv": 19.4436,
-   "w": 0.925755,
+   "w": 0.925752,
    "sma250": 478.4312,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 59.56
   },
   {
    "date": "2025-02-20",
    "close": 537.23,
-   "tv_hv": 18.9165,
-   "w": 0.951549,
+   "tv_hv": 18.9166,
+   "w": 0.951547,
    "sma250": 478.8776,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 59.03
   },
   {
    "date": "2025-02-21",
@@ -539,15 +608,17 @@
    "tv_hv": 20.9029,
    "w": 0.861123,
    "sma250": 479.2297,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 56.57
   },
   {
    "date": "2025-02-24",
    "close": 519.87,
    "tv_hv": 21.3319,
-   "w": 0.843808,
+   "w": 0.843807,
    "sma250": 479.562,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 55.205
   },
   {
    "date": "2025-02-25",
@@ -555,15 +626,17 @@
    "tv_hv": 18.1161,
    "w": 0.993593,
    "sma250": 479.8691,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 53.805
   },
   {
    "date": "2025-02-26",
    "close": 514.56,
-   "tv_hv": 16.9768,
+   "tv_hv": 16.9767,
    "w": 1.0,
    "sma250": 480.177,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 54.05
   },
   {
    "date": "2025-02-27",
@@ -571,15 +644,17 @@
    "tv_hv": 20.4771,
    "w": 0.87903,
    "sma250": 480.437,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 51.07
   },
   {
    "date": "2025-02-28",
    "close": 508.17,
-   "tv_hv": 21.6337,
+   "tv_hv": 21.6336,
    "w": 0.832037,
    "sma250": 480.7136,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 52.645
   },
   {
    "date": "2025-03-03",
@@ -587,7 +662,8 @@
    "tv_hv": 23.2848,
    "w": 0.773036,
    "sma250": 480.9194,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 50.395
   },
   {
    "date": "2025-03-04",
@@ -595,7 +671,8 @@
    "tv_hv": 23.1596,
    "w": 0.777214,
    "sma250": 481.1255,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 50.025
   },
   {
    "date": "2025-03-05",
@@ -603,7 +680,8 @@
    "tv_hv": 23.247,
    "w": 0.774294,
    "sma250": 481.3894,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 51.335
   },
   {
    "date": "2025-03-06",
@@ -611,23 +689,26 @@
    "tv_hv": 25.3614,
    "w": 0.709741,
    "sma250": 481.587,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 48.51
   },
   {
    "date": "2025-03-07",
    "close": 491.79,
-   "tv_hv": 25.5138,
+   "tv_hv": 25.5139,
    "w": 0.705499,
    "sma250": 481.7724,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 49.18
   },
   {
    "date": "2025-03-10",
    "close": 472.73,
    "tv_hv": 29.3913,
-   "w": 0.612427,
+   "w": 0.612426,
    "sma250": 481.9072,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 45.455
   },
   {
    "date": "2025-03-11",
@@ -635,15 +716,17 @@
    "tv_hv": 28.4606,
    "w": 0.632453,
    "sma250": 482.044,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 45.125
   },
   {
    "date": "2025-03-12",
    "close": 476.92,
-   "tv_hv": 29.3065,
+   "tv_hv": 29.3066,
    "w": 0.614197,
    "sma250": 482.1771,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 46.165
   },
   {
    "date": "2025-03-13",
@@ -651,7 +734,8 @@
    "tv_hv": 29.681,
    "w": 0.606449,
    "sma250": 482.2894,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 44.475
   },
   {
    "date": "2025-03-14",
@@ -659,7 +743,8 @@
    "tv_hv": 31.1141,
    "w": 0.578515,
    "sma250": 482.4515,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 46.595
   },
   {
    "date": "2025-03-17",
@@ -667,7 +752,8 @@
    "tv_hv": 31.258,
    "w": 0.575853,
    "sma250": 482.6469,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 47.195
   },
   {
    "date": "2025-03-18",
@@ -675,7 +761,8 @@
    "tv_hv": 31.4334,
    "w": 0.572639,
    "sma250": 482.7952,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 45.6
   },
   {
    "date": "2025-03-19",
@@ -683,7 +770,8 @@
    "tv_hv": 32.3908,
    "w": 0.555714,
    "sma250": 482.9644,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 46.76
   },
   {
    "date": "2025-03-20",
@@ -691,15 +779,17 @@
    "tv_hv": 32.4,
    "w": 0.555556,
    "sma250": 483.1064,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 46.45
   },
   {
    "date": "2025-03-21",
    "close": 480.84,
    "tv_hv": 31.885,
-   "w": 0.56453,
+   "w": 0.564529,
    "sma250": 483.2463,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 46.78
   },
   {
    "date": "2025-03-24",
@@ -707,7 +797,8 @@
    "tv_hv": 33.4922,
    "w": 0.537438,
    "sma250": 483.4234,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 48.75
   },
   {
    "date": "2025-03-25",
@@ -715,7 +806,8 @@
    "tv_hv": 33.3782,
    "w": 0.539274,
    "sma250": 483.6182,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 49.33
   },
   {
    "date": "2025-03-26",
@@ -723,31 +815,35 @@
    "tv_hv": 34.0211,
    "w": 0.529084,
    "sma250": 483.7824,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 47.505
   },
   {
    "date": "2025-03-27",
    "close": 481.62,
-   "tv_hv": 32.2209,
-   "w": 0.558644,
+   "tv_hv": 32.2208,
+   "w": 0.558645,
    "sma250": 483.9296,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 46.94
   },
   {
    "date": "2025-03-28",
    "close": 468.94,
-   "tv_hv": 32.8439,
+   "tv_hv": 32.8438,
    "w": 0.548048,
    "sma250": 484.0293,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 44.47
   },
   {
    "date": "2025-03-31",
    "close": 468.92,
    "tv_hv": 31.8858,
-   "w": 0.564514,
+   "w": 0.564515,
    "sma250": 484.1252,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 44.44
   },
   {
    "date": "2025-04-01",
@@ -755,47 +851,53 @@
    "tv_hv": 32.2046,
    "w": 0.558926,
    "sma250": 484.2516,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 45.135
   },
   {
    "date": "2025-04-02",
    "close": 476.15,
-   "tv_hv": 31.7985,
-   "w": 0.566065,
+   "tv_hv": 31.7984,
+   "w": 0.566066,
    "sma250": 484.3878,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 45.795
   },
   {
    "date": "2025-04-03",
    "close": 450.66,
-   "tv_hv": 37.2752,
-   "w": 0.482895,
+   "tv_hv": 37.2751,
+   "w": 0.482896,
    "sma250": 484.449,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 40.9
   },
   {
    "date": "2025-04-04",
    "close": 422.67,
    "tv_hv": 44.5088,
-   "w": 0.404414,
+   "w": 0.404415,
    "sma250": 484.3778,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 35.905
   },
   {
    "date": "2025-04-07",
    "close": 423.69,
-   "tv_hv": 42.3756,
-   "w": 0.424773,
+   "tv_hv": 42.3755,
+   "w": 0.424774,
    "sma250": 484.3102,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 36.01
   },
   {
    "date": "2025-04-08",
    "close": 416.06,
-   "tv_hv": 42.6794,
-   "w": 0.421749,
+   "tv_hv": 42.6793,
+   "w": 0.42175,
    "sma250": 484.2055,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 34.67
   },
   {
    "date": "2025-04-09",
@@ -803,31 +905,35 @@
    "tv_hv": 65.4157,
    "w": 0.275163,
    "sma250": 484.316,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 42.815
   },
   {
    "date": "2025-04-10",
    "close": 446.18,
-   "tv_hv": 67.4386,
-   "w": 0.266909,
+   "tv_hv": 67.4385,
+   "w": 0.26691,
    "sma250": 484.3193,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 39.315
   },
   {
    "date": "2025-04-11",
    "close": 454.4,
-   "tv_hv": 67.0789,
+   "tv_hv": 67.0788,
    "w": 0.268341,
    "sma250": 484.3838,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 40.705
   },
   {
    "date": "2025-04-14",
    "close": 457.48,
    "tv_hv": 67.0862,
-   "w": 0.268311,
+   "w": 0.268312,
    "sma250": 484.4895,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 41.27
   },
   {
    "date": "2025-04-15",
@@ -835,7 +941,8 @@
    "tv_hv": 66.7926,
    "w": 0.269491,
    "sma250": 484.597,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 41.365
   },
   {
    "date": "2025-04-16",
@@ -843,7 +950,8 @@
    "tv_hv": 67.4925,
    "w": 0.266696,
    "sma250": 484.6704,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 38.88
   },
   {
    "date": "2025-04-17",
@@ -851,15 +959,17 @@
    "tv_hv": 67.5101,
    "w": 0.266627,
    "sma250": 484.7532,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 38.82
   },
   {
    "date": "2025-04-21",
    "close": 433.11,
-   "tv_hv": 68.0019,
+   "tv_hv": 68.0018,
    "w": 0.264699,
    "sma250": 484.827,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 36.92
   },
   {
    "date": "2025-04-22",
@@ -867,7 +977,8 @@
    "tv_hv": 68.3268,
    "w": 0.26344,
    "sma250": 484.9296,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 38.805
   },
   {
    "date": "2025-04-23",
@@ -875,15 +986,17 @@
    "tv_hv": 69.1524,
    "w": 0.260295,
    "sma250": 485.0476,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 40.53
   },
   {
    "date": "2025-04-24",
    "close": 467.35,
-   "tv_hv": 70.0676,
+   "tv_hv": 70.0675,
    "w": 0.256895,
    "sma250": 485.211,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 42.835
   },
   {
    "date": "2025-04-25",
@@ -891,7 +1004,8 @@
    "tv_hv": 70.2448,
    "w": 0.256247,
    "sma250": 485.4034,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 43.78
   },
   {
    "date": "2025-04-28",
@@ -899,7 +1013,8 @@
    "tv_hv": 69.3342,
    "w": 0.259612,
    "sma250": 485.569,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 43.76
   },
   {
    "date": "2025-04-29",
@@ -907,7 +1022,8 @@
    "tv_hv": 69.3819,
    "w": 0.259434,
    "sma250": 485.7402,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 44.3
   },
   {
    "date": "2025-04-30",
@@ -915,7 +1031,8 @@
    "tv_hv": 69.3077,
    "w": 0.259711,
    "sma250": 485.9437,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 44.29
   },
   {
    "date": "2025-05-01",
@@ -923,7 +1040,8 @@
    "tv_hv": 69.4531,
    "w": 0.259168,
    "sma250": 486.1843,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 45.375
   },
   {
    "date": "2025-05-02",
@@ -931,7 +1049,8 @@
    "tv_hv": 65.2058,
    "w": 0.276049,
    "sma250": 486.432,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 46.77
   },
   {
    "date": "2025-05-05",
@@ -939,15 +1058,17 @@
    "tv_hv": 58.2298,
    "w": 0.30912,
    "sma250": 486.6338,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 46.22
   },
   {
    "date": "2025-05-06",
    "close": 481.41,
-   "tv_hv": 58.6025,
-   "w": 0.307154,
+   "tv_hv": 58.6024,
+   "w": 0.307155,
    "sma250": 486.7985,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 45.37
   },
   {
    "date": "2025-05-07",
@@ -955,39 +1076,44 @@
    "tv_hv": 57.6267,
    "w": 0.312355,
    "sma250": 486.9704,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 45.71
   },
   {
    "date": "2025-05-08",
    "close": 488.29,
    "tv_hv": 34.3497,
-   "w": 0.524023,
+   "w": 0.524022,
    "sma250": 487.1633,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 46.62
   },
   {
    "date": "2025-05-09",
    "close": 487.97,
    "tv_hv": 27.9643,
-   "w": 0.643678,
+   "w": 0.643677,
    "sma250": 487.3511,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 46.54
   },
   {
    "date": "2025-05-12",
    "close": 507.85,
    "tv_hv": 31.1847,
-   "w": 0.577206,
+   "w": 0.577205,
    "sma250": 487.6143,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 50.33
   },
   {
    "date": "2025-05-13",
    "close": 515.59,
    "tv_hv": 31.437,
-   "w": 0.572574,
+   "w": 0.572573,
    "sma250": 487.9043,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 51.845
   },
   {
    "date": "2025-05-14",
@@ -995,23 +1121,26 @@
    "tv_hv": 31.3648,
    "w": 0.573892,
    "sma250": 488.1953,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 52.465
   },
   {
    "date": "2025-05-15",
    "close": 519.25,
-   "tv_hv": 27.0496,
+   "tv_hv": 27.0497,
    "w": 0.665443,
    "sma250": 488.4607,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 52.58
   },
   {
    "date": "2025-05-16",
    "close": 521.51,
-   "tv_hv": 26.8708,
-   "w": 0.669871,
+   "tv_hv": 26.8709,
+   "w": 0.66987,
    "sma250": 488.7388,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 53.03
   },
   {
    "date": "2025-05-19",
@@ -1019,31 +1148,35 @@
    "tv_hv": 22.9162,
    "w": 0.78547,
    "sma250": 489.0198,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 53.105
   },
   {
    "date": "2025-05-20",
    "close": 520.27,
    "tv_hv": 22.2822,
-   "w": 0.80782,
+   "w": 0.807819,
    "sma250": 489.2813,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 52.725
   },
   {
    "date": "2025-05-21",
    "close": 513.04,
    "tv_hv": 23.0869,
-   "w": 0.779664,
+   "w": 0.779663,
    "sma250": 489.5102,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 51.26
   },
   {
    "date": "2025-05-22",
    "close": 514.0,
    "tv_hv": 21.0753,
-   "w": 0.854082,
+   "w": 0.854081,
    "sma250": 489.7434,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 51.45
   },
   {
    "date": "2025-05-23",
@@ -1051,7 +1184,8 @@
    "tv_hv": 21.6598,
    "w": 0.831033,
    "sma250": 489.9657,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 50.47
   },
   {
    "date": "2025-05-27",
@@ -1059,23 +1193,26 @@
    "tv_hv": 23.0343,
    "w": 0.781443,
    "sma250": 490.2188,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 52.815
   },
   {
    "date": "2025-05-28",
    "close": 518.91,
    "tv_hv": 23.3441,
-   "w": 0.771073,
+   "w": 0.771074,
    "sma250": 490.4557,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 52.365
   },
   {
    "date": "2025-05-29",
    "close": 519.93,
-   "tv_hv": 23.2869,
-   "w": 0.772968,
+   "tv_hv": 23.2868,
+   "w": 0.772969,
    "sma250": 490.7097,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 52.555
   },
   {
    "date": "2025-05-30",
@@ -1083,15 +1220,17 @@
    "tv_hv": 23.1044,
    "w": 0.779072,
    "sma250": 490.9799,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 52.365
   },
   {
    "date": "2025-06-02",
    "close": 523.21,
-   "tv_hv": 22.6812,
+   "tv_hv": 22.6811,
    "w": 0.793611,
    "sma250": 491.2699,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 53.17
   },
   {
    "date": "2025-06-03",
@@ -1099,7 +1238,8 @@
    "tv_hv": 22.3669,
    "w": 0.804761,
    "sma250": 491.5666,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 54.015
   },
   {
    "date": "2025-06-04",
@@ -1107,31 +1247,35 @@
    "tv_hv": 21.5945,
    "w": 0.833544,
    "sma250": 491.8642,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 54.295
   },
   {
    "date": "2025-06-05",
    "close": 524.79,
    "tv_hv": 22.1898,
-   "w": 0.811183,
+   "w": 0.811184,
    "sma250": 492.1092,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 53.445
   },
   {
    "date": "2025-06-06",
    "close": 529.92,
    "tv_hv": 22.1634,
-   "w": 0.812149,
+   "w": 0.81215,
    "sma250": 492.3754,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 54.475
   },
   {
    "date": "2025-06-09",
    "close": 530.7,
    "tv_hv": 22.0979,
-   "w": 0.814557,
+   "w": 0.814558,
    "sma250": 492.6464,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 54.625
   },
   {
    "date": "2025-06-10",
@@ -1139,7 +1283,8 @@
    "tv_hv": 15.6898,
    "w": 1.0,
    "sma250": 492.9239,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 55.355
   },
   {
    "date": "2025-06-11",
@@ -1147,15 +1292,17 @@
    "tv_hv": 14.8478,
    "w": 1.0,
    "sma250": 493.1815,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 54.97
   },
   {
    "date": "2025-06-12",
    "close": 533.66,
-   "tv_hv": 14.7293,
+   "tv_hv": 14.7292,
    "w": 1.0,
    "sma250": 493.4195,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 55.22
   },
   {
    "date": "2025-06-13",
@@ -1163,7 +1310,8 @@
    "tv_hv": 15.8517,
    "w": 1.0,
    "sma250": 493.6205,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 53.805
   },
   {
    "date": "2025-06-16",
@@ -1171,7 +1319,8 @@
    "tv_hv": 16.7121,
    "w": 1.0,
    "sma250": 493.8409,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 55.285
   },
   {
    "date": "2025-06-17",
@@ -1179,7 +1328,8 @@
    "tv_hv": 17.3305,
    "w": 1.0,
    "sma250": 494.017,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 54.185
   },
   {
    "date": "2025-06-18",
@@ -1187,7 +1337,8 @@
    "tv_hv": 17.2467,
    "w": 1.0,
    "sma250": 494.1921,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 54.16
   },
   {
    "date": "2025-06-20",
@@ -1195,7 +1346,8 @@
    "tv_hv": 16.1513,
    "w": 1.0,
    "sma250": 494.3735,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 53.675
   },
   {
    "date": "2025-06-23",
@@ -1203,7 +1355,8 @@
    "tv_hv": 16.5723,
    "w": 1.0,
    "sma250": 494.5794,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 54.795
   },
   {
    "date": "2025-06-24",
@@ -1211,7 +1364,8 @@
    "tv_hv": 16.7279,
    "w": 1.0,
    "sma250": 494.8427,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 56.455
   },
   {
    "date": "2025-06-25",
@@ -1219,7 +1373,8 @@
    "tv_hv": 14.1722,
    "w": 1.0,
    "sma250": 495.0898,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 56.665
   },
   {
    "date": "2025-06-26",
@@ -1227,15 +1382,17 @@
    "tv_hv": 14.1997,
    "w": 1.0,
    "sma250": 495.3532,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 57.735
   },
   {
    "date": "2025-06-27",
    "close": 548.09,
-   "tv_hv": 14.2003,
+   "tv_hv": 14.2004,
    "w": 1.0,
    "sma250": 495.6191,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 58.115
   },
   {
    "date": "2025-06-30",
@@ -1243,7 +1400,8 @@
    "tv_hv": 14.1533,
    "w": 1.0,
    "sma250": 495.9092,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 58.855
   },
   {
    "date": "2025-07-01",
@@ -1251,15 +1409,17 @@
    "tv_hv": 14.7687,
    "w": 1.0,
    "sma250": 496.1695,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 57.83
   },
   {
    "date": "2025-07-02",
    "close": 550.8,
-   "tv_hv": 14.7153,
+   "tv_hv": 14.7152,
    "w": 1.0,
    "sma250": 496.4248,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 58.645
   },
   {
    "date": "2025-07-03",
@@ -1267,71 +1427,80 @@
    "tv_hv": 15.0484,
    "w": 1.0,
    "sma250": 496.6855,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 59.745
   },
   {
    "date": "2025-07-07",
    "close": 552.03,
-   "tv_hv": 15.0491,
+   "tv_hv": 15.0492,
    "w": 1.0,
    "sma250": 496.909,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 58.85
   },
   {
    "date": "2025-07-08",
    "close": 552.34,
-   "tv_hv": 14.736,
+   "tv_hv": 14.7361,
    "w": 1.0,
    "sma250": 497.129,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 58.895
   },
   {
    "date": "2025-07-09",
    "close": 556.25,
-   "tv_hv": 14.8733,
+   "tv_hv": 14.8734,
    "w": 1.0,
    "sma250": 497.3629,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 59.725
   },
   {
    "date": "2025-07-10",
    "close": 555.45,
-   "tv_hv": 14.8368,
+   "tv_hv": 14.8369,
    "w": 1.0,
    "sma250": 497.5729,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 59.535
   },
   {
    "date": "2025-07-11",
    "close": 554.2,
-   "tv_hv": 14.7697,
+   "tv_hv": 14.7698,
    "w": 1.0,
    "sma250": 497.822,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 59.25
   },
   {
    "date": "2025-07-14",
    "close": 556.21,
-   "tv_hv": 14.7837,
+   "tv_hv": 14.7838,
    "w": 1.0,
    "sma250": 498.0675,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 59.655
   },
   {
    "date": "2025-07-15",
    "close": 556.72,
-   "tv_hv": 13.3189,
+   "tv_hv": 13.319,
    "w": 1.0,
    "sma250": 498.3098,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 59.75
   },
   {
    "date": "2025-07-16",
    "close": 557.29,
-   "tv_hv": 12.4238,
+   "tv_hv": 12.4239,
    "w": 1.0,
    "sma250": 498.5536,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 59.88
   },
   {
    "date": "2025-07-17",
@@ -1339,7 +1508,8 @@
    "tv_hv": 11.4748,
    "w": 1.0,
    "sma250": 498.8737,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 60.84
   },
   {
    "date": "2025-07-18",
@@ -1347,7 +1517,8 @@
    "tv_hv": 11.5201,
    "w": 1.0,
    "sma250": 499.2008,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 60.685
   },
   {
    "date": "2025-07-21",
@@ -1355,7 +1526,8 @@
    "tv_hv": 11.1155,
    "w": 1.0,
    "sma250": 499.5565,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 61.31
   },
   {
    "date": "2025-07-22",
@@ -1363,39 +1535,44 @@
    "tv_hv": 11.2599,
    "w": 1.0,
    "sma250": 499.8722,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 60.665
   },
   {
    "date": "2025-07-23",
    "close": 563.81,
-   "tv_hv": 9.8999,
+   "tv_hv": 9.9,
    "w": 1.0,
    "sma250": 500.205,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 61.21
   },
   {
    "date": "2025-07-24",
    "close": 565.01,
-   "tv_hv": 9.8985,
+   "tv_hv": 9.8986,
    "w": 1.0,
    "sma250": 500.6115,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 61.48
   },
   {
    "date": "2025-07-25",
    "close": 566.37,
-   "tv_hv": 9.3929,
+   "tv_hv": 9.393,
    "w": 1.0,
    "sma250": 501.0439,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 61.725
   },
   {
    "date": "2025-07-28",
    "close": 568.14,
-   "tv_hv": 9.3844,
+   "tv_hv": 9.3845,
    "w": 1.0,
    "sma250": 501.4646,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 62.115
   },
   {
    "date": "2025-07-29",
@@ -1403,23 +1580,26 @@
    "tv_hv": 9.2501,
    "w": 1.0,
    "sma250": 501.878,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 61.93
   },
   {
    "date": "2025-07-30",
    "close": 568.02,
-   "tv_hv": 8.1817,
+   "tv_hv": 8.1818,
    "w": 1.0,
    "sma250": 502.32,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 62.075
   },
   {
    "date": "2025-07-31",
    "close": 565.01,
-   "tv_hv": 8.3884,
+   "tv_hv": 8.3886,
    "w": 1.0,
    "sma250": 502.6958,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 61.385
   },
   {
    "date": "2025-08-01",
@@ -1427,7 +1607,8 @@
    "tv_hv": 11.4396,
    "w": 1.0,
    "sma250": 503.0726,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 58.935
   },
   {
    "date": "2025-08-04",
@@ -1435,7 +1616,8 @@
    "tv_hv": 13.3165,
    "w": 1.0,
    "sma250": 503.534,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 61.1
   },
   {
    "date": "2025-08-05",
@@ -1443,15 +1625,17 @@
    "tv_hv": 13.717,
    "w": 1.0,
    "sma250": 504.0336,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 60.255
   },
   {
    "date": "2025-08-06",
    "close": 567.32,
-   "tv_hv": 14.3501,
+   "tv_hv": 14.35,
    "w": 1.0,
    "sma250": 504.5448,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 61.77
   },
   {
    "date": "2025-08-07",
@@ -1459,103 +1643,116 @@
    "tv_hv": 14.3417,
    "w": 1.0,
    "sma250": 505.0827,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 62.185
   },
   {
    "date": "2025-08-08",
    "close": 574.55,
-   "tv_hv": 14.6327,
+   "tv_hv": 14.6325,
    "w": 1.0,
    "sma250": 505.5886,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 63.31
   },
   {
    "date": "2025-08-11",
    "close": 572.85,
-   "tv_hv": 14.7398,
+   "tv_hv": 14.7397,
    "w": 1.0,
    "sma250": 506.0784,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 62.9
   },
   {
    "date": "2025-08-12",
    "close": 580.05,
-   "tv_hv": 15.4316,
+   "tv_hv": 15.4314,
    "w": 1.0,
    "sma250": 506.593,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 64.5
   },
   {
    "date": "2025-08-13",
    "close": 580.34,
-   "tv_hv": 15.4395,
+   "tv_hv": 15.4393,
    "w": 1.0,
    "sma250": 507.0641,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 64.55
   },
   {
    "date": "2025-08-14",
    "close": 579.89,
-   "tv_hv": 15.2464,
+   "tv_hv": 15.2463,
    "w": 1.0,
    "sma250": 507.5327,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 64.435
   },
   {
    "date": "2025-08-15",
    "close": 577.34,
-   "tv_hv": 15.418,
+   "tv_hv": 15.4178,
    "w": 1.0,
    "sma250": 507.9444,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 63.83
   },
   {
    "date": "2025-08-18",
    "close": 577.11,
-   "tv_hv": 15.3444,
+   "tv_hv": 15.3443,
    "w": 1.0,
    "sma250": 508.3527,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 63.79
   },
   {
    "date": "2025-08-19",
    "close": 569.28,
-   "tv_hv": 16.3537,
+   "tv_hv": 16.3536,
    "w": 1.0,
    "sma250": 508.7048,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 62.04
   },
   {
    "date": "2025-08-20",
    "close": 565.9,
-   "tv_hv": 16.4879,
+   "tv_hv": 16.4878,
    "w": 1.0,
    "sma250": 509.0473,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 61.285
   },
   {
    "date": "2025-08-21",
    "close": 563.28,
-   "tv_hv": 16.583,
+   "tv_hv": 16.5829,
    "w": 1.0,
    "sma250": 509.3704,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 60.725
   },
   {
    "date": "2025-08-22",
    "close": 571.97,
-   "tv_hv": 17.7741,
+   "tv_hv": 17.774,
    "w": 1.0,
    "sma250": 509.7589,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 62.57
   },
   {
    "date": "2025-08-25",
    "close": 570.32,
-   "tv_hv": 17.788,
+   "tv_hv": 17.7879,
    "w": 1.0,
    "sma250": 510.1202,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 62.195
   },
   {
    "date": "2025-08-26",
@@ -1563,23 +1760,26 @@
    "tv_hv": 17.8391,
    "w": 1.0,
    "sma250": 510.5093,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 62.695
   },
   {
    "date": "2025-08-27",
    "close": 573.49,
-   "tv_hv": 17.8411,
+   "tv_hv": 17.841,
    "w": 1.0,
    "sma250": 510.8962,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 62.87
   },
   {
    "date": "2025-08-28",
    "close": 577.08,
-   "tv_hv": 17.8051,
+   "tv_hv": 17.805,
    "w": 1.0,
    "sma250": 511.3191,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 63.635
   },
   {
    "date": "2025-08-29",
@@ -1587,7 +1787,8 @@
    "tv_hv": 16.3008,
    "w": 1.0,
    "sma250": 511.7181,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 62.11
   },
   {
    "date": "2025-09-02",
@@ -1595,7 +1796,8 @@
    "tv_hv": 15.015,
    "w": 1.0,
    "sma250": 512.0755,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 61.08
   },
   {
    "date": "2025-09-03",
@@ -1603,7 +1805,8 @@
    "tv_hv": 15.017,
    "w": 1.0,
    "sma250": 512.5085,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 62.01
   },
   {
    "date": "2025-09-04",
@@ -1611,7 +1814,8 @@
    "tv_hv": 14.5871,
    "w": 1.0,
    "sma250": 512.967,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 63.14
   },
   {
    "date": "2025-09-05",
@@ -1619,23 +1823,26 @@
    "tv_hv": 14.5443,
    "w": 1.0,
    "sma250": 513.4271,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 63.28
   },
   {
    "date": "2025-09-08",
    "close": 578.87,
-   "tv_hv": 14.1741,
+   "tv_hv": 14.1742,
    "w": 1.0,
    "sma250": 513.9478,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 63.9
   },
   {
    "date": "2025-09-09",
    "close": 580.51,
-   "tv_hv": 14.1303,
+   "tv_hv": 14.1304,
    "w": 1.0,
    "sma250": 514.452,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 64.245
   },
   {
    "date": "2025-09-10",
@@ -1643,7 +1850,8 @@
    "tv_hv": 13.1458,
    "w": 1.0,
    "sma250": 514.9402,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 64.285
   },
   {
    "date": "2025-09-11",
@@ -1651,7 +1859,8 @@
    "tv_hv": 13.3622,
    "w": 1.0,
    "sma250": 515.402,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 65.015
   },
   {
    "date": "2025-09-12",
@@ -1659,63 +1868,71 @@
    "tv_hv": 13.4585,
    "w": 1.0,
    "sma250": 515.8558,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 65.575
   },
   {
    "date": "2025-09-15",
    "close": 591.68,
-   "tv_hv": 13.6591,
+   "tv_hv": 13.6592,
    "w": 1.0,
    "sma250": 516.3211,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 66.69
   },
   {
    "date": "2025-09-16",
    "close": 591.18,
-   "tv_hv": 13.6701,
+   "tv_hv": 13.6702,
    "w": 1.0,
    "sma250": 516.7929,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 66.54
   },
   {
    "date": "2025-09-17",
    "close": 590.0,
-   "tv_hv": 12.1316,
+   "tv_hv": 12.1317,
    "w": 1.0,
    "sma250": 517.2589,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 66.255
   },
   {
    "date": "2025-09-18",
    "close": 595.32,
-   "tv_hv": 11.9847,
+   "tv_hv": 11.9848,
    "w": 1.0,
    "sma250": 517.7544,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 67.48
   },
   {
    "date": "2025-09-19",
    "close": 599.35,
-   "tv_hv": 11.6745,
+   "tv_hv": 11.6746,
    "w": 1.0,
    "sma250": 518.2184,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 68.36
   },
   {
    "date": "2025-09-22",
    "close": 602.2,
-   "tv_hv": 10.475,
+   "tv_hv": 10.4751,
    "w": 1.0,
    "sma250": 518.6974,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 69.155
   },
   {
    "date": "2025-09-23",
    "close": 598.2,
-   "tv_hv": 10.9456,
+   "tv_hv": 10.9457,
    "w": 1.0,
    "sma250": 519.1581,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 68.22
   },
   {
    "date": "2025-09-24",
@@ -1723,15 +1940,17 @@
    "tv_hv": 11.1951,
    "w": 1.0,
    "sma250": 519.601,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 67.725
   },
   {
    "date": "2025-09-25",
    "close": 593.53,
-   "tv_hv": 11.5071,
+   "tv_hv": 11.5072,
    "w": 1.0,
    "sma250": 520.0318,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 67.115
   },
   {
    "date": "2025-09-26",
@@ -1739,39 +1958,44 @@
    "tv_hv": 11.3896,
    "w": 1.0,
    "sma250": 520.4578,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 67.655
   },
   {
    "date": "2025-09-29",
    "close": 598.73,
-   "tv_hv": 9.8265,
+   "tv_hv": 9.8266,
    "w": 1.0,
    "sma250": 520.9058,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 68.26
   },
   {
    "date": "2025-09-30",
    "close": 600.37,
-   "tv_hv": 8.5888,
+   "tv_hv": 8.5889,
    "w": 1.0,
    "sma250": 521.355,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 68.6
   },
   {
    "date": "2025-10-01",
    "close": 603.25,
-   "tv_hv": 8.3689,
+   "tv_hv": 8.369,
    "w": 1.0,
    "sma250": 521.8429,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 69.26
   },
   {
    "date": "2025-10-02",
    "close": 605.73,
-   "tv_hv": 7.9526,
+   "tv_hv": 7.9527,
    "w": 1.0,
    "sma250": 522.338,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 69.82
   },
   {
    "date": "2025-10-03",
@@ -1779,7 +2003,8 @@
    "tv_hv": 8.4426,
    "w": 1.0,
    "sma250": 522.8244,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 69.19
   },
   {
    "date": "2025-10-06",
@@ -1787,15 +2012,17 @@
    "tv_hv": 8.6521,
    "w": 1.0,
    "sma250": 523.3059,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 70.235
   },
   {
    "date": "2025-10-07",
    "close": 604.51,
-   "tv_hv": 9.2331,
+   "tv_hv": 9.2332,
    "w": 1.0,
    "sma250": 523.7956,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 69.48
   },
   {
    "date": "2025-10-08",
@@ -1803,7 +2030,8 @@
    "tv_hv": 9.9702,
    "w": 1.0,
    "sma250": 524.2841,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 71.06
   },
   {
    "date": "2025-10-09",
@@ -1811,319 +2039,359 @@
    "tv_hv": 9.9914,
    "w": 1.0,
    "sma250": 524.7543,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 70.875
   },
   {
    "date": "2025-10-10",
    "close": 589.5,
-   "tv_hv": 18.5161,
-   "w": 0.972125,
+   "tv_hv": 18.5162,
+   "w": 0.97212,
    "sma250": 525.142,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 65.905
   },
   {
    "date": "2025-10-13",
    "close": 602.01,
-   "tv_hv": 20.1814,
-   "w": 0.891909,
+   "tv_hv": 20.1815,
+   "w": 0.891904,
    "sma250": 525.5766,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 68.715
   },
   {
    "date": "2025-10-14",
    "close": 598.0,
-   "tv_hv": 20.4198,
-   "w": 0.881498,
+   "tv_hv": 20.4199,
+   "w": 0.881493,
    "sma250": 525.9786,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 67.8
   },
   {
    "date": "2025-10-15",
    "close": 602.22,
-   "tv_hv": 20.5533,
-   "w": 0.875772,
+   "tv_hv": 20.5534,
+   "w": 0.875767,
    "sma250": 526.424,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 68.72
   },
   {
    "date": "2025-10-16",
    "close": 599.99,
-   "tv_hv": 20.3418,
-   "w": 0.884876,
+   "tv_hv": 20.3419,
+   "w": 0.884871,
    "sma250": 526.8604,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 68.21
   },
   {
    "date": "2025-10-17",
    "close": 603.93,
-   "tv_hv": 20.3306,
-   "w": 0.885364,
+   "tv_hv": 20.3308,
+   "w": 0.885358,
    "sma250": 527.3111,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 69.08
   },
   {
    "date": "2025-10-20",
    "close": 611.54,
-   "tv_hv": 20.8358,
-   "w": 0.863896,
+   "tv_hv": 20.836,
+   "w": 0.86389,
    "sma250": 527.7794,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 70.805
   },
   {
    "date": "2025-10-21",
    "close": 611.38,
-   "tv_hv": 20.588,
-   "w": 0.874294,
+   "tv_hv": 20.5882,
+   "w": 0.874289,
    "sma250": 528.2432,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 70.765
   },
   {
    "date": "2025-10-22",
    "close": 605.49,
-   "tv_hv": 20.9957,
-   "w": 0.85732,
+   "tv_hv": 20.9958,
+   "w": 0.857314,
    "sma250": 528.6813,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 69.36
   },
   {
    "date": "2025-10-23",
    "close": 610.58,
-   "tv_hv": 21.0977,
-   "w": 0.853176,
+   "tv_hv": 21.0978,
+   "w": 0.853171,
    "sma250": 529.1702,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 70.55
   },
   {
    "date": "2025-10-24",
    "close": 617.1,
-   "tv_hv": 21.4213,
-   "w": 0.840286,
+   "tv_hv": 21.4214,
+   "w": 0.840281,
    "sma250": 529.6693,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 71.99
   },
   {
    "date": "2025-10-27",
    "close": 628.09,
-   "tv_hv": 22.4055,
-   "w": 0.803373,
+   "tv_hv": 22.4057,
+   "w": 0.803368,
    "sma250": 530.2004,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 74.57
   },
   {
    "date": "2025-10-28",
    "close": 632.92,
-   "tv_hv": 22.5128,
-   "w": 0.799544,
+   "tv_hv": 22.513,
+   "w": 0.799539,
    "sma250": 530.7505,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 75.695
   },
   {
    "date": "2025-10-29",
    "close": 635.77,
-   "tv_hv": 22.5081,
-   "w": 0.799713,
+   "tv_hv": 22.5082,
+   "w": 0.799708,
    "sma250": 531.2929,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 76.385
   },
   {
    "date": "2025-10-30",
    "close": 626.05,
-   "tv_hv": 23.7083,
-   "w": 0.759229,
+   "tv_hv": 23.7084,
+   "w": 0.759224,
    "sma250": 531.8116,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 74.025
   },
   {
    "date": "2025-10-31",
    "close": 629.07,
-   "tv_hv": 23.5983,
-   "w": 0.762768,
+   "tv_hv": 23.5984,
+   "w": 0.762763,
    "sma250": 532.3925,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 74.74
   },
   {
    "date": "2025-11-03",
    "close": 632.08,
-   "tv_hv": 23.5123,
-   "w": 0.765555,
+   "tv_hv": 23.5125,
+   "w": 0.765551,
    "sma250": 532.9711,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 75.41
   },
   {
    "date": "2025-11-04",
    "close": 619.25,
-   "tv_hv": 25.1655,
-   "w": 0.715265,
+   "tv_hv": 25.1656,
+   "w": 0.715261,
    "sma250": 533.504,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 72.32
   },
   {
    "date": "2025-11-05",
    "close": 623.28,
-   "tv_hv": 24.8839,
-   "w": 0.723359,
+   "tv_hv": 24.8841,
+   "w": 0.723355,
    "sma250": 534.0283,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 73.27
   },
   {
    "date": "2025-11-06",
    "close": 611.67,
-   "tv_hv": 26.2068,
-   "w": 0.686844,
+   "tv_hv": 26.207,
+   "w": 0.68684,
    "sma250": 534.4527,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 70.53
   },
   {
    "date": "2025-11-07",
    "close": 609.74,
-   "tv_hv": 21.2234,
-   "w": 0.848121,
+   "tv_hv": 21.2235,
+   "w": 0.848116,
    "sma250": 534.8375,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 70.055
   },
   {
    "date": "2025-11-10",
    "close": 623.23,
-   "tv_hv": 21.3728,
-   "w": 0.842193,
+   "tv_hv": 21.3729,
+   "w": 0.842187,
    "sma250": 535.2738,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 73.125
   },
   {
    "date": "2025-11-11",
    "close": 621.57,
-   "tv_hv": 21.1484,
-   "w": 0.851127,
+   "tv_hv": 21.1486,
+   "w": 0.851122,
    "sma250": 535.7048,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 72.735
   },
   {
    "date": "2025-11-12",
    "close": 621.08,
-   "tv_hv": 21.0548,
-   "w": 0.854912,
+   "tv_hv": 21.0549,
+   "w": 0.854907,
    "sma250": 536.1374,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 72.61
   },
   {
    "date": "2025-11-13",
    "close": 608.4,
-   "tv_hv": 22.9206,
-   "w": 0.78532,
+   "tv_hv": 22.9207,
+   "w": 0.785316,
    "sma250": 536.522,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 69.625
   },
   {
    "date": "2025-11-14",
    "close": 608.86,
-   "tv_hv": 22.7773,
-   "w": 0.790262,
+   "tv_hv": 22.7774,
+   "w": 0.790257,
    "sma250": 536.9227,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 69.695
   },
   {
    "date": "2025-11-17",
    "close": 603.66,
-   "tv_hv": 22.4206,
-   "w": 0.802834,
+   "tv_hv": 22.4207,
+   "w": 0.802829,
    "sma250": 537.3511,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 68.5
   },
   {
    "date": "2025-11-18",
    "close": 596.31,
-   "tv_hv": 22.9327,
-   "w": 0.784905,
+   "tv_hv": 22.9328,
+   "w": 0.7849,
    "sma250": 537.7362,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 66.835
   },
   {
    "date": "2025-11-19",
    "close": 599.87,
-   "tv_hv": 22.8071,
-   "w": 0.789229,
+   "tv_hv": 22.8072,
+   "w": 0.789224,
    "sma250": 538.1219,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 67.595
   },
   {
    "date": "2025-11-20",
    "close": 585.67,
-   "tv_hv": 24.4351,
-   "w": 0.736645,
+   "tv_hv": 24.4352,
+   "w": 0.736642,
    "sma250": 538.4519,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 64.41
   },
   {
    "date": "2025-11-21",
    "close": 590.07,
-   "tv_hv": 24.1709,
-   "w": 0.744696,
+   "tv_hv": 24.171,
+   "w": 0.744694,
    "sma250": 538.7922,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 65.36
   },
   {
    "date": "2025-11-24",
    "close": 605.16,
-   "tv_hv": 25.4837,
-   "w": 0.706333,
+   "tv_hv": 25.4838,
+   "w": 0.706331,
    "sma250": 539.1897,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 68.73
   },
   {
    "date": "2025-11-25",
    "close": 608.89,
-   "tv_hv": 25.388,
-   "w": 0.708995,
+   "tv_hv": 25.3881,
+   "w": 0.708994,
    "sma250": 539.5989,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 69.51
   },
   {
    "date": "2025-11-26",
    "close": 614.27,
-   "tv_hv": 25.6488,
-   "w": 0.701786,
+   "tv_hv": 25.6489,
+   "w": 0.701785,
    "sma250": 540.0188,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 70.74
   },
   {
    "date": "2025-11-28",
    "close": 619.25,
    "tv_hv": 25.2221,
-   "w": 0.71366,
+   "w": 0.713659,
    "sma250": 540.4746,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 71.81
   },
   {
    "date": "2025-12-01",
    "close": 617.17,
    "tv_hv": 25.1347,
-   "w": 0.716141,
+   "w": 0.71614,
    "sma250": 540.9043,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 71.35
   },
   {
    "date": "2025-12-02",
    "close": 622.0,
    "tv_hv": 25.2914,
-   "w": 0.711704,
+   "w": 0.711703,
    "sma250": 541.3311,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 72.47
   },
   {
    "date": "2025-12-03",
    "close": 623.52,
-   "tv_hv": 23.7891,
-   "w": 0.756648,
+   "tv_hv": 23.7892,
+   "w": 0.756647,
    "sma250": 541.7577,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 72.79
   },
   {
    "date": "2025-12-04",
    "close": 622.94,
    "tv_hv": 23.6396,
-   "w": 0.761435,
+   "w": 0.761434,
    "sma250": 542.1564,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 72.62
   },
   {
    "date": "2025-12-05",
@@ -2131,7 +2399,8 @@
    "tv_hv": 22.1987,
    "w": 0.810858,
    "sma250": 542.5711,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 73.22
   },
   {
    "date": "2025-12-08",
@@ -2139,71 +2408,80 @@
    "tv_hv": 22.1611,
    "w": 0.812234,
    "sma250": 542.9623,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 72.89
   },
   {
    "date": "2025-12-09",
    "close": 625.05,
    "tv_hv": 20.2235,
-   "w": 0.890053,
+   "w": 0.890056,
    "sma250": 543.373,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 73.1
   },
   {
    "date": "2025-12-10",
    "close": 627.61,
-   "tv_hv": 20.2476,
-   "w": 0.888994,
+   "tv_hv": 20.2475,
+   "w": 0.888997,
    "sma250": 543.801,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 73.66
   },
   {
    "date": "2025-12-11",
    "close": 625.58,
-   "tv_hv": 20.3014,
-   "w": 0.886641,
+   "tv_hv": 20.3013,
+   "w": 0.886643,
    "sma250": 544.1837,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 73.18
   },
   {
    "date": "2025-12-12",
    "close": 613.62,
-   "tv_hv": 20.0576,
-   "w": 0.897416,
+   "tv_hv": 20.0575,
+   "w": 0.897419,
    "sma250": 544.5322,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 70.34
   },
   {
    "date": "2025-12-15",
    "close": 610.54,
-   "tv_hv": 20.1847,
-   "w": 0.891766,
+   "tv_hv": 20.1846,
+   "w": 0.891769,
    "sma250": 544.8522,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 69.63
   },
   {
    "date": "2025-12-16",
    "close": 611.75,
-   "tv_hv": 19.8283,
-   "w": 0.907793,
+   "tv_hv": 19.8282,
+   "w": 0.907796,
    "sma250": 545.1465,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 69.9
   },
   {
    "date": "2025-12-17",
    "close": 600.41,
-   "tv_hv": 20.7571,
-   "w": 0.867175,
+   "tv_hv": 20.757,
+   "w": 0.867177,
    "sma250": 545.405,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 67.28
   },
   {
    "date": "2025-12-18",
    "close": 609.11,
-   "tv_hv": 21.4583,
-   "w": 0.838838,
+   "tv_hv": 21.4582,
+   "w": 0.838841,
    "sma250": 545.7755,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 69.24
   },
   {
    "date": "2025-12-19",
@@ -2211,7 +2489,8 @@
    "tv_hv": 19.0684,
    "w": 0.943972,
    "sma250": 546.187,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 71.05
   },
   {
    "date": "2025-12-22",
@@ -2219,15 +2498,17 @@
    "tv_hv": 18.9752,
    "w": 0.948605,
    "sma250": 546.5892,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 71.67
   },
   {
    "date": "2025-12-23",
    "close": 622.11,
-   "tv_hv": 16.1986,
+   "tv_hv": 16.1987,
    "w": 1.0,
    "sma250": 546.9862,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 72.36
   },
   {
    "date": "2025-12-24",
@@ -2235,7 +2516,8 @@
    "tv_hv": 16.0832,
    "w": 1.0,
    "sma250": 547.3621,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 72.73
   },
   {
    "date": "2025-12-26",
@@ -2243,15 +2525,17 @@
    "tv_hv": 15.7475,
    "w": 1.0,
    "sma250": 547.7392,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 72.68
   },
   {
    "date": "2025-12-29",
    "close": 620.87,
-   "tv_hv": 15.5829,
+   "tv_hv": 15.583,
    "w": 1.0,
    "sma250": 548.1325,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 71.96
   },
   {
    "date": "2025-12-30",
@@ -2259,7 +2543,8 @@
    "tv_hv": 15.5455,
    "w": 1.0,
    "sma250": 548.5478,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 71.61
   },
   {
    "date": "2025-12-31",
@@ -2267,7 +2552,8 @@
    "tv_hv": 15.5638,
    "w": 1.0,
    "sma250": 548.9601,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 70.41
   },
   {
    "date": "2026-01-02",
@@ -2275,7 +2561,8 @@
    "tv_hv": 15.5166,
    "w": 1.0,
    "sma250": 549.3716,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 70.1
   },
   {
    "date": "2026-01-05",
@@ -2283,7 +2570,8 @@
    "tv_hv": 15.9318,
    "w": 1.0,
    "sma250": 549.7693,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 71.2
   },
   {
    "date": "2026-01-06",
@@ -2291,7 +2579,8 @@
    "tv_hv": 16.2831,
    "w": 1.0,
    "sma250": 550.1648,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 72.46
   },
   {
    "date": "2026-01-07",
@@ -2299,39 +2588,44 @@
    "tv_hv": 16.2685,
    "w": 1.0,
    "sma250": 550.6002,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 72.59
   },
   {
    "date": "2026-01-08",
    "close": 620.47,
-   "tv_hv": 16.4316,
+   "tv_hv": 16.4317,
    "w": 1.0,
    "sma250": 551.021,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 71.75
   },
   {
    "date": "2026-01-09",
    "close": 626.65,
-   "tv_hv": 16.8882,
+   "tv_hv": 16.8883,
    "w": 1.0,
    "sma250": 551.4988,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 73.14
   },
   {
    "date": "2026-01-12",
    "close": 627.17,
-   "tv_hv": 16.8311,
+   "tv_hv": 16.8312,
    "w": 1.0,
    "sma250": 551.9852,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 73.27
   },
   {
    "date": "2026-01-13",
    "close": 626.24,
-   "tv_hv": 14.5446,
+   "tv_hv": 14.5447,
    "w": 1.0,
    "sma250": 552.4699,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 73.01
   },
   {
    "date": "2026-01-14",
@@ -2339,31 +2633,35 @@
    "tv_hv": 15.1636,
    "w": 1.0,
    "sma250": 552.8813,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 71.49
   },
   {
    "date": "2026-01-15",
    "close": 621.78,
-   "tv_hv": 15.2013,
+   "tv_hv": 15.2014,
    "w": 1.0,
    "sma250": 553.3161,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 71.94
   },
   {
    "date": "2026-01-16",
    "close": 621.26,
-   "tv_hv": 12.5966,
+   "tv_hv": 12.5967,
    "w": 1.0,
    "sma250": 553.7142,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 71.75
   },
   {
    "date": "2026-01-20",
    "close": 608.06,
-   "tv_hv": 14.7148,
+   "tv_hv": 14.7149,
    "w": 1.0,
    "sma250": 554.0472,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 68.73
   },
   {
    "date": "2026-01-21",
@@ -2371,15 +2669,17 @@
    "tv_hv": 14.7927,
    "w": 1.0,
    "sma250": 554.3863,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 70.54
   },
   {
    "date": "2026-01-22",
    "close": 620.76,
-   "tv_hv": 14.9722,
+   "tv_hv": 14.9723,
    "w": 1.0,
    "sma250": 554.7388,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 71.61
   },
   {
    "date": "2026-01-23",
@@ -2387,7 +2687,8 @@
    "tv_hv": 14.9012,
    "w": 1.0,
    "sma250": 555.1111,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 72.05
   },
   {
    "date": "2026-01-26",
@@ -2395,7 +2696,8 @@
    "tv_hv": 14.9653,
    "w": 1.0,
    "sma250": 555.5561,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 72.66
   },
   {
    "date": "2026-01-27",
@@ -2403,23 +2705,26 @@
    "tv_hv": 15.4163,
    "w": 1.0,
    "sma250": 555.9934,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 73.96
   },
   {
    "date": "2026-01-28",
    "close": 633.22,
-   "tv_hv": 15.2654,
+   "tv_hv": 15.2655,
    "w": 1.0,
    "sma250": 556.443,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 74.36
   },
   {
    "date": "2026-01-29",
    "close": 629.43,
-   "tv_hv": 15.4863,
+   "tv_hv": 15.4864,
    "w": 1.0,
    "sma250": 556.8685,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 73.52
   },
   {
    "date": "2026-01-30",
@@ -2427,7 +2732,8 @@
    "tv_hv": 15.9649,
    "w": 1.0,
    "sma250": 557.2668,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 71.71
   },
   {
    "date": "2026-02-02",
@@ -2435,31 +2741,35 @@
    "tv_hv": 16.1268,
    "w": 1.0,
    "sma250": 557.6989,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 72.73
   },
   {
    "date": "2026-02-03",
    "close": 616.52,
-   "tv_hv": 17.2156,
+   "tv_hv": 17.2157,
    "w": 1.0,
    "sma250": 558.0671,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 70.46
   },
   {
    "date": "2026-02-04",
    "close": 605.75,
    "tv_hv": 18.2099,
-   "w": 0.988472,
+   "w": 0.988471,
    "sma250": 558.3827,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 67.98
   },
   {
    "date": "2026-02-05",
    "close": 597.03,
    "tv_hv": 18.9607,
-   "w": 0.949333,
+   "w": 0.949332,
    "sma250": 558.6524,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 66.04
   },
   {
    "date": "2026-02-06",
@@ -2467,7 +2777,8 @@
    "tv_hv": 21.1763,
    "w": 0.850008,
    "sma250": 558.9994,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 68.79
   },
   {
    "date": "2026-02-09",
@@ -2475,7 +2786,8 @@
    "tv_hv": 20.9847,
    "w": 0.857769,
    "sma250": 559.3396,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 69.83
   },
   {
    "date": "2026-02-10",
@@ -2483,7 +2795,8 @@
    "tv_hv": 21.0218,
    "w": 0.856255,
    "sma250": 559.6736,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 69.18
   },
   {
    "date": "2026-02-11",
@@ -2491,31 +2804,35 @@
    "tv_hv": 21.0853,
    "w": 0.853675,
    "sma250": 560.0128,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 69.52
   },
   {
    "date": "2026-02-12",
    "close": 600.64,
    "tv_hv": 22.2694,
-   "w": 0.808284,
+   "w": 0.808283,
    "sma250": 560.2718,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 66.69
   },
   {
    "date": "2026-02-13",
    "close": 601.92,
    "tv_hv": 22.216,
-   "w": 0.810228,
+   "w": 0.810227,
    "sma250": 560.5268,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 66.92
   },
   {
    "date": "2026-02-17",
    "close": 601.3,
    "tv_hv": 22.2149,
-   "w": 0.810268,
+   "w": 0.810267,
    "sma250": 560.7746,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 66.77
   },
   {
    "date": "2026-02-18",
@@ -2523,7 +2840,8 @@
    "tv_hv": 20.7131,
    "w": 0.869016,
    "sma250": 561.0396,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 67.75
   },
   {
    "date": "2026-02-19",
@@ -2531,55 +2849,62 @@
    "tv_hv": 19.8724,
    "w": 0.905777,
    "sma250": 561.3046,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 67.24
   },
   {
    "date": "2026-02-20",
    "close": 608.81,
    "tv_hv": 20.0021,
-   "w": 0.899907,
+   "w": 0.899906,
    "sma250": 561.6355,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 68.4
   },
   {
    "date": "2026-02-23",
    "close": 601.41,
    "tv_hv": 20.4438,
-   "w": 0.880464,
+   "w": 0.880463,
    "sma250": 561.9617,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 66.75
   },
   {
    "date": "2026-02-24",
    "close": 607.87,
    "tv_hv": 20.95,
-   "w": 0.859191,
+   "w": 0.859189,
    "sma250": 562.3399,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 68.13
   },
   {
    "date": "2026-02-25",
    "close": 616.68,
    "tv_hv": 21.5489,
-   "w": 0.83531,
+   "w": 0.835309,
    "sma250": 562.7484,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 70.08
   },
   {
    "date": "2026-02-26",
    "close": 609.24,
    "tv_hv": 21.9213,
-   "w": 0.82112,
+   "w": 0.821119,
    "sma250": 563.1842,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 68.44
   },
   {
    "date": "2026-02-27",
    "close": 607.29,
    "tv_hv": 21.8573,
-   "w": 0.823524,
+   "w": 0.823523,
    "sma250": 563.5807,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 67.99
   },
   {
    "date": "2026-03-02",
@@ -2587,175 +2912,197 @@
    "tv_hv": 21.4133,
    "w": 0.8406,
    "sma250": 564.0249,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 68.13
   },
   {
    "date": "2026-03-03",
    "close": 601.58,
-   "tv_hv": 21.4731,
+   "tv_hv": 21.4732,
    "w": 0.838256,
    "sma250": 564.449,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 66.68
   },
   {
    "date": "2026-03-04",
    "close": 610.75,
-   "tv_hv": 21.7466,
-   "w": 0.827715,
+   "tv_hv": 21.7467,
+   "w": 0.827713,
    "sma250": 564.884,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 68.65
   },
   {
    "date": "2026-03-05",
    "close": 608.91,
-   "tv_hv": 20.4561,
-   "w": 0.879932,
+   "tv_hv": 20.4562,
+   "w": 0.879928,
    "sma250": 565.3668,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 68.26
   },
   {
    "date": "2026-03-06",
    "close": 599.75,
-   "tv_hv": 20.5444,
-   "w": 0.876152,
+   "tv_hv": 20.5445,
+   "w": 0.876148,
    "sma250": 565.7986,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 66.19
   },
   {
    "date": "2026-03-09",
    "close": 607.76,
-   "tv_hv": 19.3505,
-   "w": 0.930207,
+   "tv_hv": 19.3506,
+   "w": 0.930202,
    "sma250": 566.3388,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 67.94
   },
   {
    "date": "2026-03-10",
    "close": 607.77,
-   "tv_hv": 19.0488,
-   "w": 0.944943,
+   "tv_hv": 19.0489,
+   "w": 0.944939,
    "sma250": 566.8834,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 67.91
   },
   {
    "date": "2026-03-11",
    "close": 607.69,
-   "tv_hv": 18.9634,
-   "w": 0.949197,
+   "tv_hv": 18.9635,
+   "w": 0.949193,
    "sma250": 567.4065,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 67.9
   },
   {
    "date": "2026-03-12",
    "close": 597.26,
-   "tv_hv": 20.1765,
-   "w": 0.892129,
+   "tv_hv": 20.1766,
+   "w": 0.892124,
    "sma250": 567.9222,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 65.58
   },
   {
    "date": "2026-03-13",
    "close": 593.72,
-   "tv_hv": 18.4801,
-   "w": 0.97402,
+   "tv_hv": 18.4802,
+   "w": 0.974015,
    "sma250": 568.3784,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 64.76
   },
   {
    "date": "2026-03-16",
    "close": 600.38,
-   "tv_hv": 19.0935,
-   "w": 0.942728,
+   "tv_hv": 19.0936,
+   "w": 0.942724,
    "sma250": 568.8489,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 66.19
   },
   {
    "date": "2026-03-17",
    "close": 603.31,
-   "tv_hv": 19.2003,
-   "w": 0.937484,
+   "tv_hv": 19.2004,
+   "w": 0.93748,
    "sma250": 569.364,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 66.85
   },
   {
    "date": "2026-03-18",
    "close": 594.9,
-   "tv_hv": 19.7892,
-   "w": 0.909586,
+   "tv_hv": 19.7893,
+   "w": 0.909581,
    "sma250": 569.82,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 64.95
   },
   {
    "date": "2026-03-19",
    "close": 593.02,
-   "tv_hv": 19.773,
-   "w": 0.91033,
+   "tv_hv": 19.7732,
+   "w": 0.910325,
    "sma250": 570.275,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 64.53
   },
   {
    "date": "2026-03-20",
    "close": 582.06,
-   "tv_hv": 20.6077,
-   "w": 0.873458,
+   "tv_hv": 20.6078,
+   "w": 0.873454,
    "sma250": 570.6799,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 62.13
   },
   {
    "date": "2026-03-23",
    "close": 588.0,
    "tv_hv": 20.8674,
-   "w": 0.862591,
+   "w": 0.862589,
    "sma250": 571.0693,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 63.58
   },
   {
    "date": "2026-03-24",
    "close": 583.98,
-   "tv_hv": 20.3366,
-   "w": 0.885104,
+   "tv_hv": 20.3367,
+   "w": 0.885101,
    "sma250": 571.4314,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 62.64
   },
   {
    "date": "2026-03-25",
    "close": 587.82,
-   "tv_hv": 19.4298,
-   "w": 0.926412,
+   "tv_hv": 19.4299,
+   "w": 0.926408,
    "sma250": 571.8451,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 63.43
   },
   {
    "date": "2026-03-26",
    "close": 573.79,
-   "tv_hv": 21.1087,
-   "w": 0.852728,
+   "tv_hv": 21.1088,
+   "w": 0.852726,
    "sma250": 572.2138,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 60.43
   },
   {
    "date": "2026-03-27",
    "close": 562.58,
-   "tv_hv": 22.2386,
-   "w": 0.809404,
+   "tv_hv": 22.2387,
+   "w": 0.809401,
    "sma250": 572.5884,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 58.05
   },
   {
    "date": "2026-03-30",
    "close": 558.28,
    "tv_hv": 22.179,
-   "w": 0.81158,
+   "w": 0.811578,
    "sma250": 572.9458,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 57.16
   },
   {
    "date": "2026-03-31",
    "close": 577.18,
-   "tv_hv": 26.8895,
-   "w": 0.669406,
+   "tv_hv": 26.8896,
+   "w": 0.669405,
    "sma250": 573.3637,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 61.0
   },
   {
    "date": "2026-04-01",
@@ -2763,7 +3110,8 @@
    "tv_hv": 26.5825,
    "w": 0.677138,
    "sma250": 573.7964,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 62.49
   },
   {
    "date": "2026-04-02",
@@ -2771,7 +3119,8 @@
    "tv_hv": 26.6142,
    "w": 0.676331,
    "sma250": 574.3336,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 62.6
   },
   {
    "date": "2026-04-06",
@@ -2779,23 +3128,26 @@
    "tv_hv": 26.1508,
    "w": 0.688317,
    "sma250": 574.997,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 63.35
   },
   {
    "date": "2026-04-07",
    "close": 588.59,
    "tv_hv": 25.4154,
-   "w": 0.708231,
+   "w": 0.708232,
    "sma250": 575.6566,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 63.39
   },
   {
    "date": "2026-04-08",
    "close": 606.09,
-   "tv_hv": 28.4822,
+   "tv_hv": 28.4821,
    "w": 0.631975,
    "sma250": 576.4167,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 67.08
   },
   {
    "date": "2026-04-09",
@@ -2803,127 +3155,143 @@
    "tv_hv": 28.6231,
    "w": 0.628862,
    "sma250": 576.9934,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 68.01
   },
   {
    "date": "2026-04-10",
    "close": 611.07,
    "tv_hv": 27.5666,
-   "w": 0.652963,
+   "w": 0.652964,
    "sma250": 577.653,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 68.19
   },
   {
    "date": "2026-04-13",
    "close": 617.39,
    "tv_hv": 27.6268,
-   "w": 0.651541,
+   "w": 0.651542,
    "sma250": 578.305,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 69.59
   },
   {
    "date": "2026-04-14",
    "close": 628.6,
    "tv_hv": 28.1808,
-   "w": 0.638732,
+   "w": 0.638733,
    "sma250": 578.9894,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 72.1
   },
   {
    "date": "2026-04-15",
    "close": 637.4,
    "tv_hv": 28.5759,
-   "w": 0.629902,
+   "w": 0.629903,
    "sma250": 579.7071,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 74.11
   },
   {
    "date": "2026-04-16",
    "close": 640.47,
-   "tv_hv": 27.609,
-   "w": 0.651962,
+   "tv_hv": 27.6089,
+   "w": 0.651963,
    "sma250": 580.4922,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 74.8
   },
   {
    "date": "2026-04-17",
    "close": 648.85,
    "tv_hv": 27.69,
-   "w": 0.650054,
+   "w": 0.650055,
    "sma250": 581.3112,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 76.73
   },
   {
    "date": "2026-04-20",
    "close": 646.79,
-   "tv_hv": 26.0216,
+   "tv_hv": 26.0215,
    "w": 0.691734,
    "sma250": 582.166,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 76.27
   },
   {
    "date": "2026-04-21",
    "close": 644.33,
    "tv_hv": 26.1444,
-   "w": 0.688483,
+   "w": 0.688484,
    "sma250": 582.9654,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 75.67
   },
   {
    "date": "2026-04-22",
    "close": 655.11,
-   "tv_hv": 26.0962,
-   "w": 0.689757,
+   "tv_hv": 26.0961,
+   "w": 0.689758,
    "sma250": 583.7676,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 78.18
   },
   {
    "date": "2026-04-23",
    "close": 651.42,
-   "tv_hv": 26.5185,
-   "w": 0.678771,
+   "tv_hv": 26.5184,
+   "w": 0.678773,
    "sma250": 584.5038,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 77.3
   },
   {
    "date": "2026-04-24",
    "close": 663.88,
    "tv_hv": 23.7586,
-   "w": 0.75762,
+   "w": 0.757621,
    "sma250": 585.2691,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 80.24
   },
   {
    "date": "2026-04-27",
    "close": 664.23,
-   "tv_hv": 20.8763,
-   "w": 0.86222,
+   "tv_hv": 20.8762,
+   "w": 0.862224,
    "sma250": 586.0364,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 80.29
   },
   {
    "date": "2026-04-28",
    "close": 657.55,
-   "tv_hv": 21.2379,
-   "w": 0.847541,
+   "tv_hv": 21.2378,
+   "w": 0.847543,
    "sma250": 586.7645,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 78.67
   },
   {
    "date": "2026-04-29",
    "close": 661.57,
-   "tv_hv": 18.1665,
-   "w": 0.990835,
+   "tv_hv": 18.1664,
+   "w": 0.990838,
    "sma250": 587.5089,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 79.64
   },
   {
    "date": "2026-04-30",
    "close": 667.74,
-   "tv_hv": 18.0448,
-   "w": 0.997518,
+   "tv_hv": 18.0447,
+   "w": 0.99752,
    "sma250": 588.2531,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 81.05
   },
   {
    "date": "2026-05-01",
@@ -2931,23 +3299,26 @@
    "tv_hv": 17.9139,
    "w": 1.0,
    "sma250": 588.9944,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 82.6
   },
   {
    "date": "2026-05-04",
    "close": 672.88,
    "tv_hv": 18.2985,
-   "w": 0.983685,
+   "w": 0.983687,
    "sma250": 589.7422,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 82.28
   },
   {
    "date": "2026-05-05",
    "close": 681.61,
    "tv_hv": 18.2354,
-   "w": 0.987091,
+   "w": 0.987093,
    "sma250": 590.543,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 84.39
   },
   {
    "date": "2026-05-06",
@@ -2955,7 +3326,8 @@
    "tv_hv": 16.605,
    "w": 1.0,
    "sma250": 591.3929,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 87.85
   },
   {
    "date": "2026-05-07",
@@ -2963,47 +3335,53 @@
    "tv_hv": 16.944,
    "w": 1.0,
    "sma250": 592.2195,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 87.66
   },
   {
    "date": "2026-05-08",
    "close": 711.23,
    "tv_hv": 18.1333,
-   "w": 0.992648,
+   "w": 0.99265,
    "sma250": 593.1125,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 91.72
   },
   {
    "date": "2026-05-11",
    "close": 713.29,
-   "tv_hv": 18.1938,
-   "w": 0.989349,
+   "tv_hv": 18.1937,
+   "w": 0.989352,
    "sma250": 593.9343,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 92.26
   },
   {
    "date": "2026-05-12",
    "close": 707.24,
    "tv_hv": 18.6711,
-   "w": 0.964056,
+   "w": 0.964057,
    "sma250": 594.7009,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 90.69
   },
   {
    "date": "2026-05-13",
    "close": 714.71,
    "tv_hv": 18.4576,
-   "w": 0.975206,
+   "w": 0.975207,
    "sma250": 595.485,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 92.55
   },
   {
    "date": "2026-05-14",
    "close": 719.79,
    "tv_hv": 18.4613,
-   "w": 0.975013,
+   "w": 0.975014,
    "sma250": 596.2872,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 93.9
   },
   {
    "date": "2026-05-15",
@@ -3011,7 +3389,8 @@
    "tv_hv": 20.1245,
    "w": 0.894432,
    "sma250": 597.0368,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 91.03
   },
   {
    "date": "2026-05-18",
@@ -3019,7 +3398,8 @@
    "tv_hv": 20.2079,
    "w": 0.89074,
    "sma250": 597.7723,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 90.2
   },
   {
    "date": "2026-05-19",
@@ -3027,31 +3407,35 @@
    "tv_hv": 20.4062,
    "w": 0.882083,
    "sma250": 598.4974,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 89.13
   },
   {
    "date": "2026-05-20",
    "close": 713.15,
    "tv_hv": 20.3882,
-   "w": 0.882862,
+   "w": 0.882861,
    "sma250": 599.2978,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 92.05
   },
   {
    "date": "2026-05-21",
    "close": 714.51,
    "tv_hv": 19.9574,
-   "w": 0.901923,
+   "w": 0.901922,
    "sma250": 600.0998,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 92.38
   },
   {
    "date": "2026-05-22",
    "close": 717.54,
-   "tv_hv": 18.9446,
-   "w": 0.950137,
+   "tv_hv": 18.9447,
+   "w": 0.950136,
    "sma250": 600.933,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 93.1
   },
   {
    "date": "2026-05-26",
@@ -3059,39 +3443,44 @@
    "tv_hv": 19.7104,
    "w": 0.913224,
    "sma250": 601.7693,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 96.4
   },
   {
    "date": "2026-05-27",
    "close": 729.45,
    "tv_hv": 18.8105,
-   "w": 0.956911,
+   "w": 0.95691,
    "sma250": 602.6114,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 96.19
   },
   {
    "date": "2026-05-28",
    "close": 735.6,
    "tv_hv": 18.8551,
-   "w": 0.954649,
+   "w": 0.954648,
    "sma250": 603.4741,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 97.79
   },
   {
    "date": "2026-05-29",
    "close": 738.31,
    "tv_hv": 18.7835,
-   "w": 0.958287,
+   "w": 0.958286,
    "sma250": 604.3509,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 98.46
   },
   {
    "date": "2026-06-01",
    "close": 742.74,
    "tv_hv": 18.6849,
-   "w": 0.963344,
+   "w": 0.963343,
    "sma250": 605.229,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 99.63
   },
   {
    "date": "2026-06-02",
@@ -3099,7 +3488,8 @@
    "tv_hv": 18.4523,
    "w": 0.975487,
    "sma250": 606.1045,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 100.53
   },
   {
    "date": "2026-06-03",
@@ -3107,7 +3497,8 @@
    "tv_hv": 18.3976,
    "w": 0.978387,
    "sma250": 606.9662,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 100.0
   },
   {
    "date": "2026-06-04",
@@ -3115,7 +3506,8 @@
    "tv_hv": 17.3339,
    "w": 1.0,
    "sma250": 607.8295,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 99.02
   },
   {
    "date": "2026-06-05",
@@ -3123,47 +3515,53 @@
    "tv_hv": 27.8478,
    "w": 0.646371,
    "sma250": 608.5301,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 89.54
   },
   {
    "date": "2026-06-08",
    "close": 716.07,
-   "tv_hv": 26.8854,
-   "w": 0.669508,
+   "tv_hv": 26.8855,
+   "w": 0.669507,
    "sma250": 609.2716,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 92.25
   },
   {
    "date": "2026-06-09",
    "close": 707.83,
    "tv_hv": 27.3062,
-   "w": 0.659192,
+   "w": 0.659191,
    "sma250": 609.966,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 90.12
   },
   {
    "date": "2026-06-10",
    "close": 693.69,
-   "tv_hv": 28.3517,
-   "w": 0.634882,
+   "tv_hv": 28.3518,
+   "w": 0.634881,
    "sma250": 610.6112,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 86.51
   },
   {
    "date": "2026-06-11",
    "close": 717.12,
-   "tv_hv": 31.4382,
-   "w": 0.572552,
+   "tv_hv": 31.4383,
+   "w": 0.572551,
    "sma250": 611.345,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 92.18
   },
   {
    "date": "2026-06-12",
    "close": 721.34,
    "tv_hv": 31.3935,
-   "w": 0.573368,
+   "w": 0.573366,
    "sma250": 612.1225,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 93.38
   },
   {
    "date": "2026-06-15",
@@ -3171,23 +3569,26 @@
    "tv_hv": 33.117,
    "w": 0.543527,
    "sma250": 612.9614,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 99.18
   },
   {
    "date": "2026-06-16",
    "close": 729.86,
    "tv_hv": 34.2291,
-   "w": 0.525869,
+   "w": 0.525868,
    "sma250": 613.7645,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 95.46
   },
   {
    "date": "2026-06-17",
    "close": 722.51,
    "tv_hv": 34.4327,
-   "w": 0.522759,
+   "w": 0.522758,
    "sma250": 614.5386,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 93.56
   },
   {
    "date": "2026-06-18",
@@ -3195,7 +3596,8 @@
    "tv_hv": 35.2576,
    "w": 0.510528,
    "sma250": 615.3937,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 97.91
   },
   {
    "date": "2026-06-22",
@@ -3203,7 +3605,8 @@
    "tv_hv": 35.3052,
    "w": 0.50984,
    "sma250": 616.2189,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 97.68
   },
   {
    "date": "2026-06-23",
@@ -3211,23 +3614,26 @@
    "tv_hv": 38.181,
    "w": 0.471438,
    "sma250": 616.9144,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 91.22
   },
   {
    "date": "2026-06-24",
    "close": 710.62,
-   "tv_hv": 37.3962,
-   "w": 0.481332,
+   "tv_hv": 37.3963,
+   "w": 0.481331,
    "sma250": 617.5922,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 90.37
   },
   {
    "date": "2026-06-25",
    "close": 716.38,
    "tv_hv": 37.6001,
-   "w": 0.478723,
+   "w": 0.478722,
    "sma250": 618.2729,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 91.77
   },
   {
    "date": "2026-06-26",
@@ -3235,15 +3641,17 @@
    "tv_hv": 37.7431,
    "w": 0.476909,
    "sma250": 618.9066,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 89.12
   },
   {
    "date": "2026-06-29",
    "close": 724.08,
    "tv_hv": 39.2815,
-   "w": 0.458231,
+   "w": 0.45823,
    "sma250": 619.5964,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 93.68
   },
   {
    "date": "2026-06-30",
@@ -3251,15 +3659,17 @@
    "tv_hv": 39.8876,
    "w": 0.451268,
    "sma250": 620.354,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 96.76
   },
   {
    "date": "2026-07-01",
    "close": 725.17,
    "tv_hv": 40.2978,
-   "w": 0.446675,
+   "w": 0.446674,
    "sma250": 621.0515,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 93.9
   },
   {
    "date": "2026-07-02",
@@ -3267,15 +3677,17 @@
    "tv_hv": 40.8534,
    "w": 0.4406,
    "sma250": 621.677,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 90.61
   },
   {
    "date": "2026-07-06",
    "close": 722.82,
-   "tv_hv": 41.3899,
+   "tv_hv": 41.39,
    "w": 0.434888,
    "sma250": 622.3602,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 93.14
   },
   {
    "date": "2026-07-07",
@@ -3283,7 +3695,8 @@
    "tv_hv": 36.6027,
    "w": 0.491766,
    "sma250": 622.9885,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 89.69
   },
   {
    "date": "2026-07-08",
@@ -3291,7 +3704,8 @@
    "tv_hv": 36.0225,
    "w": 0.499687,
    "sma250": 623.6093,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 90.14
   },
   {
    "date": "2026-07-09",
@@ -3299,15 +3713,17 @@
    "tv_hv": 36.3106,
    "w": 0.495723,
    "sma250": 624.2806,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 93.14
   },
   {
    "date": "2026-07-10",
    "close": 725.51,
-   "tv_hv": 35.0901,
+   "tv_hv": 35.09,
    "w": 0.512966,
    "sma250": 624.9658,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 93.7
   },
   {
    "date": "2026-07-13",
@@ -3315,15 +3731,17 @@
    "tv_hv": 33.4041,
    "w": 0.538856,
    "sma250": 625.588,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 90.13
   },
   {
    "date": "2026-07-14",
    "close": 719.69,
-   "tv_hv": 33.6517,
+   "tv_hv": 33.6516,
    "w": 0.534892,
    "sma250": 626.2398,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 92.13
   },
   {
    "date": "2026-07-15",
@@ -3331,7 +3749,8 @@
    "tv_hv": 30.7916,
    "w": 0.584575,
    "sma250": 626.8816,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 91.61
   },
   {
    "date": "2026-07-16",
@@ -3339,15 +3758,17 @@
    "tv_hv": 30.5397,
    "w": 0.589396,
    "sma250": 627.4582,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 88.57
   },
   {
    "date": "2026-07-17",
    "close": 695.33,
    "tv_hv": 30.865,
-   "w": 0.583184,
+   "w": 0.583185,
    "sma250": 627.9945,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 85.91
   },
   {
    "date": "2026-07-20",
@@ -3355,7 +3776,8 @@
    "tv_hv": 28.6314,
    "w": 0.628681,
    "sma250": 628.522,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 86.03
   },
   {
    "date": "2026-07-21",
@@ -3363,7 +3785,8 @@
    "tv_hv": 29.9916,
    "w": 0.600169,
    "sma250": 629.1129,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 89.23
   },
   {
    "date": "2026-07-22",
@@ -3371,7 +3794,8 @@
    "tv_hv": 26.7033,
    "w": 0.674074,
    "sma250": 629.6791,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 88.28
   },
   {
    "date": "2026-07-23",
@@ -3379,7 +3803,8 @@
    "tv_hv": 27.7775,
    "w": 0.648007,
    "sma250": 630.1869,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 85.0
   },
   {
    "date": "2026-07-24",
@@ -3387,7 +3812,8 @@
    "tv_hv": 27.748,
    "w": 0.648696,
    "sma250": 630.6583,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 83.0
   },
   {
    "date": "2026-07-27",
@@ -3395,7 +3821,8 @@
    "tv_hv": 27.2874,
    "w": 0.659645,
    "sma250": 631.1142,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 82.48
   },
   {
    "date": "2026-07-28",
@@ -3403,7 +3830,8 @@
    "tv_hv": 24.8849,
    "w": 0.72333,
    "sma250": 631.5472,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 80.87
   },
   {
    "date": "2026-07-29",
@@ -3411,7 +3839,8 @@
    "tv_hv": 24.173,
    "w": 0.744632,
    "sma250": 631.922,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 77.58
   },
   {
    "date": "2026-07-30",
@@ -3419,7 +3848,8 @@
    "tv_hv": 28.3856,
    "w": 0.634123,
    "sma250": 632.3962,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 82.68
   },
   {
    "date": "2026-07-31",
@@ -3427,7 +3857,8 @@
    "tv_hv": 27.8963,
    "w": 0.645247,
    "sma250": 632.9326,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 83.67
   },
   {
    "date": "2026-08-03",
@@ -3435,7 +3866,8 @@
    "tv_hv": 28.2564,
    "w": 0.637023,
    "sma250": 633.4765,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 86.62
   },
   {
    "date": "2026-08-04",
@@ -3443,7 +3875,8 @@
    "tv_hv": 30.7228,
    "w": 0.585884,
    "sma250": 634.1308,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 92.46
   },
   {
    "date": "2026-08-05",
@@ -3451,7 +3884,8 @@
    "tv_hv": 30.9934,
    "w": 0.580769,
    "sma250": 634.7307,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 90.8
   },
   {
    "date": "2026-08-06",
@@ -3459,7 +3893,8 @@
    "tv_hv": 30.2105,
    "w": 0.59582,
    "sma250": 635.3124,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 90.13
   },
   {
    "date": "2026-08-07",
@@ -3467,7 +3902,8 @@
    "tv_hv": 30.6097,
    "w": 0.588049,
    "sma250": 635.9063,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 92.21
   },
   {
    "date": "2026-08-10",
@@ -3475,7 +3911,8 @@
    "tv_hv": 29.4991,
    "w": 0.610187,
    "sma250": 636.4984,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 91.63
   },
   {
    "date": "2026-08-11",
@@ -3483,7 +3920,8 @@
    "tv_hv": 29.1753,
    "w": 0.616959,
    "sma250": 637.052,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 90.98
   },
   {
    "date": "2026-08-12",
@@ -3491,7 +3929,8 @@
    "tv_hv": 29.3076,
    "w": 0.614175,
    "sma250": 637.6254,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 92.32
   },
   {
    "date": "2026-08-13",
@@ -3499,7 +3938,8 @@
    "tv_hv": 28.6616,
    "w": 0.628019,
    "sma250": 638.2341,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 94.43
   },
   {
    "date": "2026-08-14",
@@ -3507,7 +3947,8 @@
    "tv_hv": 27.7327,
    "w": 0.649053,
    "sma250": 638.849,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 94.15
   },
   {
    "date": "2026-08-17",
@@ -3515,7 +3956,8 @@
    "tv_hv": 27.7811,
    "w": 0.647922,
    "sma250": 639.4601,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 93.84
   },
   {
    "date": "2026-08-18",
@@ -3523,7 +3965,8 @@
    "tv_hv": 27.9752,
    "w": 0.643427,
    "sma250": 640.053,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 90.65
   },
   {
    "date": "2026-08-19",
@@ -3531,7 +3974,8 @@
    "tv_hv": 27.8888,
    "w": 0.64542,
    "sma250": 640.6537,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 90.25
   },
   {
    "date": "2026-08-20",
@@ -3539,7 +3983,8 @@
    "tv_hv": 26.7518,
    "w": 0.672851,
    "sma250": 641.2443,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 88.95
   },
   {
    "date": "2026-08-21",
@@ -3547,7 +3992,8 @@
    "tv_hv": 26.1844,
    "w": 0.687432,
    "sma250": 641.8102,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 89.53
   },
   {
    "date": "2026-08-24",
@@ -3555,7 +4001,8 @@
    "tv_hv": 26.5913,
    "w": 0.676913,
    "sma250": 642.3542,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 87.72
   },
   {
    "date": "2026-08-25",
@@ -3563,7 +4010,8 @@
    "tv_hv": 26.1578,
    "w": 0.688131,
    "sma250": 642.9066,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 88.8
   },
   {
    "date": "2026-08-26",
@@ -3571,7 +4019,8 @@
    "tv_hv": 24.1438,
    "w": 0.745534,
    "sma250": 643.4582,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 88.93
   },
   {
    "date": "2026-08-27",
@@ -3579,7 +4028,8 @@
    "tv_hv": 21.1241,
    "w": 0.852108,
    "sma250": 644.0343,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 91.38
   },
   {
    "date": "2026-08-28",
@@ -3587,7 +4037,8 @@
    "tv_hv": 21.3881,
    "w": 0.841589,
    "sma250": 644.6184,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 90.17
   },
   {
    "date": "2026-08-31",
@@ -3595,7 +4046,8 @@
    "tv_hv": 20.3004,
    "w": 0.886684,
    "sma250": 645.223,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 90.24
   },
   {
    "date": "2026-09-01",
@@ -3603,7 +4055,8 @@
    "tv_hv": 15.4525,
    "w": 1.0,
    "sma250": 645.7732,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 87.92
   },
   {
    "date": "2026-09-02",
@@ -3611,7 +4064,8 @@
    "tv_hv": 15.1046,
    "w": 1.0,
    "sma250": 646.3093,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 88.31
   },
   {
    "date": "2026-09-03",
@@ -3619,7 +4073,8 @@
    "tv_hv": 15.8786,
    "w": 1.0,
    "sma250": 646.8757,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 90.38
   },
   {
    "date": "2026-09-04",
@@ -3627,7 +4082,8 @@
    "tv_hv": 15.0926,
    "w": 1.0,
    "sma250": 647.4361,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 90.68
   },
   {
    "date": "2026-09-08",
@@ -3635,7 +4091,8 @@
    "tv_hv": 15.0486,
    "w": 1.0,
    "sma250": 647.9875,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 90.53
   },
   {
    "date": "2026-09-09",
@@ -3643,7 +4100,8 @@
    "tv_hv": 15.0305,
    "w": 1.0,
    "sma250": 648.5299,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 89.98
   },
   {
    "date": "2026-09-10",
@@ -3651,7 +4109,8 @@
    "tv_hv": 15.2706,
    "w": 1.0,
    "sma250": 649.0284,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 88.02
   },
   {
    "date": "2026-09-11",
@@ -3659,7 +4118,8 @@
    "tv_hv": 14.8901,
    "w": 1.0,
    "sma250": 649.5412,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 89.55
   },
   {
    "date": "2026-09-14",
@@ -3667,7 +4127,8 @@
    "tv_hv": 15.1588,
    "w": 1.0,
    "sma250": 650.0112,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 88.1
   },
   {
    "date": "2026-09-15",
@@ -3675,7 +4136,8 @@
    "tv_hv": 15.3039,
    "w": 1.0,
    "sma250": 650.4647,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 86.96
   },
   {
    "date": "2026-09-16",
@@ -3683,7 +4145,8 @@
    "tv_hv": 13.7629,
    "w": 1.0,
    "sma250": 650.9236,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 86.96
   },
   {
    "date": "2026-09-17",
@@ -3691,7 +4154,8 @@
    "tv_hv": 15.665,
    "w": 1.0,
    "sma250": 651.41,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 89.94
   },
   {
    "date": "2026-09-18",
@@ -3699,7 +4163,8 @@
    "tv_hv": 15.5297,
    "w": 1.0,
    "sma250": 651.8984,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 91.0
   },
   {
    "date": "2026-09-21",
@@ -3707,7 +4172,8 @@
    "tv_hv": 19.3368,
    "w": 0.930868,
    "sma250": 652.4554,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 96.27
   },
   {
    "date": "2026-09-22",
@@ -3715,7 +4181,8 @@
    "tv_hv": 18.7438,
    "w": 0.960319,
    "sma250": 653.0525,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 97.82
   },
   {
    "date": "2026-09-23",
@@ -3723,7 +4190,8 @@
    "tv_hv": 19.2505,
    "w": 0.935042,
    "sma250": 653.6329,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 96.16
   },
   {
    "date": "2026-09-24",
@@ -3731,7 +4199,8 @@
    "tv_hv": 19.268,
    "w": 0.934191,
    "sma250": 654.2232,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 96.1
   },
   {
    "date": "2026-09-25",
@@ -3739,7 +4208,8 @@
    "tv_hv": 18.6413,
    "w": 0.965596,
    "sma250": 654.8173,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 96.95
   },
   {
    "date": "2026-09-28",
@@ -3747,7 +4217,8 @@
    "tv_hv": 19.0603,
    "w": 0.94437,
    "sma250": 655.3685,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 94.87
   },
   {
    "date": "2026-09-29",
@@ -3755,7 +4226,8 @@
    "tv_hv": 19.0563,
    "w": 0.944569,
    "sma250": 655.9188,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 95.22
   },
   {
    "date": "2026-09-30",
@@ -3763,7 +4235,8 @@
    "tv_hv": 17.9943,
    "w": 1.0,
    "sma250": 656.4648,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 95.65
   },
   {
    "date": "2026-10-01",
@@ -3771,7 +4244,8 @@
    "tv_hv": 17.9973,
    "w": 1.0,
    "sma250": 657.01,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 96.24
   },
   {
    "date": "2026-10-02",
@@ -3779,7 +4253,8 @@
    "tv_hv": 17.8473,
    "w": 1.0,
    "sma250": 657.5956,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 98.13
   },
   {
    "date": "2026-10-05",
@@ -3787,7 +4262,8 @@
    "tv_hv": 18.0531,
    "w": 0.997061,
    "sma250": 658.1896,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 99.84
   },
   {
    "date": "2026-10-06",
@@ -3795,7 +4271,8 @@
    "tv_hv": 18.0068,
    "w": 0.999624,
    "sma250": 658.8102,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 100.77
   },
   {
    "date": "2026-10-07",
@@ -3803,7 +4280,8 @@
    "tv_hv": 17.9891,
    "w": 1.0,
    "sma250": 659.3954,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 100.23
   },
   {
    "date": "2026-10-08",
@@ -3811,7 +4289,8 @@
    "tv_hv": 18.4057,
    "w": 0.97796,
    "sma250": 659.9429,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 97.54
   },
   {
    "date": "2026-10-09",
@@ -3819,7 +4298,8 @@
    "tv_hv": 18.2486,
    "w": 0.986378,
    "sma250": 660.59,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 98.42
   },
   {
    "date": "2026-10-12",
@@ -3827,7 +4307,8 @@
    "tv_hv": 18.1458,
    "w": 0.991967,
    "sma250": 661.1661,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 97.08
   },
   {
    "date": "2026-10-13",
@@ -3835,7 +4316,8 @@
    "tv_hv": 17.8955,
    "w": 1.0,
    "sma250": 661.7484,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 96.44
   },
   {
    "date": "2026-10-14",
@@ -3843,7 +4325,8 @@
    "tv_hv": 20.216,
    "w": 0.890384,
    "sma250": 662.2553,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 92.55
   },
   {
    "date": "2026-10-15",
@@ -3851,7 +4334,8 @@
    "tv_hv": 19.0753,
    "w": 0.94363,
    "sma250": 662.7673,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 92.36
   },
   {
    "date": "2026-10-16",
@@ -3859,7 +4343,8 @@
    "tv_hv": 21.77,
    "w": 0.826824,
    "sma250": 663.1908,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 87.72
   },
   {
    "date": "2026-10-19",
@@ -3867,7 +4352,8 @@
    "tv_hv": 18.5957,
    "w": 0.967968,
    "sma250": 663.6181,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 89.79
   },
   {
    "date": "2026-10-20",
@@ -3875,7 +4361,8 @@
    "tv_hv": 18.1159,
    "w": 0.993603,
    "sma250": 664.0431,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 89.54
   },
   {
    "date": "2026-10-21",
@@ -3883,7 +4370,8 @@
    "tv_hv": 18.6064,
    "w": 0.96741,
    "sma250": 664.5219,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 91.46
   },
   {
    "date": "2026-10-22",
@@ -3891,7 +4379,8 @@
    "tv_hv": 21.9226,
    "w": 0.821071,
    "sma250": 664.8975,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 86.26
   },
   {
    "date": "2026-10-23",
@@ -3899,7 +4388,8 @@
    "tv_hv": 21.7314,
    "w": 0.828296,
    "sma250": 665.2467,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 86.15
   },
   {
    "date": "2026-10-26",
@@ -3907,7 +4397,8 @@
    "tv_hv": 22.1567,
    "w": 0.812395,
    "sma250": 665.5831,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 88.03
   },
   {
    "date": "2026-10-27",
@@ -3915,7 +4406,8 @@
    "tv_hv": 22.9104,
    "w": 0.78567,
    "sma250": 665.9364,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 90.29
   },
   {
    "date": "2026-10-28",
@@ -3923,7 +4415,8 @@
    "tv_hv": 23.0596,
    "w": 0.780587,
    "sma250": 666.2958,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 91.39
   },
   {
    "date": "2026-10-29",
@@ -3931,7 +4424,8 @@
    "tv_hv": 23.6282,
    "w": 0.761801,
    "sma250": 666.653,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 88.74
   },
   {
    "date": "2026-10-30",
@@ -3939,7 +4433,8 @@
    "tv_hv": 26.8039,
    "w": 0.671543,
    "sma250": 666.8986,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 82.59
   },
   {
    "date": "2026-11-02",
@@ -3947,7 +4442,8 @@
    "tv_hv": 26.4631,
    "w": 0.680193,
    "sma250": 667.0947,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 80.3
   },
   {
    "date": "2026-11-03",
@@ -3955,7 +4451,8 @@
    "tv_hv": 26.5768,
    "w": 0.677283,
    "sma250": 667.3588,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 81.28
   },
   {
    "date": "2026-11-04",
@@ -3963,7 +4460,8 @@
    "tv_hv": 27.2746,
    "w": 0.659956,
    "sma250": 667.6335,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 82.81
   },
   {
    "date": "2026-11-05",
@@ -3971,7 +4469,8 @@
    "tv_hv": 37.6444,
    "w": 0.478159,
    "sma250": 667.775,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 72.27
   },
   {
    "date": "2026-11-06",
@@ -3979,7 +4478,8 @@
    "tv_hv": 38.3508,
    "w": 0.469352,
    "sma250": 667.9604,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 74.11
   },
   {
    "date": "2026-11-09",
@@ -3987,7 +4487,8 @@
    "tv_hv": 42.0783,
    "w": 0.427774,
    "sma250": 668.1849,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 79.15
   },
   {
    "date": "2026-11-10",
@@ -3995,7 +4496,8 @@
    "tv_hv": 42.0825,
    "w": 0.427731,
    "sma250": 668.3977,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 78.2
   },
   {
    "date": "2026-11-11",
@@ -4003,7 +4505,8 @@
    "tv_hv": 43.0538,
    "w": 0.418082,
    "sma250": 668.6749,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 81.83
   },
   {
    "date": "2026-11-12",
@@ -4011,7 +4514,8 @@
    "tv_hv": 43.0497,
    "w": 0.418121,
    "sma250": 668.994,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 81.3
   },
   {
    "date": "2026-11-13",
@@ -4019,7 +4523,8 @@
    "tv_hv": 42.1309,
    "w": 0.42724,
    "sma250": 669.2781,
-   "above_sma": true
+   "above_sma": true,
+   "qld": 79.3
   },
   {
    "date": "2026-11-16",
@@ -4027,7 +4532,8 @@
    "tv_hv": 42.8682,
    "w": 0.419891,
    "sma250": 669.5104,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 75.08
   },
   {
    "date": "2026-11-17",
@@ -4035,7 +4541,8 @@
    "tv_hv": 42.8652,
    "w": 0.419921,
    "sma250": 669.753,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 73.98
   },
   {
    "date": "2026-11-18",
@@ -4043,7 +4550,8 @@
    "tv_hv": 42.5329,
    "w": 0.423202,
    "sma250": 669.9916,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 74.51
   },
   {
    "date": "2026-11-19",
@@ -4051,7 +4559,8 @@
    "tv_hv": 41.9137,
    "w": 0.429454,
    "sma250": 670.229,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 71.26
   },
   {
    "date": "2026-11-20",
@@ -4059,7 +4568,8 @@
    "tv_hv": 47.48,
    "w": 0.379107,
    "sma250": 670.3026,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 63.52
   },
   {
    "date": "2026-11-23",
@@ -4067,7 +4577,8 @@
    "tv_hv": 56.4737,
    "w": 0.318732,
    "sma250": 670.486,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 71.91
   },
   {
    "date": "2026-11-24",
@@ -4075,7 +4586,8 @@
    "tv_hv": 56.3054,
    "w": 0.319685,
    "sma250": 670.6029,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 69.07
   },
   {
    "date": "2026-11-25",
@@ -4083,7 +4595,8 @@
    "tv_hv": 56.0531,
    "w": 0.321124,
    "sma250": 670.6815,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 68.15
   },
   {
    "date": "2026-11-27",
@@ -4091,15 +4604,16 @@
    "tv_hv": 57.6105,
    "w": 0.312443,
    "sma250": 670.8085,
-   "above_sma": false
+   "above_sma": false,
+   "qld": 71.75
   }
  ],
  "weekly": [
   {
    "date": "2024-10-25",
    "weekday": 4,
-   "hv": 0.131475,
-   "tv_hv": 15.8231,
+   "hv": 0.131474,
+   "tv_hv": 15.823,
    "w": 1.0,
    "close": 495.32,
    "prev_w": 1.0,
@@ -4108,22 +4622,22 @@
   {
    "date": "2024-11-01",
    "weekday": 4,
-   "hv": 0.154624,
-   "tv_hv": 18.609,
-   "w": 0.967276,
+   "hv": 0.154623,
+   "tv_hv": 18.6089,
+   "w": 0.967279,
    "close": 487.43,
    "prev_w": 1.0,
-   "delta_w": -0.032724
+   "delta_w": -0.032721
   },
   {
    "date": "2024-11-08",
    "weekday": 4,
-   "hv": 0.179051,
-   "tv_hv": 21.5488,
-   "w": 0.835315,
+   "hv": 0.17905,
+   "tv_hv": 21.5487,
+   "w": 0.835317,
    "close": 514.14,
-   "prev_w": 0.967276,
-   "delta_w": -0.131961
+   "prev_w": 0.967279,
+   "delta_w": -0.131962
   },
   {
    "date": "2024-11-15",
@@ -4132,47 +4646,47 @@
    "tv_hv": 23.281,
    "w": 0.773162,
    "close": 496.57,
-   "prev_w": 0.835315,
-   "delta_w": -0.062153
+   "prev_w": 0.835317,
+   "delta_w": -0.062155
   },
   {
    "date": "2024-11-22",
    "weekday": 4,
    "hv": 0.184929,
    "tv_hv": 22.2562,
-   "w": 0.808764,
+   "w": 0.808763,
    "close": 505.79,
    "sma250": 453.2479,
    "above_sma": true,
    "sma_gap_pct": 11.5924,
    "prev_w": 0.773162,
-   "delta_w": 0.035602
+   "delta_w": 0.035601
   },
   {
    "date": "2024-11-29",
    "weekday": 4,
-   "hv": 0.157458,
+   "hv": 0.157459,
    "tv_hv": 18.9501,
-   "w": 0.949862,
+   "w": 0.949861,
    "close": 509.74,
    "sma250": 455.1366,
    "above_sma": true,
    "sma_gap_pct": 11.9972,
-   "prev_w": 0.808764,
+   "prev_w": 0.808763,
    "delta_w": 0.141098
   },
   {
    "date": "2024-12-06",
    "weekday": 4,
-   "hv": 0.125571,
+   "hv": 0.125572,
    "tv_hv": 15.1125,
    "w": 1.0,
    "close": 526.48,
    "sma250": 457.7864,
    "above_sma": true,
    "sma_gap_pct": 15.0056,
-   "prev_w": 0.949862,
-   "delta_w": 0.050138
+   "prev_w": 0.949861,
+   "delta_w": 0.050139
   },
   {
    "date": "2024-12-13",
@@ -4192,26 +4706,26 @@
    "weekday": 4,
    "hv": 0.183038,
    "tv_hv": 22.0286,
-   "w": 0.817119,
+   "w": 0.81712,
    "close": 518.66,
    "sma250": 462.6306,
    "above_sma": true,
    "sma_gap_pct": 12.111,
    "prev_w": 1.0,
-   "delta_w": -0.182881
+   "delta_w": -0.18288
   },
   {
    "date": "2024-12-27",
    "weekday": 4,
-   "hv": 0.194145,
+   "hv": 0.194146,
    "tv_hv": 23.3654,
-   "w": 0.77037,
+   "w": 0.770369,
    "close": 522.56,
    "sma250": 464.4778,
    "above_sma": true,
    "sma_gap_pct": 12.5048,
-   "prev_w": 0.817119,
-   "delta_w": -0.046749
+   "prev_w": 0.81712,
+   "delta_w": -0.046751
   },
   {
    "date": "2025-01-03",
@@ -4223,33 +4737,33 @@
    "sma250": 466.3246,
    "above_sma": true,
    "sma_gap_pct": 11.2058,
-   "prev_w": 0.77037,
-   "delta_w": -0.027371
+   "prev_w": 0.770369,
+   "delta_w": -0.02737
   },
   {
    "date": "2025-01-10",
    "weekday": 4,
    "hv": 0.21689,
    "tv_hv": 26.1027,
-   "w": 0.689585,
+   "w": 0.689584,
    "close": 507.19,
    "sma250": 468.0591,
    "above_sma": true,
    "sma_gap_pct": 8.3602,
    "prev_w": 0.742999,
-   "delta_w": -0.053414
+   "delta_w": -0.053415
   },
   {
    "date": "2025-01-17",
    "weekday": 4,
-   "hv": 0.223136,
+   "hv": 0.223137,
    "tv_hv": 26.8545,
-   "w": 0.67028,
+   "w": 0.670279,
    "close": 521.74,
    "sma250": 470.0659,
    "above_sma": true,
    "sma_gap_pct": 10.9929,
-   "prev_w": 0.689585,
+   "prev_w": 0.689584,
    "delta_w": -0.019305
   },
   {
@@ -4257,71 +4771,71 @@
    "weekday": 4,
    "hv": 0.183319,
    "tv_hv": 22.0625,
-   "w": 0.815866,
+   "w": 0.815864,
    "close": 529.63,
    "sma250": 471.7507,
    "above_sma": true,
    "sma_gap_pct": 12.269,
-   "prev_w": 0.67028,
-   "delta_w": 0.145586
+   "prev_w": 0.670279,
+   "delta_w": 0.145585
   },
   {
    "date": "2025-01-31",
    "weekday": 4,
    "hv": 0.199271,
-   "tv_hv": 23.9822,
-   "w": 0.750556,
+   "tv_hv": 23.9823,
+   "w": 0.750553,
    "close": 522.29,
    "sma250": 473.695,
    "above_sma": true,
    "sma_gap_pct": 10.2587,
-   "prev_w": 0.815866,
-   "delta_w": -0.06531
+   "prev_w": 0.815864,
+   "delta_w": -0.065311
   },
   {
    "date": "2025-02-07",
    "weekday": 4,
    "hv": 0.18995,
    "tv_hv": 22.8605,
-   "w": 0.787386,
+   "w": 0.787384,
    "close": 522.92,
    "sma250": 475.5835,
    "above_sma": true,
    "sma_gap_pct": 9.9534,
-   "prev_w": 0.750556,
-   "delta_w": 0.03683
+   "prev_w": 0.750553,
+   "delta_w": 0.036831
   },
   {
    "date": "2025-02-14",
    "weekday": 4,
    "hv": 0.170425,
    "tv_hv": 20.5107,
-   "w": 0.877592,
+   "w": 0.877591,
    "close": 538.15,
    "sma250": 477.5472,
    "above_sma": true,
    "sma_gap_pct": 12.6904,
-   "prev_w": 0.787386,
-   "delta_w": 0.090206
+   "prev_w": 0.787384,
+   "delta_w": 0.090207
   },
   {
    "date": "2025-02-21",
    "weekday": 4,
-   "hv": 0.173685,
+   "hv": 0.173684,
    "tv_hv": 20.9029,
    "w": 0.861123,
    "close": 526.08,
    "sma250": 479.2297,
    "above_sma": true,
    "sma_gap_pct": 9.7762,
-   "prev_w": 0.877592,
-   "delta_w": -0.016469
+   "prev_w": 0.877591,
+   "delta_w": -0.016468
   },
   {
    "date": "2025-02-28",
    "weekday": 4,
    "hv": 0.179756,
-   "tv_hv": 21.6337,
+   "tv_hv": 21.6336,
    "w": 0.832037,
    "close": 508.17,
    "sma250": 480.7136,
@@ -4334,7 +4848,7 @@
    "date": "2025-03-07",
    "weekday": 4,
    "hv": 0.211997,
-   "tv_hv": 25.5138,
+   "tv_hv": 25.5139,
    "w": 0.705499,
    "close": 491.79,
    "sma250": 481.7724,
@@ -4361,52 +4875,52 @@
    "weekday": 4,
    "hv": 0.264935,
    "tv_hv": 31.885,
-   "w": 0.56453,
+   "w": 0.564529,
    "close": 480.84,
    "sma250": 483.2463,
    "above_sma": false,
    "sma_gap_pct": -0.4979,
    "prev_w": 0.578515,
-   "delta_w": -0.013985
+   "delta_w": -0.013986
   },
   {
    "date": "2025-03-28",
    "weekday": 4,
    "hv": 0.272903,
-   "tv_hv": 32.8439,
+   "tv_hv": 32.8438,
    "w": 0.548048,
    "close": 468.94,
    "sma250": 484.0293,
    "above_sma": false,
    "sma_gap_pct": -3.1174,
-   "prev_w": 0.56453,
-   "delta_w": -0.016482
+   "prev_w": 0.564529,
+   "delta_w": -0.016481
   },
   {
    "date": "2025-04-04",
    "weekday": 4,
    "hv": 0.369828,
    "tv_hv": 44.5088,
-   "w": 0.404414,
+   "w": 0.404415,
    "close": 422.67,
    "sma250": 484.3778,
    "above_sma": false,
    "sma_gap_pct": -12.7396,
    "prev_w": 0.548048,
-   "delta_w": -0.143634
+   "delta_w": -0.143633
   },
   {
    "date": "2025-04-11",
    "weekday": 4,
-   "hv": 0.557365,
-   "tv_hv": 67.0789,
+   "hv": 0.557364,
+   "tv_hv": 67.0788,
    "w": 0.268341,
    "close": 454.4,
    "sma250": 484.3838,
    "above_sma": false,
    "sma_gap_pct": -6.1901,
-   "prev_w": 0.404414,
-   "delta_w": -0.136073
+   "prev_w": 0.404415,
+   "delta_w": -0.136074
   },
   {
    "date": "2025-04-17",
@@ -4437,7 +4951,7 @@
   {
    "date": "2025-05-02",
    "weekday": 4,
-   "hv": 0.541802,
+   "hv": 0.541801,
    "tv_hv": 65.2058,
    "w": 0.276049,
    "close": 488.83,
@@ -4452,25 +4966,25 @@
    "weekday": 4,
    "hv": 0.232358,
    "tv_hv": 27.9643,
-   "w": 0.643678,
+   "w": 0.643677,
    "close": 487.97,
    "sma250": 487.3511,
    "above_sma": true,
    "sma_gap_pct": 0.127,
    "prev_w": 0.276049,
-   "delta_w": 0.367629
+   "delta_w": 0.367628
   },
   {
    "date": "2025-05-16",
    "weekday": 4,
-   "hv": 0.223272,
-   "tv_hv": 26.8708,
-   "w": 0.669871,
+   "hv": 0.223273,
+   "tv_hv": 26.8709,
+   "w": 0.66987,
    "close": 521.51,
    "sma250": 488.7388,
    "above_sma": true,
    "sma_gap_pct": 6.7053,
-   "prev_w": 0.643678,
+   "prev_w": 0.643677,
    "delta_w": 0.026193
   },
   {
@@ -4483,8 +4997,8 @@
    "sma250": 489.9657,
    "above_sma": true,
    "sma_gap_pct": 3.9338,
-   "prev_w": 0.669871,
-   "delta_w": 0.161162
+   "prev_w": 0.66987,
+   "delta_w": 0.161163
   },
   {
    "date": "2025-05-30",
@@ -4504,26 +5018,26 @@
    "weekday": 4,
    "hv": 0.184158,
    "tv_hv": 22.1634,
-   "w": 0.812149,
+   "w": 0.81215,
    "close": 529.92,
    "sma250": 492.3754,
    "above_sma": true,
    "sma_gap_pct": 7.6252,
    "prev_w": 0.779072,
-   "delta_w": 0.033077
+   "delta_w": 0.033078
   },
   {
    "date": "2025-06-13",
    "weekday": 4,
-   "hv": 0.131714,
+   "hv": 0.131713,
    "tv_hv": 15.8517,
    "w": 1.0,
    "close": 526.96,
    "sma250": 493.6205,
    "above_sma": true,
    "sma_gap_pct": 6.7541,
-   "prev_w": 0.812149,
-   "delta_w": 0.187851
+   "prev_w": 0.81215,
+   "delta_w": 0.18785
   },
   {
    "date": "2025-06-20",
@@ -4542,7 +5056,7 @@
    "date": "2025-06-27",
    "weekday": 4,
    "hv": 0.117992,
-   "tv_hv": 14.2003,
+   "tv_hv": 14.2004,
    "w": 1.0,
    "close": 548.09,
    "sma250": 495.6191,
@@ -4567,8 +5081,8 @@
   {
    "date": "2025-07-11",
    "weekday": 4,
-   "hv": 0.122723,
-   "tv_hv": 14.7697,
+   "hv": 0.122724,
+   "tv_hv": 14.7698,
    "w": 1.0,
    "close": 554.2,
    "sma250": 497.822,
@@ -4580,7 +5094,7 @@
   {
    "date": "2025-07-18",
    "weekday": 4,
-   "hv": 0.095721,
+   "hv": 0.095722,
    "tv_hv": 11.5201,
    "w": 1.0,
    "close": 561.26,
@@ -4593,8 +5107,8 @@
   {
    "date": "2025-07-25",
    "weekday": 4,
-   "hv": 0.078046,
-   "tv_hv": 9.3929,
+   "hv": 0.078047,
+   "tv_hv": 9.393,
    "w": 1.0,
    "close": 566.37,
    "sma250": 501.0439,
@@ -4606,7 +5120,7 @@
   {
    "date": "2025-08-01",
    "weekday": 4,
-   "hv": 0.095053,
+   "hv": 0.095052,
    "tv_hv": 11.4396,
    "w": 1.0,
    "close": 553.88,
@@ -4619,8 +5133,8 @@
   {
    "date": "2025-08-08",
    "weekday": 4,
-   "hv": 0.121584,
-   "tv_hv": 14.6327,
+   "hv": 0.121583,
+   "tv_hv": 14.6325,
    "w": 1.0,
    "close": 574.55,
    "sma250": 505.5886,
@@ -4632,8 +5146,8 @@
   {
    "date": "2025-08-15",
    "weekday": 4,
-   "hv": 0.128109,
-   "tv_hv": 15.418,
+   "hv": 0.128108,
+   "tv_hv": 15.4178,
    "w": 1.0,
    "close": 577.34,
    "sma250": 507.9444,
@@ -4645,8 +5159,8 @@
   {
    "date": "2025-08-22",
    "weekday": 4,
-   "hv": 0.147687,
-   "tv_hv": 17.7741,
+   "hv": 0.147686,
+   "tv_hv": 17.774,
    "w": 1.0,
    "close": 571.97,
    "sma250": 509.7589,
@@ -4697,8 +5211,8 @@
   {
    "date": "2025-09-19",
    "weekday": 4,
-   "hv": 0.097005,
-   "tv_hv": 11.6745,
+   "hv": 0.097006,
+   "tv_hv": 11.6746,
    "w": 1.0,
    "close": 599.35,
    "sma250": 518.2184,
@@ -4736,106 +5250,106 @@
   {
    "date": "2025-10-10",
    "weekday": 4,
-   "hv": 0.153852,
-   "tv_hv": 18.5161,
-   "w": 0.972125,
+   "hv": 0.153853,
+   "tv_hv": 18.5162,
+   "w": 0.97212,
    "close": 589.5,
    "sma250": 525.142,
    "above_sma": true,
    "sma_gap_pct": 12.2554,
    "prev_w": 1.0,
-   "delta_w": -0.027875
+   "delta_w": -0.02788
   },
   {
    "date": "2025-10-17",
    "weekday": 4,
-   "hv": 0.168929,
-   "tv_hv": 20.3306,
-   "w": 0.885364,
+   "hv": 0.16893,
+   "tv_hv": 20.3308,
+   "w": 0.885358,
    "close": 603.93,
    "sma250": 527.3111,
    "above_sma": true,
    "sma_gap_pct": 14.5301,
-   "prev_w": 0.972125,
-   "delta_w": -0.086761
+   "prev_w": 0.97212,
+   "delta_w": -0.086762
   },
   {
    "date": "2025-10-24",
    "weekday": 4,
-   "hv": 0.177992,
-   "tv_hv": 21.4213,
-   "w": 0.840286,
+   "hv": 0.177993,
+   "tv_hv": 21.4214,
+   "w": 0.840281,
    "close": 617.1,
    "sma250": 529.6693,
    "above_sma": true,
    "sma_gap_pct": 16.5066,
-   "prev_w": 0.885364,
-   "delta_w": -0.045078
+   "prev_w": 0.885358,
+   "delta_w": -0.045077
   },
   {
    "date": "2025-10-31",
    "weekday": 4,
-   "hv": 0.19608,
-   "tv_hv": 23.5983,
-   "w": 0.762768,
+   "hv": 0.196081,
+   "tv_hv": 23.5984,
+   "w": 0.762763,
    "close": 629.07,
    "sma250": 532.3925,
    "above_sma": true,
    "sma_gap_pct": 18.1591,
-   "prev_w": 0.840286,
+   "prev_w": 0.840281,
    "delta_w": -0.077518
   },
   {
    "date": "2025-11-07",
    "weekday": 4,
-   "hv": 0.176347,
-   "tv_hv": 21.2234,
-   "w": 0.848121,
+   "hv": 0.176348,
+   "tv_hv": 21.2235,
+   "w": 0.848116,
    "close": 609.74,
    "sma250": 534.8375,
    "above_sma": true,
    "sma_gap_pct": 14.0047,
-   "prev_w": 0.762768,
+   "prev_w": 0.762763,
    "delta_w": 0.085353
   },
   {
    "date": "2025-11-14",
    "weekday": 4,
-   "hv": 0.189259,
-   "tv_hv": 22.7773,
-   "w": 0.790262,
+   "hv": 0.18926,
+   "tv_hv": 22.7774,
+   "w": 0.790257,
    "close": 608.86,
    "sma250": 536.9227,
    "above_sma": true,
    "sma_gap_pct": 13.3981,
-   "prev_w": 0.848121,
+   "prev_w": 0.848116,
    "delta_w": -0.057859
   },
   {
    "date": "2025-11-21",
    "weekday": 4,
    "hv": 0.200839,
-   "tv_hv": 24.1709,
-   "w": 0.744696,
+   "tv_hv": 24.171,
+   "w": 0.744694,
    "close": 590.07,
    "sma250": 538.7922,
    "above_sma": true,
    "sma_gap_pct": 9.5172,
-   "prev_w": 0.790262,
-   "delta_w": -0.045566
+   "prev_w": 0.790257,
+   "delta_w": -0.045563
   },
   {
    "date": "2025-11-28",
    "weekday": 4,
    "hv": 0.209573,
    "tv_hv": 25.2221,
-   "w": 0.71366,
+   "w": 0.713659,
    "close": 619.25,
    "sma250": 540.4746,
    "above_sma": true,
    "sma_gap_pct": 14.5752,
-   "prev_w": 0.744696,
-   "delta_w": -0.031036
+   "prev_w": 0.744694,
+   "delta_w": -0.031035
   },
   {
    "date": "2025-12-05",
@@ -4847,21 +5361,21 @@
    "sma250": 542.5711,
    "above_sma": true,
    "sma_gap_pct": 15.2807,
-   "prev_w": 0.71366,
-   "delta_w": 0.097198
+   "prev_w": 0.713659,
+   "delta_w": 0.097199
   },
   {
    "date": "2025-12-12",
    "weekday": 4,
    "hv": 0.16666,
-   "tv_hv": 20.0576,
-   "w": 0.897416,
+   "tv_hv": 20.0575,
+   "w": 0.897419,
    "close": 613.62,
    "sma250": 544.5322,
    "above_sma": true,
    "sma_gap_pct": 12.6876,
    "prev_w": 0.810858,
-   "delta_w": 0.086558
+   "delta_w": 0.086561
   },
   {
    "date": "2025-12-19",
@@ -4873,8 +5387,8 @@
    "sma250": 546.187,
    "above_sma": true,
    "sma_gap_pct": 12.9741,
-   "prev_w": 0.897416,
-   "delta_w": 0.046556
+   "prev_w": 0.897419,
+   "delta_w": 0.046553
   },
   {
    "date": "2025-12-26",
@@ -4905,8 +5419,8 @@
   {
    "date": "2026-01-09",
    "weekday": 4,
-   "hv": 0.140325,
-   "tv_hv": 16.8882,
+   "hv": 0.140326,
+   "tv_hv": 16.8883,
    "w": 1.0,
    "close": 626.65,
    "sma250": 551.4988,
@@ -4919,7 +5433,7 @@
    "date": "2026-01-16",
    "weekday": 4,
    "hv": 0.104667,
-   "tv_hv": 12.5966,
+   "tv_hv": 12.5967,
    "w": 1.0,
    "close": 621.26,
    "sma250": 553.7142,
@@ -4931,7 +5445,7 @@
   {
    "date": "2026-01-23",
    "weekday": 4,
-   "hv": 0.123815,
+   "hv": 0.123816,
    "tv_hv": 14.9012,
    "w": 1.0,
    "close": 622.72,
@@ -4972,25 +5486,25 @@
    "weekday": 4,
    "hv": 0.184595,
    "tv_hv": 22.216,
-   "w": 0.810228,
+   "w": 0.810227,
    "close": 601.92,
    "sma250": 560.5268,
    "above_sma": true,
    "sma_gap_pct": 7.3847,
    "prev_w": 0.850008,
-   "delta_w": -0.03978
+   "delta_w": -0.039781
   },
   {
    "date": "2026-02-20",
    "weekday": 4,
    "hv": 0.166199,
    "tv_hv": 20.0021,
-   "w": 0.899907,
+   "w": 0.899906,
    "close": 608.81,
    "sma250": 561.6355,
    "above_sma": true,
    "sma_gap_pct": 8.3995,
-   "prev_w": 0.810228,
+   "prev_w": 0.810227,
    "delta_w": 0.089679
   },
   {
@@ -4998,65 +5512,65 @@
    "weekday": 4,
    "hv": 0.181614,
    "tv_hv": 21.8573,
-   "w": 0.823524,
+   "w": 0.823523,
    "close": 607.29,
    "sma250": 563.5807,
    "above_sma": true,
    "sma_gap_pct": 7.7556,
-   "prev_w": 0.899907,
+   "prev_w": 0.899906,
    "delta_w": -0.076383
   },
   {
    "date": "2026-03-06",
    "weekday": 4,
-   "hv": 0.170705,
-   "tv_hv": 20.5444,
-   "w": 0.876152,
+   "hv": 0.170706,
+   "tv_hv": 20.5445,
+   "w": 0.876148,
    "close": 599.75,
    "sma250": 565.7986,
    "above_sma": true,
    "sma_gap_pct": 6.0006,
-   "prev_w": 0.823524,
-   "delta_w": 0.052628
+   "prev_w": 0.823523,
+   "delta_w": 0.052625
   },
   {
    "date": "2026-03-13",
    "weekday": 4,
-   "hv": 0.153553,
-   "tv_hv": 18.4801,
-   "w": 0.97402,
+   "hv": 0.153554,
+   "tv_hv": 18.4802,
+   "w": 0.974015,
    "close": 593.72,
    "sma250": 568.3784,
    "above_sma": true,
    "sma_gap_pct": 4.4586,
-   "prev_w": 0.876152,
-   "delta_w": 0.097868
+   "prev_w": 0.876148,
+   "delta_w": 0.097867
   },
   {
    "date": "2026-03-20",
    "weekday": 4,
    "hv": 0.171232,
-   "tv_hv": 20.6077,
-   "w": 0.873458,
+   "tv_hv": 20.6078,
+   "w": 0.873454,
    "close": 582.06,
    "sma250": 570.6799,
    "above_sma": true,
    "sma_gap_pct": 1.9941,
-   "prev_w": 0.97402,
-   "delta_w": -0.100562
+   "prev_w": 0.974015,
+   "delta_w": -0.100561
   },
   {
    "date": "2026-03-27",
    "weekday": 4,
    "hv": 0.184783,
-   "tv_hv": 22.2386,
-   "w": 0.809404,
+   "tv_hv": 22.2387,
+   "w": 0.809401,
    "close": 562.58,
    "sma250": 572.5884,
    "above_sma": false,
    "sma_gap_pct": -1.7479,
-   "prev_w": 0.873458,
-   "delta_w": -0.064054
+   "prev_w": 0.873454,
+   "delta_w": -0.064053
   },
   {
    "date": "2026-04-02",
@@ -5068,46 +5582,46 @@
    "sma250": 574.3336,
    "above_sma": true,
    "sma_gap_pct": 1.8537,
-   "prev_w": 0.809404,
-   "delta_w": -0.133073
+   "prev_w": 0.809401,
+   "delta_w": -0.13307
   },
   {
    "date": "2026-04-10",
    "weekday": 4,
    "hv": 0.229054,
    "tv_hv": 27.5666,
-   "w": 0.652963,
+   "w": 0.652964,
    "close": 611.07,
    "sma250": 577.653,
    "above_sma": true,
    "sma_gap_pct": 5.785,
    "prev_w": 0.676331,
-   "delta_w": -0.023368
+   "delta_w": -0.023367
   },
   {
    "date": "2026-04-17",
    "weekday": 4,
    "hv": 0.230079,
    "tv_hv": 27.69,
-   "w": 0.650054,
+   "w": 0.650055,
    "close": 648.85,
    "sma250": 581.3112,
    "above_sma": true,
    "sma_gap_pct": 11.6183,
-   "prev_w": 0.652963,
+   "prev_w": 0.652964,
    "delta_w": -0.002909
   },
   {
    "date": "2026-04-24",
    "weekday": 4,
-   "hv": 0.197413,
+   "hv": 0.197412,
    "tv_hv": 23.7586,
-   "w": 0.75762,
+   "w": 0.757621,
    "close": 663.88,
    "sma250": 585.2691,
    "above_sma": true,
    "sma_gap_pct": 13.4316,
-   "prev_w": 0.650054,
+   "prev_w": 0.650055,
    "delta_w": 0.107566
   },
   {
@@ -5120,21 +5634,21 @@
    "sma250": 588.9944,
    "above_sma": true,
    "sma_gap_pct": 14.4578,
-   "prev_w": 0.75762,
-   "delta_w": 0.24238
+   "prev_w": 0.757621,
+   "delta_w": 0.242379
   },
   {
    "date": "2026-05-08",
    "weekday": 4,
    "hv": 0.150671,
    "tv_hv": 18.1333,
-   "w": 0.992648,
+   "w": 0.99265,
    "close": 711.23,
    "sma250": 593.1125,
    "above_sma": true,
    "sma_gap_pct": 19.9148,
    "prev_w": 1.0,
-   "delta_w": -0.007352
+   "delta_w": -0.00735
   },
   {
    "date": "2026-05-15",
@@ -5146,33 +5660,33 @@
    "sma250": 597.0368,
    "above_sma": true,
    "sma_gap_pct": 18.7414,
-   "prev_w": 0.992648,
-   "delta_w": -0.098216
+   "prev_w": 0.99265,
+   "delta_w": -0.098218
   },
   {
    "date": "2026-05-22",
    "weekday": 4,
    "hv": 0.157413,
-   "tv_hv": 18.9446,
-   "w": 0.950137,
+   "tv_hv": 18.9447,
+   "w": 0.950136,
    "close": 717.54,
    "sma250": 600.933,
    "above_sma": true,
    "sma_gap_pct": 19.4043,
    "prev_w": 0.894432,
-   "delta_w": 0.055705
+   "delta_w": 0.055704
   },
   {
    "date": "2026-05-29",
    "weekday": 4,
    "hv": 0.156074,
    "tv_hv": 18.7835,
-   "w": 0.958287,
+   "w": 0.958286,
    "close": 738.31,
    "sma250": 604.3509,
    "above_sma": true,
    "sma_gap_pct": 22.1658,
-   "prev_w": 0.950137,
+   "prev_w": 0.950136,
    "delta_w": 0.00815
   },
   {
@@ -5185,21 +5699,21 @@
    "sma250": 608.5301,
    "above_sma": true,
    "sma_gap_pct": 15.8628,
-   "prev_w": 0.958287,
-   "delta_w": -0.311916
+   "prev_w": 0.958286,
+   "delta_w": -0.311915
   },
   {
    "date": "2026-06-12",
    "weekday": 4,
-   "hv": 0.260851,
+   "hv": 0.260852,
    "tv_hv": 31.3935,
-   "w": 0.573368,
+   "w": 0.573366,
    "close": 721.34,
    "sma250": 612.1225,
    "above_sma": true,
    "sma_gap_pct": 17.8424,
    "prev_w": 0.646371,
-   "delta_w": -0.073003
+   "delta_w": -0.073005
   },
   {
    "date": "2026-06-18",
@@ -5211,8 +5725,8 @@
    "sma250": 615.3937,
    "above_sma": true,
    "sma_gap_pct": 20.349,
-   "prev_w": 0.573368,
-   "delta_w": -0.06284
+   "prev_w": 0.573366,
+   "delta_w": -0.062838
   },
   {
    "date": "2026-06-26",
@@ -5244,7 +5758,7 @@
    "date": "2026-07-10",
    "weekday": 4,
    "hv": 0.291567,
-   "tv_hv": 35.0901,
+   "tv_hv": 35.09,
    "w": 0.512966,
    "close": 725.51,
    "sma250": 624.9658,
@@ -5258,13 +5772,13 @@
    "weekday": 4,
    "hv": 0.25646,
    "tv_hv": 30.865,
-   "w": 0.583184,
+   "w": 0.583185,
    "close": 695.33,
    "sma250": 627.9945,
    "above_sma": true,
    "sma_gap_pct": 10.7223,
    "prev_w": 0.512966,
-   "delta_w": 0.070218
+   "delta_w": 0.070219
   },
   {
    "date": "2026-07-24",
@@ -5276,8 +5790,8 @@
    "sma250": 630.6583,
    "above_sma": true,
    "sma_gap_pct": 8.4946,
-   "prev_w": 0.583184,
-   "delta_w": 0.065512
+   "prev_w": 0.583185,
+   "delta_w": 0.065511
   },
   {
    "date": "2026-07-31",
