@@ -1,0 +1,208 @@
+{
+ "generated_at": "2026-12-05T13:28:03+00:00",
+ "rate_source": "Yahoo ^IRX (13주 국채 할인율, 전일값)",
+ "formula": {
+  "k>1": "r = k*r_base - (k-1)*(i_prev + s)/252 - fee/252",
+  "k=1": "r = r_base - (fee + s)/252"
+ },
+ "bases": [
+  "QQQ",
+  "SPY"
+ ],
+ "leveraged": {
+  "QLD": {
+   "base": "QQQ",
+   "k": 2,
+   "fee": 0.0095,
+   "spread_s": 0.006318,
+   "fit": "2006-06-21 ~ 2026-10-30",
+   "inception": "2006-06-21",
+   "validation": {
+    "전체": {
+     "from": "2006-06-21",
+     "to": "2026-12-04",
+     "cagr_actual": 0.23388,
+     "cagr_synthetic": 0.23386,
+     "cagr_diff_pp": -0.002,
+     "weekly_corr": 0.99917
+    },
+    "앞구간": {
+     "from": "2006-06-21",
+     "to": "2015-12-31",
+     "cagr_actual": 0.18142,
+     "cagr_synthetic": 0.18216,
+     "cagr_diff_pp": 0.075,
+     "weekly_corr": 0.99854
+    },
+    "뒷구간": {
+     "from": "2016-01-04",
+     "to": "2026-12-04",
+     "cagr_actual": 0.28686,
+     "cagr_synthetic": 0.28618,
+     "cagr_diff_pp": -0.067,
+     "weekly_corr": 0.99971
+    }
+   },
+   "drawdown_check": {
+    "2008": {
+     "mdd_actual": -0.8316,
+     "mdd_synthetic": -0.8256
+    },
+    "2020": {
+     "mdd_actual": -0.5172,
+     "mdd_synthetic": -0.519
+    },
+    "2022": {
+     "mdd_actual": -0.6368,
+     "mdd_synthetic": -0.6356
+    }
+   },
+   "dotcom_mdd_2000_2002": -0.9873
+  },
+  "TQQQ": {
+   "base": "QQQ",
+   "k": 3,
+   "fee": 0.0095,
+   "spread_s": 0.005312,
+   "fit": "2010-02-11 ~ 2026-10-30",
+   "inception": "2010-02-11",
+   "validation": {
+    "전체": {
+     "from": "2010-02-11",
+     "to": "2026-12-04",
+     "cagr_actual": 0.38577,
+     "cagr_synthetic": 0.38571,
+     "cagr_diff_pp": -0.005,
+     "weekly_corr": 0.99967
+    },
+    "앞구간": {
+     "from": "2010-02-11",
+     "to": "2017-12-29",
+     "cagr_actual": 0.51746,
+     "cagr_synthetic": 0.50866,
+     "cagr_diff_pp": -0.879,
+     "weekly_corr": 0.99955
+    },
+    "뒷구간": {
+     "from": "2018-01-02",
+     "to": "2026-12-04",
+     "cagr_actual": 0.27233,
+     "cagr_synthetic": 0.27864,
+     "cagr_diff_pp": 0.631,
+     "weekly_corr": 0.99974
+    }
+   },
+   "drawdown_check": {
+    "2020": {
+     "mdd_actual": -0.6992,
+     "mdd_synthetic": -0.6968
+    },
+    "2022": {
+     "mdd_actual": -0.8165,
+     "mdd_synthetic": -0.8147
+    }
+   },
+   "dotcom_mdd_2000_2002": -0.9995
+  },
+  "SSO": {
+   "base": "SPY",
+   "k": 2,
+   "fee": 0.0089,
+   "spread_s": 0.006795,
+   "fit": "2006-06-21 ~ 2026-10-30",
+   "inception": "2006-06-21",
+   "validation": {
+    "전체": {
+     "from": "2006-06-21",
+     "to": "2026-12-04",
+     "cagr_actual": 0.1487,
+     "cagr_synthetic": 0.1487,
+     "cagr_diff_pp": -0.001,
+     "weekly_corr": 0.99927
+    },
+    "앞구간": {
+     "from": "2006-06-21",
+     "to": "2015-12-31",
+     "cagr_actual": 0.07826,
+     "cagr_synthetic": 0.07766,
+     "cagr_diff_pp": -0.06,
+     "weekly_corr": 0.9988
+    },
+    "뒷구간": {
+     "from": "2016-01-04",
+     "to": "2026-12-04",
+     "cagr_actual": 0.21736,
+     "cagr_synthetic": 0.21786,
+     "cagr_diff_pp": 0.05,
+     "weekly_corr": 0.99982
+    }
+   },
+   "drawdown_check": {
+    "2008": {
+     "mdd_actual": -0.8467,
+     "mdd_synthetic": -0.8438
+    },
+    "2020": {
+     "mdd_actual": -0.5934,
+     "mdd_synthetic": -0.5883
+    },
+    "2022": {
+     "mdd_actual": -0.4673,
+     "mdd_synthetic": -0.4681
+    }
+   },
+   "dotcom_mdd_2000_2002": -0.7903
+  },
+  "VOO": {
+   "base": "SPY",
+   "k": 1,
+   "fee": 0.0,
+   "annual_gap_vs_base": -0.000301,
+   "fit": "2010-09-09 ~ 2026-10-30",
+   "inception": "2010-09-09",
+   "validation": {
+    "전체": {
+     "from": "2010-09-09",
+     "to": "2026-12-04",
+     "cagr_actual": 0.14324,
+     "cagr_synthetic": 0.14325,
+     "cagr_diff_pp": 0.0,
+     "weekly_corr": 0.99963
+    },
+    "앞구간": {
+     "from": "2010-09-09",
+     "to": "2017-12-29",
+     "cagr_actual": 0.15176,
+     "cagr_synthetic": 0.15202,
+     "cagr_diff_pp": 0.026,
+     "weekly_corr": 0.9992
+    },
+    "뒷구간": {
+     "from": "2018-01-02",
+     "to": "2026-12-04",
+     "cagr_actual": 0.13557,
+     "cagr_synthetic": 0.13539,
+     "cagr_diff_pp": -0.018,
+     "weekly_corr": 0.9998
+    }
+   },
+   "drawdown_check": {
+    "2020": {
+     "mdd_actual": -0.3401,
+     "mdd_synthetic": -0.337
+    },
+    "2022": {
+     "mdd_actual": -0.2453,
+     "mdd_synthetic": -0.2448
+    }
+   },
+   "dotcom_mdd_2000_2002": -0.4746
+  }
+ },
+ "base_dotcom_mdd_2000_2002": {
+  "QQQ": -0.8296,
+  "SPY": -0.475
+ },
+ "last_date": "2026-12-04",
+ "warnings": []
+}
