@@ -230,7 +230,7 @@
       const ma = hasSma
         ? `${money(s.sma250)}<span class="s2 ${updown}">${s.sma_gap_pct >= 0 ? "▲ +" : "▼ "}${s.sma_gap_pct.toFixed(1)}%</span>`
         : "–";
-      const hvCls = s.tv_hv >= 50 ? "neg" : s.tv_hv >= 35 ? "hvw" : "";
+      const hvCls = s.tv_hv >= 50 ? "hvh" : s.tv_hv >= 35 ? "hvw" : "";
       const half = s.w_base != null && s.w < s.w_base - 1e-9 ? '<span class="sub"> ½</span>' : "";
       let dd = '<span class="s2 sub">–</span>';
       if (s.delta_w != null) {
