@@ -45,5 +45,22 @@
       sgovShares: sgovPx > 0 ? r4(sgov / sgovPx) : 0 };
   }
 
-  return { plan, contribution, BAND };
+  /**
+   * 매일 QLD만 적립할 때, 가격 변동이 없다고 가정하면 며칠 뒤 QLD 비중이
+   * 목표 + band 에 닿는지 (그때 리밸런싱으로 QLD 매도가 생길 수 있음).
+   * 반환: 0 = 이미 넘음, Infinity = 닿지 않음(목표+band ≥ 100% 또는 적립 0), null = 계산 불가
+   */
+  function daysToUpperBand(p) {
+    const band = p.band != null ? p.band : BAND;
+    if (!(p.total > 0)) return null;
+    const upper = p.w + band;
+    if (upper >= 1 - EPS) return Infinity;
+    if (p.qldVal / p.total >= upper - EPS) return 0;
+    if (!(p.daily > 0)) return Infinity;
+    // (q + x) / (T + x) = upper  →  x = (upper·T − q) / (1 − upper)
+    const x = (upper * p.total - p.qldVal) / (1 - upper);
+    return Math.ceil(x / p.daily - EPS);
+  }
+
+  return { plan, contribution, daysToUpperBand, BAND };
 });

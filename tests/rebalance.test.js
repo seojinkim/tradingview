@@ -42,3 +42,18 @@ test("적립 분배", () => {
   assert.strictEqual(c.sgov, 68);
   assert.strictEqual(c.qldShares, 0.4);
 });
+
+const { daysToUpperBand } = require("../rebalance.js");
+
+test("매일 QLD 적립: 목표+10%p까지 걸리는 거래일", () => {
+  // 계좌 $100,000, QLD $18,000(18%), 목표 18% → 상한 28%
+  // x = (0.28*100000 - 18000) / 0.72 = 13888.9 → $120/일 → 116일
+  assert.strictEqual(daysToUpperBand({ qldVal: 18000, total: 100000, w: 0.18, daily: 120 }), 116);
+});
+
+test("이미 상한 이상이면 0, 상한이 100% 이상이면 Infinity", () => {
+  assert.strictEqual(daysToUpperBand({ qldVal: 30000, total: 100000, w: 0.18, daily: 120 }), 0);
+  assert.strictEqual(daysToUpperBand({ qldVal: 50000, total: 100000, w: 0.95, daily: 120 }), Infinity);
+  assert.strictEqual(daysToUpperBand({ qldVal: 10000, total: 100000, w: 0.18, daily: 0 }), Infinity);
+  assert.strictEqual(daysToUpperBand({ qldVal: 0, total: 0, w: 0.18, daily: 120 }), null);
+});
