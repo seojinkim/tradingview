@@ -104,11 +104,10 @@
     }
 
     // 적립: 오르든 내리든 매일 QLD만 매수, 비중은 주간 리밸런싱이 계좌 전체로 맞춤
-    const day = Rebalance.wholeShares(p.daily, qldPx), week = Rebalance.wholeShares(p.daily * 5, qldPx);
-    let cHtml = `하루 <b>${usd(p.daily)}</b> → <b>QLD ${day.shares}주</b> 매수 (${usd(day.cost)})` +
-      (qldPx > 0 ? ` <span class="sub">· 최근 종가 $${qldPx.toFixed(2)}</span>` : "") +
-      (day.left > 0.005 ? `<div class="sub" style="margin-top:4px">1주 사고 남는 돈(${usd(day.left)})은 예수금으로 모았다가 1주 값이 되면 1주 더 매수 · 주 1회로 몰아서 사면 <b>${week.shares}주</b> (${usd(week.cost)}, 남는 돈 ${usd(week.left)})</div>` : "") +
-      `<div class="sub" style="margin-top:6px">비중대로 나눠 살 필요 없습니다. 꾸준히 QLD만 사고, 비중은 주간 리밸런싱이 계좌 전체로 맞춥니다.</div>`;
+    // 매일 적립은 소수점 매수 (리밸런싱 매매는 온주)
+    let cHtml = `매일 <b>QLD ${usd(p.daily)}</b> 매수` +
+      (qldPx > 0 && p.daily > 0 ? ` <span class="sub">(소수점 약 ${qty(p.daily / qldPx)}주, 최근 종가 $${qldPx.toFixed(2)})</span>` : "") +
+      `<div class="sub" style="margin-top:6px">비중대로 나눠 살 필요 없습니다. 증권사 소수점 자동매수로 걸어 두고, 비중은 주간 리밸런싱이 계좌 전체로 맞춥니다.</div>`;
     if (r.total > 0) {
       const upper = w + Rebalance.BAND;
       const days = Rebalance.daysToUpperBand({ qldVal: r.qldVal, total: r.total, w, daily: p.daily });
