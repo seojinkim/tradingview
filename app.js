@@ -221,10 +221,24 @@
 
   function renderWeekly() {
     const w = history.weekly.slice().reverse();
+    const money = (x) => "$" + x.toFixed(2);
     $("weekly").innerHTML = w.slice(0, weeksShown).map((s) => {
-      const dd = s.delta_w != null ? (s.delta_w >= 0 ? "+" : "") + (s.delta_w * 100).toFixed(1) + "%p" : "–";
-      const sma = s.sma250 != null ? (s.sma_gap_pct >= 0 ? "▲+" : "▼") + s.sma_gap_pct.toFixed(1) + "%" : "–";
-      return `<tr><td>${s.date.slice(2).replace(/-/g, ".")}${s.weekday !== 4 ? "(" + wdOf(s.date) + ")" : ""}</td><td>${s.tv_hv.toFixed(1)}</td><td><b>${pct(s.w)}</b>${s.w_base != null && s.w < s.w_base - 1e-9 ? '<span class="sub"> ½</span>' : ""}</td><td>${dd}</td><td>${sma}</td></tr>`;
+      const date = `${s.date.slice(2).replace(/-/g, ".")}${s.weekday !== 4 ? `<span class="s2 sub">(${wdOf(s.date)})</span>` : ""}`;
+      const hasSma = s.sma250 != null;
+      const updown = hasSma ? (s.above_sma ? "pos" : "neg") : "";
+      const close = `<span class="${updown}">${money(s.close)}</span>`;
+      const ma = hasSma
+        ? `${money(s.sma250)}<span class="s2 ${updown}">${s.sma_gap_pct >= 0 ? "▲ +" : "▼ "}${s.sma_gap_pct.toFixed(1)}%</span>`
+        : "–";
+      const hvCls = s.tv_hv >= 50 ? "neg" : s.tv_hv >= 35 ? "hvw" : "";
+      const half = s.w_base != null && s.w < s.w_base - 1e-9 ? '<span class="sub"> ½</span>' : "";
+      let dd = '<span class="s2 sub">–</span>';
+      if (s.delta_w != null) {
+        const v = s.delta_w * 100;
+        dd = Math.abs(v) < 0.05 ? '<span class="s2 sub">0.0%p</span>'
+          : `<span class="s2 ${v > 0 ? "pos" : "neg"}">${v > 0 ? "▲ +" : "▼ "}${v.toFixed(1)}%p</span>`;
+      }
+      return `<tr><td>${date}</td><td>${close}</td><td>${ma}</td><td class="${hvCls}">${s.tv_hv.toFixed(1)}</td><td><b>${pct(s.w)}</b>${half}${dd}</td></tr>`;
     }).join("");
     $("moreWeeks").style.display = weeksShown >= w.length ? "none" : "";
   }
