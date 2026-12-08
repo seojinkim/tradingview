@@ -43,6 +43,11 @@ tests/                        파이썬 unittest + node:test
 - tr은 `(종가 + 배당락 배당금) / 전일 종가`로 직접 계산 (Yahoo 수정종가는 과거 값 재조정·요청별 미세 잡음이 있어 사용 안 함). 같은 데이터면 실행할 때마다 파일이 동일
 - 수집 실패 시 기존 파일 유지, 과거 값이 바뀌면 meta.json `warnings`에 기록
 
+## 백테스트 스냅샷 (data/snapshots)
+- `backtest_2026-12-04.csv`: 1999-03-10 ~ 2026-12-04, 7개 티커(QQQ·SPY·QLD·TQQQ·SSO·VOO·CASH)의 종가·총수익 지수(tr)·출처를 한 파일에 고정 저장
+- `backtest_2026-12-04.json`: 행 수, 티커별 실제/복원 일수, 복원 파라미터
+- `data/prices/`는 매일 갱신되지만 스냅샷은 바뀌지 않으므로 같은 데이터로 결과를 재현할 수 있음
+
 ## 로컬 실행
 ```bash
 python3 -m unittest discover -s tests -v
