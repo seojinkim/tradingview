@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T07:52:46+00:00",
+ "generated_at": "2026-12-08T08:04:38+00:00",
  "rate_source": "Yahoo ^IRX (13주 국채 할인율, 전일값)",
  "formula": {
   "k>1": "r = k*r_base - (k-1)*(i_prev + s)/252 - fee/252",
