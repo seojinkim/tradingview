@@ -25,16 +25,33 @@
       qldShares: 0, qldAmount: 0, sgovShares: 0, sgovAmount: 0, cashAfter: cash };
     if (!rebalance) return out;
 
+    // 온주(정수 주) 매매
+    // QLD: 목표 금액에 가장 가까운 정수 주 (보유 수량보다 많이 팔지 않음)
     const qldTarget = p.w * total;
-    out.qldAmount = r2(qldTarget - qldVal);           // +매수 / -매도
-    out.qldShares = r4(out.qldAmount / p.qldPx);
+    let qSh = Math.round((qldTarget - qldVal) / p.qldPx);
+    qSh = Math.max(qSh, -Math.floor(p.qldQty + EPS));
+    out.qldShares = qSh;                               // +매수 / -매도
+    out.qldAmount = r2(qSh * p.qldPx);
+    let cashAvail = cash - qSh * p.qldPx;
     if (p.useSgov !== false && p.sgovPx > 0) {
-      const sgovTarget = (1 - p.w) * total;
-      out.sgovAmount = r2(sgovTarget - sgovVal);
-      out.sgovShares = r4(out.sgovAmount / p.sgovPx);
+      // SGOV: 남는 돈으로 살 수 있는 만큼(내림), 모자라면 부족분을 채울 만큼 매도(올림)
+      let sSh;
+      if (cashAvail >= 0) sSh = Math.floor(cashAvail / p.sgovPx + EPS);
+      else sSh = -Math.min(Math.ceil(-cashAvail / p.sgovPx - EPS), Math.floor(p.sgovQty + EPS));
+      out.sgovShares = sSh;
+      out.sgovAmount = r2(sSh * p.sgovPx);
+      cashAvail -= sSh * p.sgovPx;
     }
-    out.cashAfter = r2(cash - out.qldAmount - out.sgovAmount);
+    out.cashAfter = r2(cashAvail);
+    out.qldAfter = (qldVal + qSh * p.qldPx) / total;  // 매매 후 실제 QLD 비중
     return out;
+  }
+
+  /** 적립금으로 살 수 있는 QLD 온주와 남는 금액 (남는 돈은 예수금으로 모아 다음에) */
+  function wholeShares(amount, px) {
+    if (!(px > 0) || !(amount > 0)) return { shares: 0, cost: 0, left: amount > 0 ? r2(amount) : 0 };
+    const shares = Math.floor(amount / px + EPS);
+    return { shares, cost: r2(shares * px), left: r2(amount - shares * px) };
   }
 
   function contribution(amount, w, qldPx, sgovPx) {
@@ -62,5 +79,5 @@
     return Math.ceil(x / p.daily - EPS);
   }
 
-  return { plan, contribution, daysToUpperBand, BAND };
+  return { plan, contribution, wholeShares, daysToUpperBand, BAND };
 });

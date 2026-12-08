@@ -23,11 +23,33 @@ test("정확히 10%p 차이면 조정", () => {
   assert.strictEqual(plan({ ...base, qldQty: 65, sgovQty: 35, w: 0.55 }).rebalance, true);
 });
 
-test("예수금 포함, 소수점 4자리 수량", () => {
+test("예수금 포함: 온주 수량, 남는 예수금은 SGOV 1주 값 미만", () => {
   const r = plan({ qldQty: 10, sgovQty: 5, cash: 1234.56, qldPx: 123.45, sgovPx: 100.37, w: 0.3, useSgov: true });
   assert.strictEqual(r.rebalance, true);
-  assert.ok(Math.abs(r.cashAfter) < 0.02);
-  assert.strictEqual(r.qldShares, Math.round(r.qldShares * 1e4) / 1e4);
+  assert.ok(Number.isInteger(r.qldShares) && Number.isInteger(r.sgovShares));
+  assert.ok(r.cashAfter >= 0 && r.cashAfter < 100.37);
+  assert.ok(Math.abs(r.qldAfter - 0.3) < 123.45 / r.total);   // 목표와 1주 이내
+});
+
+test("QLD 100% → 매도는 보유 수량 이내, SGOV 온주 매수", () => {
+  const r = plan({ qldQty: 1400, sgovQty: 0, cash: 0, qldPx: 70.08, sgovPx: 100.47, w: 0.179, useSgov: true });
+  assert.ok(Number.isInteger(r.qldShares) && r.qldShares < 0 && -r.qldShares <= 1400);
+  assert.ok(Number.isInteger(r.sgovShares) && r.sgovShares > 0);
+  assert.ok(r.cashAfter >= 0 && r.cashAfter < 100.47);
+});
+
+test("QLD 매수 자금이 모자라면 SGOV를 올림으로 매도", () => {
+  const r = plan({ qldQty: 0, sgovQty: 100, cash: 0, qldPx: 70, sgovPx: 100, w: 0.5, useSgov: true });
+  assert.strictEqual(r.qldShares, Math.round(5000 / 70));           // 71주
+  assert.strictEqual(r.sgovShares, -Math.ceil(71 * 70 / 100));      // 50주 매도
+  assert.ok(r.cashAfter >= 0);
+});
+
+test("적립금 온주", () => {
+  const { wholeShares } = require("../rebalance.js");
+  assert.deepStrictEqual(wholeShares(120, 70.08), { shares: 1, cost: 70.08, left: 49.92 });
+  assert.strictEqual(wholeShares(600, 70.08).shares, 8);
+  assert.strictEqual(wholeShares(50, 70.08).shares, 0);
 });
 
 test("SGOV 미사용 시 예수금으로 조정", () => {

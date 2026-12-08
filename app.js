@@ -90,21 +90,25 @@
         $("rebal").innerHTML = head + `<div class="action hold" style="margin-top:10px"><b>이번 주는 유지</b><div class="sub">차이가 10%p 미만이라 매매하지 않습니다.</div></div>`;
       } else {
         const items = [];
-        items.push(`QLD <b>${qty(r.qldShares)}주 ${r.qldShares < 0 ? "매도" : "매수"}</b> (${usd(Math.abs(r.qldAmount))})`);
-        if (p.useSgov && Math.abs(r.sgovShares) > 0) items.push(`SGOV <b>${qty(r.sgovShares)}주 ${r.sgovShares < 0 ? "매도" : "매수"}</b> (${usd(Math.abs(r.sgovAmount))})`);
-        items.push(`매매 후 예수금 약 ${usd(r.cashAfter)}` + (r.cashAfter < -0.01 ? ' <span class="err">(부족 — 순서: 매도 먼저)</span>' : ""));
+        const ish = (n) => Math.abs(n).toLocaleString("en-US");
+        if (r.qldShares !== 0) items.push(`QLD <b>${ish(r.qldShares)}주 ${r.qldShares < 0 ? "매도" : "매수"}</b> (${usd(Math.abs(r.qldAmount))})`);
+        if (p.useSgov && r.sgovShares !== 0) items.push(`SGOV <b>${ish(r.sgovShares)}주 ${r.sgovShares < 0 ? "매도" : "매수"}</b> (${usd(Math.abs(r.sgovAmount))})`);
+        items.push(`매매 후 예수금 약 ${usd(r.cashAfter)}` + (r.cashAfter < -0.01 ? ' <span class="err">(부족 — 순서: 매도 먼저)</span>' : "") +
+          ` · 매매 후 QLD 비중 약 ${pct(r.qldAfter)}`);
         const taxNote = r.qldShares < 0
           ? `<div class="sub" style="margin-top:6px">💡 QLD 매도는 양도세 대상입니다. 해외주식은 선입선출(오래전에 산 주식부터 판 것으로 계산)이라 이익이 크게 잡힐 수 있고, 연간 순이익 250만원까지 공제됩니다. 연말에 그해 실현 이익을 확인해 보세요.</div>`
           : "";
         $("rebal").innerHTML = head + `<div class="action trade" style="margin-top:10px"><b>${when}에 ${pct(w)}로 조정</b><ul>${items.map((x) => `<li>${x}</li>`).join("")}</ul>` +
-          `<div class="sub" style="margin-top:6px">${dLabel(latest.prices.QLD ? latest.prices.QLD.date : latest.data_date)} 종가로 계산. 실제 체결가에 따라 수량은 달라집니다. 매도 주문을 먼저 실행하세요.</div>${taxNote}</div>`;
+          `<div class="sub" style="margin-top:6px">${dLabel(latest.prices.QLD ? latest.prices.QLD.date : latest.data_date)} 종가로 계산한 온주 수량입니다. 실제 체결가에 따라 달라질 수 있고, 1주에 못 미치는 금액은 예수금으로 남습니다. 매도 주문을 먼저 실행하세요.</div>${taxNote}</div>`;
       }
     }
 
     // 적립: 오르든 내리든 매일 QLD만 매수, 비중은 주간 리밸런싱이 계좌 전체로 맞춤
-    let cHtml = `매일 <b>QLD ${usd(p.daily)}</b> 매수` +
-      (qldPx > 0 && p.daily > 0 ? ` <span class="sub">(약 ${qty(p.daily / qldPx)}주, 최근 종가 $${qldPx.toFixed(2)})</span>` : "") +
-      `<div class="sub" style="margin-top:6px">비중대로 나눠 살 필요 없습니다. 증권사 자동매수로 걸어 두고, 비중은 주간 리밸런싱이 계좌 전체로 맞춥니다.</div>`;
+    const day = Rebalance.wholeShares(p.daily, qldPx), week = Rebalance.wholeShares(p.daily * 5, qldPx);
+    let cHtml = `하루 <b>${usd(p.daily)}</b> → <b>QLD ${day.shares}주</b> 매수 (${usd(day.cost)})` +
+      (qldPx > 0 ? ` <span class="sub">· 최근 종가 $${qldPx.toFixed(2)}</span>` : "") +
+      (day.left > 0.005 ? `<div class="sub" style="margin-top:4px">1주 사고 남는 돈(${usd(day.left)})은 예수금으로 모았다가 1주 값이 되면 1주 더 매수 · 주 1회로 몰아서 사면 <b>${week.shares}주</b> (${usd(week.cost)}, 남는 돈 ${usd(week.left)})</div>` : "") +
+      `<div class="sub" style="margin-top:6px">비중대로 나눠 살 필요 없습니다. 꾸준히 QLD만 사고, 비중은 주간 리밸런싱이 계좌 전체로 맞춥니다.</div>`;
     if (r.total > 0) {
       const upper = w + Rebalance.BAND;
       const days = Rebalance.daysToUpperBand({ qldVal: r.qldVal, total: r.total, w, daily: p.daily });
