@@ -3,7 +3,11 @@
   if (typeof module === "object" && module.exports) module.exports = factory();
   else root.Rebalance = factory();
 })(typeof self !== "undefined" ? self : this, function () {
-  const BAND = 0.10;
+  // 비대칭 기준: QLD가 목표보다 15%p 이상 많으면 줄이고, 20%p 이상 적으면 늘림
+  // (부족분은 매일 QLD 적립이 채워 주므로 늘리는 쪽 기준을 넓게)
+  const BAND_OVER = 0.15;
+  const BAND_UNDER = 0.20;
+  const BAND = BAND_OVER;
   const EPS = 1e-9;
   const r4 = (x) => Math.round(x * 1e4) / 1e4;
   const r2 = (x) => Math.round(x * 100) / 100;
@@ -20,7 +24,7 @@
     const total = qldVal + sgovVal + cash;
     const actual = total > 0 ? qldVal / total : 0;
     const diff = actual - p.w;
-    const rebalance = total > 0 && Math.abs(diff) >= BAND - EPS;
+    const rebalance = total > 0 && (diff >= BAND_OVER - EPS || -diff >= BAND_UNDER - EPS);
     const out = { total, qldVal, sgovVal, cash, actual, target: p.w, diff, rebalance,
       qldShares: 0, qldAmount: 0, sgovShares: 0, sgovAmount: 0, cashAfter: cash };
     if (!rebalance) return out;
@@ -64,11 +68,11 @@
 
   /**
    * 매일 QLD만 적립할 때, 가격 변동이 없다고 가정하면 며칠 뒤 QLD 비중이
-   * 목표 + band 에 닿는지 (그때 리밸런싱으로 QLD 매도가 생길 수 있음).
+   * 목표 + 초과 기준(15%p)에 닿는지 (그때 리밸런싱으로 QLD 매도가 생길 수 있음).
    * 반환: 0 = 이미 넘음, Infinity = 닿지 않음(목표+band ≥ 100% 또는 적립 0), null = 계산 불가
    */
   function daysToUpperBand(p) {
-    const band = p.band != null ? p.band : BAND;
+    const band = p.band != null ? p.band : BAND_OVER;
     if (!(p.total > 0)) return null;
     const upper = p.w + band;
     if (upper >= 1 - EPS) return Infinity;
@@ -79,5 +83,5 @@
     return Math.ceil(x / p.daily - EPS);
   }
 
-  return { plan, contribution, wholeShares, daysToUpperBand, BAND };
+  return { plan, contribution, wholeShares, daysToUpperBand, BAND, BAND_OVER, BAND_UNDER };
 });

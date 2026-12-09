@@ -18,7 +18,9 @@ ANNUAL = 252
 TARGET_TV = 18.0  # 기본 목표 비중 = TARGET_TV ÷ TradingView HV(20)
 SMA_BELOW_FACTOR = 0.5  # QQQ가 250일선 아래면 기본 목표 비중에 곱하는 값
 SMA_WINDOW = 250
-REBALANCE_BAND = 0.10
+REBALANCE_BAND_OVER = 0.15   # QLD가 목표보다 이만큼 많으면 줄임
+REBALANCE_BAND_UNDER = 0.20  # QLD가 목표보다 이만큼 적으면 늘림
+REBALANCE_BAND = REBALANCE_BAND_OVER
 TV_FACTOR = math.sqrt(365 / 252)
 TARGET_VOL = TARGET_TV / 100 / TV_FACTOR  # 참고용: √252 기준 목표 변동성(≈14.96%)
 MARKET_CLOSE_ET = time(16, 30)  # 종가 확정으로 보는 시각(여유 포함)
@@ -132,11 +134,12 @@ def weekly_signals(series: list[dict], now_et: datetime) -> list[dict]:
     return out
 
 
-def rebalance(qld_value: float, total: float, w: float, band: float = REBALANCE_BAND) -> dict:
-    """|실제 - 목표| ≥ band 일 때만 정확히 w로 조정 (웹 화면 로직과 동일)."""
+def rebalance(qld_value: float, total: float, w: float,
+              over: float = REBALANCE_BAND_OVER, under: float = REBALANCE_BAND_UNDER) -> dict:
+    """실제가 목표보다 over 이상 많거나 under 이상 적을 때만 정확히 w로 조정 (웹 화면 로직과 동일)."""
     actual = qld_value / total if total > 0 else 0.0
     diff = actual - w
-    act = abs(diff) >= band - 1e-9
+    act = diff >= over - 1e-9 or -diff >= under - 1e-9
     return {
         "actual": actual,
         "target": w,

@@ -200,7 +200,8 @@ def build(now_utc: datetime | None = None) -> int:
             "target_tv": strategy.TARGET_TV,
             "sma_below_factor": strategy.SMA_BELOW_FACTOR,
             "target_vol": round(strategy.TARGET_VOL, 6),
-            "band": strategy.REBALANCE_BAND,
+            "band_over": strategy.REBALANCE_BAND_OVER,
+            "band_under": strategy.REBALANCE_BAND_UNDER,
             "sma_window": strategy.SMA_WINDOW,
         },
     }

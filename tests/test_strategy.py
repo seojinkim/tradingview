@@ -242,19 +242,21 @@ class TestTargetWeight(unittest.TestCase):
 
 
 class TestRebalance(unittest.TestCase):
+    """비대칭 기준: 초과 15%p 이상이면 줄임, 부족 20%p 이상이면 늘림."""
+
     def test_hold_when_within_band(self):
-        r = strategy.rebalance(65, 100, 0.58)
-        self.assertFalse(r["rebalance"])
-        self.assertAlmostEqual(r["new_weight"], 0.65)
+        self.assertFalse(strategy.rebalance(65, 100, 0.54)["rebalance"])   # 11%p 초과 → 유지
+        self.assertFalse(strategy.rebalance(30, 100, 0.45)["rebalance"])   # 15%p 부족 → 유지
 
     def test_adjust_to_exact_target(self):
-        r = strategy.rebalance(65, 100, 0.54)
+        r = strategy.rebalance(65, 100, 0.48)
         self.assertTrue(r["rebalance"])
-        self.assertAlmostEqual(r["new_weight"], 0.54)
-        self.assertAlmostEqual(r["qld_trade_value"], -11)
+        self.assertAlmostEqual(r["new_weight"], 0.48)
+        self.assertAlmostEqual(r["qld_trade_value"], -17)
 
-    def test_exact_10pp_triggers(self):
-        self.assertTrue(strategy.rebalance(65, 100, 0.55)["rebalance"])
+    def test_exact_thresholds_trigger(self):
+        self.assertTrue(strategy.rebalance(65, 100, 0.50)["rebalance"])    # 정확히 15%p 초과
+        self.assertTrue(strategy.rebalance(30, 100, 0.50)["rebalance"])    # 정확히 20%p 부족
 
 
 class TestStaleFallback(unittest.TestCase):

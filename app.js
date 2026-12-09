@@ -85,9 +85,9 @@
     if (r.total <= 0) {
       $("rebal").innerHTML = `<span class="sub">보유 수량을 입력하면 계산됩니다.</span>`;
     } else {
-      const head = `<div class="sub">실제 QLD 비중 <b>${pct(r.actual)}</b> · 목표 <b>${pct(w)}</b> · 차이 <b>${(r.diff * 100 >= 0 ? "+" : "") + (r.diff * 100).toFixed(1)}%p</b> (기준 ±10%p)</div>`;
+      const head = `<div class="sub">실제 QLD 비중 <b>${pct(r.actual)}</b> · 목표 <b>${pct(w)}</b> · 차이 <b>${(r.diff * 100 >= 0 ? "+" : "") + (r.diff * 100).toFixed(1)}%p</b> (기준: 초과 15%p · 부족 20%p)</div>`;
       if (!r.rebalance) {
-        $("rebal").innerHTML = head + `<div class="action hold" style="margin-top:10px"><b>이번 주는 유지</b><div class="sub">차이가 10%p 미만이라 매매하지 않습니다.</div></div>`;
+        $("rebal").innerHTML = head + `<div class="action hold" style="margin-top:10px"><b>이번 주는 유지</b><div class="sub">기준 안(목표 −20%p ~ +15%p)이라 매매하지 않습니다.</div></div>`;
       } else {
         const items = [];
         const ish = (n) => Math.abs(n).toLocaleString("en-US");
@@ -109,13 +109,13 @@
       (qldPx > 0 && p.daily > 0 ? ` <span class="sub">(소수점 약 ${qty(p.daily / qldPx)}주, 최근 종가 $${qldPx.toFixed(2)})</span>` : "") +
       `<div class="sub" style="margin-top:6px">비중대로 나눠 살 필요 없습니다. 증권사 소수점 자동매수로 걸어 두고, 비중은 주간 리밸런싱이 계좌 전체로 맞춥니다.</div>`;
     if (r.total > 0) {
-      const upper = w + Rebalance.BAND;
+      const upper = w + Rebalance.BAND_OVER;
       const days = Rebalance.daysToUpperBand({ qldVal: r.qldVal, total: r.total, w, daily: p.daily });
       let msg;
       if (days === null) msg = "";
-      else if (days === 0) msg = `QLD 비중(${pct(r.actual)})이 이미 목표+10%p(${pct(upper)}) 이상이라, 위 리밸런싱 안내를 따르세요.`;
+      else if (days === 0) msg = `QLD 비중(${pct(r.actual)})이 이미 목표+15%p(${pct(upper)}) 이상이라, 위 리밸런싱 안내를 따르세요.`;
       else if (days === Infinity) msg = upper >= 1 ? `목표가 ${pct(w)}라 적립으로 QLD 비중이 늘어도 매도 리밸런싱은 생기지 않습니다.` : "";
-      else msg = `지금 속도라면 약 <b>${days}거래일</b>(약 ${Math.max(1, Math.round(days / 21))}개월) 뒤 QLD 비중이 목표+10%p(${pct(upper)})에 닿아 매도 리밸런싱이 생길 수 있습니다.`;
+      else msg = `지금 속도라면 약 <b>${days}거래일</b>(약 ${Math.max(1, Math.round(days / 21))}개월) 뒤 QLD 비중이 목표+15%p(${pct(upper)})에 닿아 매도 리밸런싱이 생길 수 있습니다.`;
       if (msg) cHtml += `<div class="sub" style="margin-top:6px">${msg}</div>` +
         (days > 0 && days !== Infinity ? `<div class="label" style="margin-top:4px">가격 변동이 없다고 가정한 대략적인 계산 · 그 전에 목표가 바뀌면 달라집니다.</div>` : "");
     }
