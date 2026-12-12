@@ -1,0 +1,74 @@
+{
+ "snapshot_end": "2026-12-04",
+ "start": "1999-03-10",
+ "rows": 6979,
+ "tickers": [
+  "QQQ",
+  "SPY",
+  "QLD",
+  "TQQQ",
+  "SSO",
+  "VOO",
+  "CASH"
+ ],
+ "source_counts": {
+  "QQQ": {
+   "actual": 6979
+  },
+  "SPY": {
+   "actual": 6979
+  },
+  "QLD": {
+   "actual": 5147,
+   "synthetic": 1832
+  },
+  "TQQQ": {
+   "actual": 4230,
+   "synthetic": 2749
+  },
+  "SSO": {
+   "actual": 5147,
+   "synthetic": 1832
+  },
+  "VOO": {
+   "actual": 4085,
+   "synthetic": 2894
+  },
+  "CASH": {
+   "BIL": 3274,
+   "irx": 2068,
+   "SGOV": 1637
+  }
+ },
+ "reconstruction": {
+  "QLD": {
+   "base": "QQQ",
+   "k": 2,
+   "fee": 0.0095,
+   "spread_or_gap": 0.006318,
+   "inception": "2006-06-21"
+  },
+  "TQQQ": {
+   "base": "QQQ",
+   "k": 3,
+   "fee": 0.0095,
+   "spread_or_gap": 0.005312,
+   "inception": "2010-02-11"
+  },
+  "SSO": {
+   "base": "SPY",
+   "k": 2,
+   "fee": 0.0089,
+   "spread_or_gap": 0.006795,
+   "inception": "2006-06-21"
+  },
+  "VOO": {
+   "base": "SPY",
+   "k": 1,
+   "fee": 0.0,
+   "spread_or_gap": -0.000301,
+   "inception": "2010-09-09"
+  }
+ },
+ "note": "tr = 배당 재투자 총수익 지수(1999-03-10 = 1). source: actual(실제) / synthetic(상장 전 복원) / CASH는 SGOV·BIL·irx"
+}
