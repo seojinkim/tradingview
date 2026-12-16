@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T00:29:48+00:00",
- "generated_at_kst": "2026-12-16 09:29",
- "last_success": "2026-12-16T00:29:48+00:00",
+ "generated_at": "2026-12-16T09:36:44+00:00",
+ "generated_at_kst": "2026-12-16 18:36",
+ "last_success": "2026-12-16T09:36:44+00:00",
  "data_date": "2026-12-15",
  "stale": false,
  "errors": [],
@@ -30,7 +30,7 @@
  "today": {
   "date": "2026-12-15",
   "close": 626.53,
-  "adjclose": 626.530029,
+  "adjclose": 626.53,
   "sma250": 672.2106,
   "above_sma": false,
   "sma_gap_pct": -6.7956,
