@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-18T00:57:39+00:00",
- "generated_at_kst": "2026-12-18 09:57",
- "last_success": "2026-12-18T00:57:39+00:00",
+ "generated_at": "2026-12-18T02:17:14+00:00",
+ "generated_at_kst": "2026-12-18 11:17",
+ "last_success": "2026-12-18T02:17:14+00:00",
  "data_date": "2026-12-17",
  "stale": false,
  "errors": [],
@@ -30,13 +30,13 @@
  "today": {
   "date": "2026-12-17",
   "close": 667.39,
-  "adjclose": 667.390015,
+  "adjclose": 667.39,
   "sma250": 672.5978,
   "above_sma": false,
   "sma_gap_pct": -0.7743,
   "hv": 0.435041,
   "tv_hv": 52.3572,
-  "w_base": 0.343792,
+  "w_base": 0.343793,
   "sma_factor": 0.5,
   "w": 0.171896,
   "leverage": 0.343792
