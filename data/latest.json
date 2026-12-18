@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T11:02:53+00:00",
- "generated_at_kst": "2026-12-17 20:02",
- "last_success": "2026-12-17T11:02:53+00:00",
- "data_date": "2026-12-16",
+ "generated_at": "2026-12-18T00:57:39+00:00",
+ "generated_at_kst": "2026-12-18 09:57",
+ "last_success": "2026-12-18T00:57:39+00:00",
+ "data_date": "2026-12-17",
  "stale": false,
  "errors": [],
  "sources": {
@@ -12,34 +12,34 @@
  },
  "prices": {
   "QQQ": {
-   "date": "2026-12-16",
-   "close": 638.94,
+   "date": "2026-12-17",
+   "close": 667.39,
    "source": "yahoo"
   },
   "QLD": {
-   "date": "2026-12-16",
-   "close": 68.65,
+   "date": "2026-12-17",
+   "close": 74.78,
    "source": "yahoo"
   },
   "SGOV": {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "close": 100.58,
    "source": "yahoo"
   }
  },
  "today": {
-  "date": "2026-12-16",
-  "close": 638.94,
-  "adjclose": 638.940002,
-  "sma250": 672.3647,
+  "date": "2026-12-17",
+  "close": 667.39,
+  "adjclose": 667.390015,
+  "sma250": 672.5978,
   "above_sma": false,
-  "sma_gap_pct": -4.9712,
-  "hv": 0.406375,
-  "tv_hv": 48.9072,
-  "w_base": 0.368044,
+  "sma_gap_pct": -0.7743,
+  "hv": 0.435041,
+  "tv_hv": 52.3572,
+  "w_base": 0.343792,
   "sma_factor": 0.5,
-  "w": 0.184022,
-  "leverage": 0.368044
+  "w": 0.171896,
+  "leverage": 0.343792
  },
  "signal": {
   "date": "2026-12-11",
