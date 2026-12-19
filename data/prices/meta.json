@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T02:07:21+00:00",
+ "generated_at": "2026-12-19T06:57:53+00:00",
  "rate_source": "Yahoo ^IRX (13주 국채 할인율, 전일값)",
  "formula": {
   "k>1": "r = k*r_base - (k-1)*(i_prev + s)/252 - fee/252",
@@ -116,8 +116,8 @@
      "from": "2006-06-21",
      "to": "2026-12-18",
      "cagr_actual": 0.14832,
-     "cagr_synthetic": 0.14802,
-     "cagr_diff_pp": -0.031,
+     "cagr_synthetic": 0.14837,
+     "cagr_diff_pp": 0.005,
      "weekly_corr": 0.99927
     },
     "앞구간": {
@@ -132,8 +132,8 @@
      "from": "2016-01-04",
      "to": "2026-12-18",
      "cagr_actual": 0.21636,
-     "cagr_synthetic": 0.21626,
-     "cagr_diff_pp": -0.01,
+     "cagr_synthetic": 0.21696,
+     "cagr_diff_pp": 0.06,
      "weekly_corr": 0.99982
     }
    },
@@ -165,8 +165,8 @@
      "from": "2010-09-09",
      "to": "2026-12-18",
      "cagr_actual": 0.14302,
-     "cagr_synthetic": 0.14282,
-     "cagr_diff_pp": -0.02,
+     "cagr_synthetic": 0.14305,
+     "cagr_diff_pp": 0.003,
      "weekly_corr": 0.99963
     },
     "앞구간": {
@@ -181,8 +181,8 @@
      "from": "2018-01-02",
      "to": "2026-12-18",
      "cagr_actual": 0.13521,
-     "cagr_synthetic": 0.13466,
-     "cagr_diff_pp": -0.055,
+     "cagr_synthetic": 0.13506,
+     "cagr_diff_pp": -0.014,
      "weekly_corr": 0.9998
     }
    },
@@ -204,5 +204,8 @@
   "SPY": -0.475
  },
  "last_date": "2026-12-18",
- "warnings": []
+ "warnings": [
+  "SPY 2026-12-18: 기존 +1.1472% → 새 +1.4722%",
+  "CASH 2026-12-18: 기존 -0.2883% → 새 +0.0437%"
+ ]
 }
