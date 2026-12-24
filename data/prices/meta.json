@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T02:27:13+00:00",
+ "generated_at": "2026-12-24T03:14:13+00:00",
  "rate_source": "Yahoo ^IRX (13주 국채 할인율, 전일값)",
  "formula": {
   "k>1": "r = k*r_base - (k-1)*(i_prev + s)/252 - fee/252",
@@ -21,9 +21,9 @@
     "전체": {
      "from": "2006-06-21",
      "to": "2026-12-23",
-     "cagr_actual": 0.23695,
+     "cagr_actual": 0.23706,
      "cagr_synthetic": 0.23709,
-     "cagr_diff_pp": 0.013,
+     "cagr_diff_pp": 0.003,
      "weekly_corr": 0.99918
     },
     "앞구간": {
@@ -37,9 +37,9 @@
     "뒷구간": {
      "from": "2016-01-04",
      "to": "2026-12-23",
-     "cagr_actual": 0.2926,
+     "cagr_actual": 0.29281,
      "cagr_synthetic": 0.29222,
-     "cagr_diff_pp": -0.038,
+     "cagr_diff_pp": -0.059,
      "weekly_corr": 0.99971
     }
    },
@@ -70,9 +70,9 @@
     "전체": {
      "from": "2010-02-11",
      "to": "2026-12-23",
-     "cagr_actual": 0.39129,
+     "cagr_actual": 0.39159,
      "cagr_synthetic": 0.39164,
-     "cagr_diff_pp": 0.035,
+     "cagr_diff_pp": 0.005,
      "weekly_corr": 0.99968
     },
     "앞구간": {
@@ -86,9 +86,9 @@
     "뒷구간": {
      "from": "2018-01-02",
      "to": "2026-12-23",
-     "cagr_actual": 0.28251,
+     "cagr_actual": 0.28303,
      "cagr_synthetic": 0.28953,
-     "cagr_diff_pp": 0.702,
+     "cagr_diff_pp": 0.65,
      "weekly_corr": 0.99974
     }
    },
@@ -115,9 +115,9 @@
     "전체": {
      "from": "2006-06-21",
      "to": "2026-12-23",
-     "cagr_actual": 0.14911,
+     "cagr_actual": 0.1493,
      "cagr_synthetic": 0.1493,
-     "cagr_diff_pp": 0.02,
+     "cagr_diff_pp": 0.0,
      "weekly_corr": 0.99928
     },
     "앞구간": {
@@ -131,9 +131,9 @@
     "뒷구간": {
      "from": "2016-01-04",
      "to": "2026-12-23",
-     "cagr_actual": 0.21782,
+     "cagr_actual": 0.21821,
      "cagr_synthetic": 0.21872,
-     "cagr_diff_pp": 0.089,
+     "cagr_diff_pp": 0.051,
      "weekly_corr": 0.99982
     }
    },
@@ -204,5 +204,8 @@
   "SPY": -0.475
  },
  "last_date": "2026-12-23",
- "warnings": []
+ "warnings": [
+  "TQQQ 2026-12-23: 기존 +3.1490% → 새 +3.5234%",
+  "SSO 2026-12-23: 기존 +1.2236% → 새 +1.5762%"
+ ]
 }
