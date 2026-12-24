@@ -10,7 +10,7 @@
   const dLabel = (iso) => `${iso.slice(5).replace("-", "/")}(${wdOf(iso)})`;
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
-  let latest = null, history = null, range = 252, weeksShown = 12;
+  let latest = null, history = null, range = 252, unit = "day", weeksShown = 12;
 
   // ---------- storage (try/catch: 사생활 모드 등) ----------
   function loadPf() {
@@ -139,7 +139,7 @@
       s += `<text x="${m.l - 6}" y="${y(v) + 4}" text-anchor="end" font-size="11" fill="var(--muted)">${opt.tick(v)}</text>`;
     }
     // x축: 월 경계 라벨
-    let lastM = "", every = Math.ceil((data.length / 21) / (W / 60)), cnt = 0;
+    let lastM = "", every = Math.ceil(new Set(data.map((d) => d.date.slice(0, 7))).size / (W / 60)), cnt = 0;
     data.forEach((d, i) => {
       const mo = d.date.slice(0, 7);
       if (mo !== lastM) {
@@ -193,8 +193,20 @@
     const p = Math.pow(10, Math.floor(Math.log10(raw || 1))), f = raw / p;
     return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 2.5 ? 2.5 : f <= 5 ? 5 : 10) * p;
   }
+  // 주봉: 각 주(월~금)의 마지막 거래일 값. 진행 중인 주는 가장 최근 거래일 값
+  function toWeekly(rows) {
+    const byWeek = new Map();
+    rows.forEach((r) => {
+      const t = new Date(r.date + "T12:00:00Z");
+      t.setUTCDate(t.getUTCDate() - ((t.getUTCDay() + 6) % 7));   // 그 주 월요일
+      byWeek.set(t.toISOString().slice(0, 10), r);
+    });
+    return [...byWeek.values()];
+  }
   function renderCharts() {
-    const d = history.daily.slice(-range);
+    const days = history.daily.slice(-range);
+    const d = unit === "week" ? toWeekly(days) : days;
+    $("unitLabel").textContent = unit === "week" ? "매주 마지막 거래일 값" : '일별 "오늘 기준" 값';
     // 세 차트가 같은 날짜를 함께 가리키도록 연결
     const charts = [];
     const sync = (date) => charts.forEach((c) => c.showDate(date));
@@ -202,7 +214,8 @@
     const q = d.filter((r) => r.qld != null).map((r) => ({ date: r.date, y: r.qld }));
     const qBox = $("chartQld");
     if (q.length > 1) {
-      const chg = q[q.length - 1].y / q[0].y - 1;
+      const dq = days.filter((r) => r.qld != null);
+      const chg = dq[dq.length - 1].qld / dq[0].qld - 1;
       $("qldChg").textContent = `${range >= 504 ? "2년" : "1년"} ${chg >= 0 ? "+" : ""}${(chg * 100).toFixed(1)}% · 최근 $${q[q.length - 1].y.toFixed(2)}`;
       charts.push(lineChart(qBox, q, { title: "QLD 종가 추이", sync, syncHide,
         tick: (v) => "$" + v.toFixed(0), fmt: (v) => "QLD $" + v.toFixed(2) }));
@@ -267,8 +280,9 @@
     $("pf").addEventListener("input", renderPortfolio);
     $("pf").addEventListener("change", renderPortfolio);
     document.querySelectorAll(".seg button").forEach((b) => b.addEventListener("click", () => {
-      range = +b.dataset.range;
-      document.querySelectorAll(".seg button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      if (b.dataset.range) range = +b.dataset.range;
+      if (b.dataset.unit) unit = b.dataset.unit;
+      b.parentElement.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
       renderCharts();
     }));
     $("moreWeeks").addEventListener("click", () => { weeksShown += 26; renderWeekly(); });
