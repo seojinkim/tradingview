@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-25T11:37:55+00:00",
- "generated_at_kst": "2026-12-25 20:37",
- "last_success": "2026-12-25T11:37:55+00:00",
+ "generated_at": "2026-12-26T01:40:20+00:00",
+ "generated_at_kst": "2026-12-26 10:40",
+ "last_success": "2026-12-26T01:40:20+00:00",
  "data_date": "2026-12-24",
  "stale": false,
  "errors": [],
@@ -42,20 +42,20 @@
   "leverage": 1.051158
  },
  "signal": {
-  "date": "2026-12-18",
-  "weekday": 4,
-  "hv": 0.429731,
-  "tv_hv": 51.7182,
-  "w": 0.34804,
-  "w_base": 0.34804,
+  "date": "2026-12-24",
+  "weekday": 3,
+  "hv": 0.28457,
+  "tv_hv": 34.248,
+  "w": 0.525579,
+  "w_base": 0.525579,
   "sma_factor": 1.0,
-  "close": 677.9,
-  "sma250": 672.8412,
+  "close": 680.84,
+  "sma250": 673.7058,
   "above_sma": true,
-  "sma_gap_pct": 0.7519,
-  "prev_w": 0.183548,
-  "delta_w": 0.164492,
-  "leverage": 0.69608
+  "sma_gap_pct": 1.059,
+  "prev_w": 0.34804,
+  "delta_w": 0.177539,
+  "leverage": 1.051158
  },
  "params": {
   "hv_window": 20,
