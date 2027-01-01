@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:28:03+00:00",
+ "generated_at": "2027-01-01T02:04:46+00:00",
  "rate_source": "Yahoo ^IRX (13주 국채 할인율, 전일값)",
  "formula": {
   "k>1": "r = k*r_base - (k-1)*(i_prev + s)/252 - fee/252",
@@ -20,10 +20,10 @@
    "validation": {
     "전체": {
      "from": "2006-06-21",
-     "to": "2026-12-30",
-     "cagr_actual": 0.23537,
-     "cagr_synthetic": 0.23541,
-     "cagr_diff_pp": 0.004,
+     "to": "2026-12-31",
+     "cagr_actual": 0.23401,
+     "cagr_synthetic": 0.23407,
+     "cagr_diff_pp": 0.006,
      "weekly_corr": 0.99918
     },
     "앞구간": {
@@ -36,10 +36,10 @@
     },
     "뒷구간": {
      "from": "2016-01-04",
-     "to": "2026-12-30",
-     "cagr_actual": 0.28941,
-     "cagr_synthetic": 0.28886,
-     "cagr_diff_pp": -0.055,
+     "to": "2026-12-31",
+     "cagr_actual": 0.28675,
+     "cagr_synthetic": 0.28623,
+     "cagr_diff_pp": -0.051,
      "weekly_corr": 0.99971
     }
    },
@@ -69,10 +69,10 @@
    "validation": {
     "전체": {
      "from": "2010-02-11",
-     "to": "2026-12-30",
-     "cagr_actual": 0.3881,
-     "cagr_synthetic": 0.38815,
-     "cagr_diff_pp": 0.004,
+     "to": "2026-12-31",
+     "cagr_actual": 0.38518,
+     "cagr_synthetic": 0.38538,
+     "cagr_diff_pp": 0.02,
      "weekly_corr": 0.99968
     },
     "앞구간": {
@@ -85,10 +85,10 @@
     },
     "뒷구간": {
      "from": "2018-01-02",
-     "to": "2026-12-30",
-     "cagr_actual": 0.27722,
-     "cagr_synthetic": 0.28367,
-     "cagr_diff_pp": 0.645,
+     "to": "2026-12-31",
+     "cagr_actual": 0.2722,
+     "cagr_synthetic": 0.2789,
+     "cagr_diff_pp": 0.67,
      "weekly_corr": 0.99974
     }
    },
@@ -114,10 +114,10 @@
    "validation": {
     "전체": {
      "from": "2006-06-21",
-     "to": "2026-12-30",
-     "cagr_actual": 0.14836,
-     "cagr_synthetic": 0.14835,
-     "cagr_diff_pp": -0.0,
+     "to": "2026-12-31",
+     "cagr_actual": 0.14729,
+     "cagr_synthetic": 0.14736,
+     "cagr_diff_pp": 0.007,
      "weekly_corr": 0.99928
     },
     "앞구간": {
@@ -130,10 +130,10 @@
     },
     "뒷구간": {
      "from": "2016-01-04",
-     "to": "2026-12-30",
-     "cagr_actual": 0.21621,
-     "cagr_synthetic": 0.21671,
-     "cagr_diff_pp": 0.05,
+     "to": "2026-12-31",
+     "cagr_actual": 0.21408,
+     "cagr_synthetic": 0.21473,
+     "cagr_diff_pp": 0.065,
      "weekly_corr": 0.99982
     }
    },
@@ -163,10 +163,10 @@
    "validation": {
     "전체": {
      "from": "2010-09-09",
-     "to": "2026-12-30",
-     "cagr_actual": 0.14294,
-     "cagr_synthetic": 0.14295,
-     "cagr_diff_pp": 0.001,
+     "to": "2026-12-31",
+     "cagr_actual": 0.14231,
+     "cagr_synthetic": 0.14233,
+     "cagr_diff_pp": 0.003,
      "weekly_corr": 0.99963
     },
     "앞구간": {
@@ -179,10 +179,10 @@
     },
     "뒷구간": {
      "from": "2018-01-02",
-     "to": "2026-12-30",
-     "cagr_actual": 0.13509,
-     "cagr_synthetic": 0.13492,
-     "cagr_diff_pp": -0.017,
+     "to": "2026-12-31",
+     "cagr_actual": 0.13394,
+     "cagr_synthetic": 0.1338,
+     "cagr_diff_pp": -0.014,
      "weekly_corr": 0.9998
     }
    },
@@ -203,6 +203,6 @@
   "QQQ": -0.8296,
   "SPY": -0.475
  },
- "last_date": "2026-12-30",
+ "last_date": "2026-12-31",
  "warnings": []
 }
